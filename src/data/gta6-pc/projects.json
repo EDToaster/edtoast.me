@@ -29,9 +29,9 @@
     "evidence": "press",
     "note": null,
     "http": 200,
-    "stars": 13621,
+    "stars": 14117,
     "pushed": "2026-11-25",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-victory",
@@ -54,23 +54,23 @@
     "approach": "A fork of the 7900 XTX build tuned for AMD RDNA3 cards. It maps the game’s buffers in place and keeps large ones in video memory to cut the copying that slows other forks.",
     "fps": {
       "value": 21,
-      "text": "20.8 fps median over a 24 minute run at 4K, 23.1 in a shorter one"
+      "text": "20.8 fps median over a 24 minute run at 4K; a 37 minute run on 28 November had a 15.4 median, slowing from 19.8 to 13.5"
     },
     "hardware": "Radeon RX 7900 XT 20 GB, Series X profile at 4K output",
     "target": "A stable 30 fps or more without ray tracing",
     "missing": [
+      "Long sessions slow down",
       "Ray tracing is off",
-      "Needs 32 GB of RAM, with 64 GB recommended",
-      "Measured on one PC, with no test from outside the project"
+      "Needs 32 GB of RAM, with 64 GB recommended"
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": null,
+    "note": "A tester reports a 22.6 fps median over 13 minutes on a Radeon RX 9070 XT.",
     "http": 200,
-    "stars": 12,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-27",
+    "stars": 42,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-victory-rdna"
     ]
@@ -86,7 +86,7 @@
     ],
     "scope": "gta6",
     "visibility": "open",
-    "state": "active",
+    "state": "offline",
     "stage": 5,
     "approach": "AvatarManz’s fork patches the game’s renderer so it behaves like a PC renderer and translates shaders ahead of time into a store kept between builds. It merges work from victory-fork, DexNom and Belobug.",
     "fps": {
@@ -102,15 +102,17 @@
     ],
     "eta": null,
     "evidence": "press",
-    "note": null,
-    "http": 200,
-    "stars": 1909,
+    "note": "The repository and its owner’s account went offline on 27 November. PortWatch VI reports GitHub removed them for a Terms of Service violation. GitHub has published no notice and the owner has not said why.",
+    "http": 404,
+    "stars": null,
     "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-26",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-victory-7900xtx",
-      "pcgamer-explainer"
+      "pcgamer-explainer",
+      "portwatch",
+      "vgtimes-belobug"
     ]
   },
   {
@@ -124,7 +126,7 @@
     ],
     "scope": "gta6",
     "visibility": "open",
-    "state": "active",
+    "state": "offline",
     "stage": 5,
     "approach": "Belobug’s AMD fork follows VIctory’s main branch and adds a stand-in for the game’s ray-traced bounce light. PortWatch reports having seen it play through missions with a picture close to the console’s.",
     "fps": {
@@ -141,16 +143,17 @@
     ],
     "eta": null,
     "evidence": "tracker",
-    "note": null,
-    "http": 200,
-    "stars": 3909,
+    "note": "The repository and its owner’s account went offline on 27 November. PortWatch VI reports GitHub removed them for a Terms of Service violation, and VGTimes reported the removal. GitHub has published no notice and the owner has not said why.",
+    "http": 404,
+    "stars": null,
     "pushed": "2026-11-26",
-    "checked": "2026-11-27",
-    "updated": "2026-11-26",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-belobug",
       "portwatch",
-      "notebookcheck-gameplay"
+      "notebookcheck-gameplay",
+      "vgtimes-belobug"
     ]
   },
   {
@@ -181,12 +184,12 @@
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": null,
+    "note": "An experimental build rendered 26.7 fps against 16.1 for the reference in a 39 second 4K boat test. GTA 6 PC Race noted development paused until 30 November.",
     "http": 200,
-    "stars": 266,
+    "stars": 414,
     "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-26",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-vice-tay"
     ]
@@ -220,9 +223,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 439,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "stars": 6431,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
     "updated": "2026-11-27",
     "sources": [
       "repo-victory-nvidia"
@@ -257,9 +260,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 479,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "stars": 561,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
     "updated": "2026-11-27",
     "sources": [
       "repo-anyxboxx",
@@ -293,12 +296,12 @@
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": "An unreleased build averaged 21.8 fps over an hour with scripted input.",
+    "note": "Version 26.11.6 adds DLSS and frame generation. Its certified five minute run reached 30.2 fps with frame generation from a base of 16.0 on the Radeon RX 9070 XT.",
     "http": 200,
-    "stars": 175,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-27",
+    "stars": 318,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-klbf-lab"
     ]
@@ -333,9 +336,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 116,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "stars": 226,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
     "updated": "2026-11-27",
     "sources": [
       "repo-vi-br-port"
@@ -370,9 +373,9 @@
     "evidence": "tracker",
     "note": null,
     "http": 200,
-    "stars": 436,
+    "stars": 563,
     "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-kelvaroq",
@@ -384,7 +387,7 @@
     "name": "victory-fork",
     "repo": "fxceless/victory-fork",
     "route": "xbox-layer",
-    "base": "victory",
+    "base": "victory-nvidia",
     "hosts": [
       "windows"
     ],
@@ -392,26 +395,26 @@
     "visibility": "open",
     "state": "active",
     "stage": 5,
-    "approach": "hyphennn’s fork, formerly victory-gta6. It follows VIctory’s main branch and adds rendering and speed fixes, with autosaves and checkpoints working. Several other forks build on it.",
+    "approach": "hyphennn’s fork, formerly victory-gta6. On 27 November it stopped its own line and moved onto VIctory-NVIDIA’s code, which ran clearly better on its test PC, adding its own water fixes and ray tracing on by default.",
     "fps": {
-      "value": 11,
-      "text": "about 11 fps at the first boat mission; 0.2 to 3 with ray-traced shadows on"
+      "value": 17,
+      "text": "about 17 fps average in the open world over a 25 minute session at 1440p; about 15 standing on a pier with ray tracing on"
     },
     "hardware": "GeForce RTX 4070 12 GB, Core i7-14700KF, 32 GB RAM, Series X profile",
     "target": null,
     "missing": [
-      "Anything the sun does not hit directly is black, because ray-traced bounce light and shadows do not run",
-      "The graphics card is lost 30 to 50 minutes into a session",
+      "Short of 30 fps",
+      "The two sessions behind the switch covered different scenes",
       "Uses 23 to 27 GB of RAM"
     ],
     "eta": null,
     "evidence": "press",
     "note": null,
     "http": 200,
-    "stars": 3325,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-27",
+    "stars": 3380,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-victory-fork",
       "techradar-chapter1",
@@ -446,9 +449,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 79,
+    "stars": 111,
     "pushed": "2026-11-25",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-victory-nvidia-8gb"
@@ -483,9 +486,9 @@
     "evidence": "press",
     "note": null,
     "http": 200,
-    "stars": 233,
+    "stars": 248,
     "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-vitoriabr",
@@ -507,23 +510,23 @@
     "stage": 4,
     "approach": "Keeps the Leonida name but is a fork of victory-fork. It picks settings for the player’s graphics card and ships scripts so testers without programming experience can send measurements.",
     "fps": {
-      "value": 3,
-      "text": "2 to 4 fps in the world, about 10 in the first rooms with newer switches"
+      "value": 12,
+      "text": "12.5 fps in play and 12.3 in the opening cutscene with VIctory-NVIDIA’s settings, against 9.2 and 3.4 without"
     },
-    "hardware": "GeForce RTX 3080 12 GB, Ryzen 7 7800X3D, 32 GB RAM (frame rates measured upstream on an RTX 4070)",
+    "hardware": "GeForce RTX 3080 12 GB, Ryzen 7 7800X3D, 32 GB RAM, Series X profile",
     "target": null,
     "missing": [
       "Shadowed areas are black",
-      "Frame rates not yet measured on its own test PC"
+      "VIctory-NVIDIA’s settings are off by default"
     ],
     "eta": null,
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 531,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-26",
+    "stars": 576,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-leonida-legacy"
     ]
@@ -543,24 +546,24 @@
     "stage": 4,
     "approach": "A runtime forked from the VIctory line with its own launcher. Version 0.4.6 rebuilt the renderer for lit rooms and complete textures without ray tracing, and 0.5 about doubled its frame rate.",
     "fps": {
-      "value": 7,
-      "text": "about 7 to 8 fps in the world on its own RTX 3060; a tester’s Radeon RX 9060 XT reports a 22 fps median"
+      "value": 13,
+      "text": "12.2 to 13.6 fps in three in-session tests on its RTX 3060, up from 7.4 to 8.1; a tester’s Radeon RX 9060 XT reports a 22 fps median"
     },
     "hardware": "GeForce RTX 3060 12 GB, Ryzen 5 5600X, Series S profile",
     "target": "A playable 30 fps",
     "missing": [
-      "Playable speed: most NVIDIA cards report under 10 fps",
+      "Playable speed on NVIDIA cards",
       "Haze indoors",
       "The ray-tracing structure builder makes stray writes"
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": null,
+    "note": "The latest gain comes from skipping the game’s geometry preparation for ray tracing, which is off.",
     "http": 200,
-    "stars": 977,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-27",
+    "stars": 1540,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-scarlettport"
     ]
@@ -593,9 +596,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 226,
+    "stars": 229,
     "pushed": "2026-11-26",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-victory-amd"
@@ -630,9 +633,9 @@
     "evidence": "press",
     "note": null,
     "http": 200,
-    "stars": 1349,
-    "pushed": "2026-11-26",
-    "checked": "2026-11-27",
+    "stars": 1565,
+    "pushed": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-dexnom",
@@ -667,9 +670,9 @@
     "evidence": "press",
     "note": null,
     "http": 200,
-    "stars": 8669,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "stars": 8794,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-xcl",
@@ -704,9 +707,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 233,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "stars": 234,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-five-star-recomp"
@@ -740,9 +743,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 44,
+    "stars": 50,
     "pushed": "2026-11-25",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-percyscarlett"
@@ -776,9 +779,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 22,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "stars": 24,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-scarlight"
@@ -796,24 +799,27 @@
     "scope": "gta6",
     "visibility": "open",
     "state": "active",
-    "stage": 3,
+    "stage": 4,
     "approach": "Runs VIctory on Apple Silicon through Wine and Apple’s D3DMetal. A student maintains it and credits Claude for much of the work.",
-    "fps": null,
-    "hardware": "M2 Max, 32 GB, CrossOver 26.3 with D3DMetal 4.0 beta 3",
+    "fps": {
+      "value": 6,
+      "text": "about 6 fps at best on an M1 Max with memory limits set and on an M5 Pro; most Macs take 0.2 to 1 second a frame"
+    },
+    "hardware": "Testers’ Macs from a 16 GB M1 Pro to an M5 Max, through CrossOver and D3DMetal",
     "target": null,
     "missing": [
-      "Nobody has reached gameplay on a Mac",
-      "An M5 Pro presented 64 black frames and stopped",
-      "The furthest run depends on patches that are not merged"
+      "Its README says the game is not playable",
+      "White flashes, ghosting and grey skin",
+      "The best results need memory switches or changes from another fork"
     ],
     "eta": null,
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 268,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-26",
+    "stars": 349,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-victory-macos",
       "pcmag-mac"
@@ -834,25 +840,25 @@
     "stage": 3,
     "approach": "Ports VIctory to macOS without Wine. The game’s code runs in the port’s own process and shaders go through Apple’s Metal Shader Converter. A contributor’s branch recompiles the game’s 440,000 functions to arm64.",
     "fps": {
-      "value": 2,
-      "text": "1 to 3 fps in the world, about 30 in menus"
+      "value": 1,
+      "text": "about 1 fps in the world, about 30 in menus"
     },
     "hardware": "M5 Pro, 48 GB",
     "target": "30 fps in the world",
     "missing": [
-      "Most of the world’s surfaces are missing and nothing is lit",
-      "A world run can still end in a GPU time-out or a crash",
-      "Macs with 16 to 24 GB run short of GPU memory",
-      "The arm64 build is not on the main branch"
+      "The world is far too dark and some draws are dropped",
+      "About one in five shaders the first world frame binds is still refused",
+      "One run stayed in the world for over 3 minutes; others hang or crash",
+      "Macs with 16 to 24 GB run short of GPU memory"
     ],
     "eta": null,
     "evidence": "self-reported",
     "note": "The project rates itself about 55% done and says it cannot give a date.",
     "http": 200,
-    "stars": 114,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-27",
+    "stars": 141,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-native-victory-macos"
     ]
@@ -870,23 +876,23 @@
     "scope": "general",
     "visibility": "open",
     "state": "active",
-    "stage": 2,
+    "stage": 3,
     "approach": "A Linux-first layer that adds the console-specific parts on top of Proton: the Xbox flavour of Direct3D 12, a shader translator and the memory, input and storage calls games use. Windows has a native Direct3D 12 backend.",
     "fps": null,
     "hardware": "GeForce RTX 4070 Ti SUPER",
     "target": null,
     "missing": [
-      "GTA VI reaches the prologue cutscene on Linux and runs out of memory there",
+      "GTA VI renders the opening world scene on Linux at well under one frame a second, then hits a GPU fault",
       "No retail game is playable yet"
     ],
     "eta": null,
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 394,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-27",
+    "stars": 404,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-tuxbox"
     ]
@@ -915,9 +921,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 236,
-    "pushed": "2026-11-26",
-    "checked": "2026-11-27",
+    "stars": 238,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-xvalkyrie"
@@ -948,9 +954,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 1853,
+    "stars": 1846,
     "pushed": "2026-11-25",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-xbox-emulator",
@@ -983,7 +989,7 @@
     "http": 404,
     "stars": null,
     "pushed": null,
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-leonida",
@@ -1011,18 +1017,18 @@
     "hardware": null,
     "target": null,
     "missing": [
-      "Nothing is playable",
-      "It runs the story load to the end, and no world frame has been verified",
+      "The recompiled Vulkan runtime is not playable",
+      "No world frame has been verified on the recompiled runtime",
       "Ray tracing is in progress"
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": null,
+    "note": "The repository now lives at ProjectLeonida/mandy. Since 27 November it also ships a separate Direct3D 12 layer grown from VIctory that loads a save into the open world at 12 to 13 fps on a Ryzen 5 7600X and RTX 4060 Ti 16 GB. This row tracks the recompiled runtime.",
     "http": 200,
-    "stars": 2587,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-26",
+    "stars": 3220,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-leonida-continued"
     ]
@@ -1052,9 +1058,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 28,
+    "stars": 29,
     "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-leonida-ce"
@@ -1083,12 +1089,12 @@
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": null,
+    "note": "Its owner archived the repository on 28 November without a statement.",
     "http": 200,
-    "stars": 19,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-26",
+    "stars": 21,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-palmetto"
     ]
@@ -1118,9 +1124,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 107,
+    "stars": 158,
     "pushed": "2026-11-26",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-recity"
@@ -1152,9 +1158,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 2022,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "stars": 2057,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-xbox2windows",
@@ -1187,9 +1193,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 267,
+    "stars": 269,
     "pushed": "2026-11-22",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-scarlettx",
@@ -1221,9 +1227,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 12,
+    "stars": 13,
     "pushed": "2026-11-27",
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-xsxemu"
@@ -1255,12 +1261,12 @@
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": "The GTA VI results are users’ reports in the project’s issue tracker from 26 and 27 November. The maintainers have not posted one.",
+    "note": "The GTA VI results are users’ reports in the project’s issue tracker from 26 and 27 November. Its collaborators have since closed GTA VI reports, saying they track only games that can be dumped legally.",
     "http": 200,
-    "stars": 12861,
+    "stars": 12910,
     "pushed": "2026-11-26",
-    "checked": "2026-11-27",
-    "updated": "2026-11-27",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-kytyps5",
       "kyty-roadmap",
@@ -1280,27 +1286,28 @@
     "scope": "general",
     "visibility": "open",
     "state": "active",
-    "stage": 1,
+    "stage": 2,
     "approach": "Converts a PS5 executable into a native Windows or Linux program and links it against its own versions of the PS5 system libraries, with a shader recompiler that outputs SPIR-V. No emulator or separate runtime runs beside the game.",
     "fps": null,
-    "hardware": "A tester’s PC: Ryzen 9 9950X3D, GeForce RTX 3090",
+    "hardware": "Testers’ PCs: RTX 3070 and RTX 3090 on Windows, Radeon RX 9070 XT on Linux",
     "target": null,
     "missing": [
-      "The screen stays black",
-      "Frames stop after about 100 seconds and the game’s own watchdog ends the run",
-      "No menus or gameplay"
+      "No picture after the story load: frames stay black",
+      "World loading ends on a failed lookup or the game’s own watchdog",
+      "Results depend on many changes that are not merged"
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": "The GTA VI result comes from testers in the project’s discussions, using changes that are not merged. The maintainers have not posted one.",
+    "note": "The GTA VI results come from testers and contributors in the project’s discussions. The maintainers have not posted one.",
     "http": 200,
-    "stars": 62558,
-    "pushed": "2026-11-27",
-    "checked": "2026-11-27",
-    "updated": "2026-11-27",
+    "stars": 63081,
+    "pushed": "2026-11-28",
+    "checked": "2026-11-28",
+    "updated": "2026-11-28",
     "sources": [
       "repo-anyps5",
-      "videocardz-anyps5"
+      "videocardz-anyps5",
+      "anyps5-gta-thread"
     ]
   },
   {
@@ -1328,9 +1335,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 78,
-    "pushed": "2026-11-25",
-    "checked": "2026-11-27",
+    "stars": 83,
+    "pushed": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-gtavi-recomp"
@@ -1581,7 +1588,7 @@
     "http": 404,
     "stars": null,
     "pushed": null,
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-zettrox",
@@ -1615,7 +1622,7 @@
     "http": 404,
     "stars": null,
     "pushed": null,
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-americas-recomp",
@@ -1648,7 +1655,7 @@
     "http": 404,
     "stars": null,
     "pushed": null,
-    "checked": "2026-11-27",
+    "checked": "2026-11-28",
     "updated": "2026-11-26",
     "sources": [
       "repo-keylime",
@@ -1657,8 +1664,8 @@
   },
   {
     "http": 200,
-    "stars": 22,
-    "pushed": "2026-11-27",
+    "stars": 153,
+    "pushed": "2026-11-28",
     "id": "foxhound",
     "name": "foxhound",
     "repo": "readmet3xt-lab/foxhound",
@@ -1673,30 +1680,30 @@
     "stage": 4,
     "approach": "A VIctory fork tuned for GeForce RTX cards. It hands the game’s upscaling to DLSS, runs the Series X profile at 1440p and cuts stalls. It was taken from the code CGBJ published briefly, and VIctory-NVIDIA now builds on it.",
     "fps": {
-      "value": 29,
-      "text": "about 29 fps over a 7 minute run of the opening, holding the game’s 30 fps cap on the first boat ride"
+      "value": 30,
+      "text": "33.3 ms median frame, the game’s 30 fps cap, over 20 minutes of driving in a 26 minute scripted run; 97 of 1,175 seconds at 40 ms or more"
     },
     "hardware": "GeForce RTX 4070 SUPER 12 GB, Ryzen 7 7800X3D, 32 GB RAM, Series X profile at 1440p with DLSS Quality",
     "target": "60 fps",
     "missing": [
-      "Nothing after the first boat ride has been tested",
-      "No ray tracing: an estimate stands in for bounce light and reflections",
-      "Hitches while a new scene streams in",
+      "Its README says it is not a stable 30 fps yet",
+      "A played session past the first boat ride ran four minutes at 16 to 21 fps in a heavier scene",
+      "No ray tracing: water reflects only the sky, and an estimate stands in for bounce light",
       "Testers with slower processors report 10 to 15 fps"
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": "The figures come from one run on the author’s PC.",
+    "note": "The figures come from runs on the author’s PC. One thread of the layer, which prepares each frame for the card, limits the frame rate where it falls.",
     "sources": [
       "repo-foxhound"
     ],
-    "checked": "2026-11-27",
-    "updated": "2026-11-27"
+    "checked": "2026-11-28",
+    "updated": "2026-11-28"
   },
   {
     "http": 200,
-    "stars": 24,
-    "pushed": "2026-11-27",
+    "stars": 63,
+    "pushed": "2026-11-28",
     "id": "vilocity",
     "name": "Vilocity",
     "repo": "voidopcode/vilocity",
@@ -1711,15 +1718,15 @@
     "stage": 4,
     "approach": "A Rust layer for Xbox Series games on Windows with its own launcher. Its engine comes from the VIctory line by way of CGBJ’s code, with fixes ported from other forks.",
     "fps": {
-      "value": 26,
-      "text": "26 to 27 fps in lighter scenes and 17 to 19 in the heaviest; one unattended 12 minute run of the opening had a 33 fps median"
+      "value": 28,
+      "text": "28 to 29 fps at 5,000 draws a frame and 25 at 9,000 in the open world, 33 fps median through the opening, medians over twelve minutes each"
     },
     "hardware": "GeForce RTX 5080, Ryzen 9 9950X3D, 62 GB RAM, Series S profile at 1080p",
     "target": "30 fps everywhere",
     "missing": [
       "Its README says it is not playable yet",
+      "Not 30 fps where the world is dense",
       "No mission has been played start to finish",
-      "A driver timeout about 7 minutes into some runs",
       "Draws from 26 console programs are dropped on 32-lane cards",
       "Shade is too dark in daylight"
     ],
@@ -1729,7 +1736,84 @@
     "sources": [
       "repo-vilocity"
     ],
-    "checked": "2026-11-27",
-    "updated": "2026-11-27"
+    "checked": "2026-11-28",
+    "updated": "2026-11-28"
+  },
+  {
+    "http": 200,
+    "stars": 27,
+    "pushed": "2026-11-28",
+    "id": "el1xr",
+    "name": "El1xr",
+    "repo": "kylepelham/El1xr",
+    "route": "xbox-layer",
+    "base": "anyxboxx",
+    "hosts": [
+      "windows",
+      "linux"
+    ],
+    "scope": "gta6",
+    "visibility": "open",
+    "state": "active",
+    "stage": 5,
+    "approach": "Bone/Nevaa’s fork of AnyXboxX. The game’s own x86-64 code runs natively, and its console system calls, Direct3D 12.X commands and RDNA 2 shaders are translated for the PC as it runs.",
+    "fps": {
+      "value": 26,
+      "text": "25.8 to 26.0 fps in 180 and 460 second runs at 4K, 21.6 to 22.4 in 110 second runs from launch"
+    },
+    "hardware": "GeForce RTX 5090, 4K output",
+    "target": "A steady 30 fps, then no hitches and no visual faults",
+    "missing": [
+      "Short of 30 fps: frames take 38 to 46 ms against 33.3",
+      "The game process peaks at 33 to 35 GB and crashes when Windows runs out of memory commit",
+      "Visual faults vary from run to run",
+      "No hardware ray tracing"
+    ],
+    "eta": null,
+    "evidence": "self-reported",
+    "note": "A contributor reports finishing the first two missions at about 2 fps on an RTX 4070 SUPER, not measured from logs.",
+    "sources": [
+      "repo-el1xr"
+    ],
+    "checked": "2026-11-28",
+    "updated": "2026-11-28"
+  },
+  {
+    "http": 200,
+    "stars": 79,
+    "pushed": "2026-11-28",
+    "id": "victory-hydra",
+    "name": "VIctory-Hydra",
+    "repo": "ToLIManl/VIctory-Hydra",
+    "route": "xbox-layer",
+    "base": "victory",
+    "hosts": [
+      "windows"
+    ],
+    "scope": "gta6",
+    "visibility": "open",
+    "state": "active",
+    "stage": 5,
+    "approach": "Merges speed, stability and shader fixes from several VIctory forks into one runtime and benchmarks each change on an RTX 3060. It adds settings that lower the game’s draw distance and detail to cut draw calls.",
+    "fps": {
+      "value": 22,
+      "text": "21.7 fps median at 1080p with frame generation off, about 43 to 48 with FSR 3 frame generation"
+    },
+    "hardware": "GeForce RTX 3060 12 GB, Ryzen 5 5600X, 32 GB RAM, 1080p output at a 0.667 render scale",
+    "target": null,
+    "missing": [
+      "Its README says it is not ready for full playthroughs",
+      "Heavy open-world streaming drops the frame rate for a while",
+      "Hitches when turning quickly",
+      "Minor visual faults"
+    ],
+    "eta": null,
+    "evidence": "self-reported",
+    "note": "It says the prologue is cleared and scores itself on PortWatch’s model. PortWatch does not rank it.",
+    "sources": [
+      "repo-victory-hydra"
+    ],
+    "checked": "2026-11-28",
+    "updated": "2026-11-28"
   }
 ]

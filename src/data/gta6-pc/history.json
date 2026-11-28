@@ -80,5 +80,17 @@
     "offline": 4,
     "sources": [],
     "note": "Several forks report 26 to 30 fps in the opening scenes on their own PCs, up from the low 20s. GTA VI starts on both PS5 routes for the first time, without a usable picture."
+  },
+  {
+    "date": "2026-11-28",
+    "stage": 5,
+    "fps": 30,
+    "fpsProject": "foxhound",
+    "privateFps": 25,
+    "tracked": 50,
+    "active": 44,
+    "offline": 6,
+    "sources": [],
+    "note": "foxhound measures a 30 fps median over a 26 minute run, still short of a steady 30. GitHub removed the two leading AMD forks with their owners’ accounts. AnyPS5 testers reach GTA VI’s setup screens."
   }
 ]

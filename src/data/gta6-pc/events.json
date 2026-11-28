@@ -413,5 +413,119 @@
       "repo-dexnom",
       "ms-gdk"
     ]
+  },
+  {
+    "id": "amd-forks-removed",
+    "date": "2026-11-27",
+    "firstSeen": "2026-11-28T20:04:34Z",
+    "kind": "takedown",
+    "title": "GitHub removes the two leading AMD forks",
+    "summary": "VIctory-7900XTX and VIctory-Belobug-AMD went offline on 27 November together with their owners’ GitHub accounts. PortWatch VI reports that GitHub removed them for a Terms of Service violation, and VGTimes reported the removal. GitHub has published no notice naming them, and neither owner has said why.",
+    "projects": [
+      "victory-7900xtx",
+      "belobug"
+    ],
+    "sources": [
+      "portwatch",
+      "vgtimes-belobug"
+    ]
+  },
+  {
+    "id": "mandy-d3d12-world",
+    "date": "2026-11-27",
+    "firstSeen": "2026-11-28T20:04:34Z",
+    "kind": "port",
+    "title": "Leonida Continued adds a layer that plays in the world",
+    "summary": "The project, now ProjectLeonida/mandy on GitHub, added a separate Direct3D 12 runtime grown from VIctory. It loads a save into the open world with the player in control at 12 to 13 fps on an RTX 4060 Ti 16 GB. Its recompiled Vulkan runtime, the one this page tracks on the recompilation route, is still not playable.",
+    "projects": [
+      "leonida-continued"
+    ],
+    "sources": [
+      "repo-leonida-continued"
+    ]
+  },
+  {
+    "id": "mac-player-control",
+    "date": "2026-11-27",
+    "firstSeen": "2026-11-28T20:04:34Z",
+    "kind": "port",
+    "title": "VIctory for macOS reaches player control",
+    "summary": "Testers on Macs from a 16 GB M1 Pro to an M5 Max now get control of the player in the prologue cell. Most frames take 0.2 to 1 second, and the best tester runs reach about 6 fps on an M1 Max with memory limits set and on an M5 Pro. The project says the game is not playable.",
+    "projects": [
+      "victory-macos"
+    ],
+    "sources": [
+      "repo-victory-macos"
+    ]
+  },
+  {
+    "id": "foxhound-30-median",
+    "date": "2026-11-28",
+    "firstSeen": "2026-11-28T20:04:34Z",
+    "kind": "port",
+    "title": "foxhound holds 30 fps at the median over a 26 minute run",
+    "summary": "A scripted run on an RTX 4070 SUPER through the opening, the first boat ride and 20 minutes of driving had a 33.3 ms median frame, the game’s 30 fps cap, with 97 of 1,175 seconds at 40 ms or more. The README says it is not a stable 30 fps yet, and a played session in a heavier scene ran at 16 to 21 fps. Ray tracing is off.",
+    "projects": [
+      "foxhound"
+    ],
+    "sources": [
+      "repo-foxhound"
+    ]
+  },
+  {
+    "id": "tuxbox-world-frame",
+    "date": "2026-11-28",
+    "firstSeen": "2026-11-28T20:04:34Z",
+    "kind": "port",
+    "title": "TuxBox draws GTA VI’s opening world on Linux",
+    "summary": "TuxBox’s README now lists GTA VI rendering the opening world scene on Linux at well under one frame a second before a GPU fault, on an RTX 4070 Ti SUPER.",
+    "projects": [
+      "tuxbox"
+    ],
+    "sources": [
+      "repo-tuxbox"
+    ]
+  },
+  {
+    "id": "anyps5-setup-screens",
+    "date": "2026-11-28",
+    "firstSeen": "2026-11-28T20:04:34Z",
+    "kind": "port",
+    "title": "AnyPS5 testers reach GTA VI’s setup screens",
+    "summary": "A contributor’s Windows build on an RTX 3070 now gets past the loading videos into the brightness, privacy and terms screens at about 30 fps, then dies in world loading. On Linux with a Radeon RX 9070 XT, a tester finished the story load and got black frames at about 9 fps with sound until the game’s watchdog fired about four and a half minutes later. Both used changes that are not merged.",
+    "projects": [
+      "anyps5"
+    ],
+    "sources": [
+      "anyps5-gta-thread"
+    ]
+  },
+  {
+    "id": "new-layers-measured",
+    "date": "2026-11-28",
+    "firstSeen": "2026-11-28T20:04:34Z",
+    "kind": "port",
+    "title": "El1xr and VIctory-Hydra publish their own measurements",
+    "summary": "El1xr, a fork of AnyXboxX, reports 21.6 to 26.0 fps at 4K on an RTX 5090, and a contributor finished the first two missions at about 2 fps on a slower card. VIctory-Hydra, which merges changes from several forks, reports a 21.7 fps median at 1080p on an RTX 3060 with frame generation off.",
+    "projects": [
+      "el1xr",
+      "victory-hydra"
+    ],
+    "sources": [
+      "repo-el1xr",
+      "repo-victory-hydra"
+    ]
+  },
+  {
+    "id": "repack-209gb",
+    "date": "2026-11-28",
+    "firstSeen": "2026-11-28T20:04:34Z",
+    "kind": "safety",
+    "title": "A 209 GB repack of the leaked files circulates",
+    "summary": "Notebookcheck reports an unofficial 208.62 GB Windows package, built from the leaked Xbox files and the VIctory layer, spreading on file-sharing networks since 26 November. It asks for 32 GB of RAM and a 16 GB card, users report 10 to 30 fps, and nobody has checked that it is safe to run.",
+    "projects": [],
+    "sources": [
+      "notebookcheck-repack"
+    ]
   }
 ]

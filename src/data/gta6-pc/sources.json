@@ -509,5 +509,51 @@
     "publisher": "GitHub",
     "label": "BetterXen repository",
     "kind": "repo"
+  },
+  "repo-el1xr": {
+    "url": "https://github.com/kylepelham/El1xr",
+    "publisher": "GitHub",
+    "label": "El1xr repository",
+    "kind": "repo"
+  },
+  "repo-victory-hydra": {
+    "url": "https://github.com/ToLIManl/VIctory-Hydra",
+    "publisher": "GitHub",
+    "label": "VIctory-Hydra repository",
+    "kind": "repo"
+  },
+  "anyps5-gta-thread": {
+    "url": "https://github.com/boykopovar/AnyPS5/discussions/27523",
+    "publisher": "GitHub",
+    "label": "AnyPS5 discussion of the title PPSA38500",
+    "kind": "repo"
+  },
+  "vgtimes-belobug": {
+    "url": "https://vgtimes.com/gaming-news/176010-github-deletes-post-promoting-ps5-emulator-amid-gta-6-port-takedowns.html",
+    "publisher": "VGTimes",
+    "label": "VGTimes on the Belobug removal",
+    "kind": "press",
+    "published": "2026-11-27"
+  },
+  "notebookcheck-repack": {
+    "url": "https://www.notebookcheck.net/Unofficial-209-GB-GTA-6-Windows-repack-reportedly-surfaces-just-one-week-after-console-launch.1462237.0.html",
+    "publisher": "Notebookcheck",
+    "label": "Notebookcheck on a 209 GB repack",
+    "kind": "press",
+    "published": "2026-11-28"
+  },
+  "sportskeeda-gdk": {
+    "url": "https://tech.sportskeeda.com/gaming-news/was-gta-6-pc-port-tech-leaked-microsoft-s-xbox-gdk-here-s-know",
+    "publisher": "Sportskeeda",
+    "label": "Sportskeeda on the kit leak claim",
+    "kind": "press",
+    "published": "2026-11-28"
+  },
+  "notebookcheck-gdk": {
+    "url": "https://www.notebookcheck.net/Xbox-GDK-leak-could-boost-GTA-6-PC-ports-unlocking-console-development-secrets.1461888.0.html",
+    "publisher": "Notebookcheck",
+    "label": "Notebookcheck on the kit leak claim",
+    "kind": "press",
+    "published": "2026-11-28"
   }
 }

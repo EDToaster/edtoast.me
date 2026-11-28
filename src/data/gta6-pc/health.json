@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-11-27T13:21:05Z",
-  "lastSuccessful": "2026-11-27T13:21:05Z",
+  "lastAttempt": "2026-11-28T20:04:34Z",
+  "lastSuccessful": "2026-11-28T20:04:34Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-11-27T13:21:05Z",
-      "lastOK": "2026-11-27T13:21:05Z",
-      "note": "Rockstar’s page lists PS5 and Xbox Series X|S with a 19 November 2026 date and does not mention PC. Rockstar’s Newswire and Take-Two’s news page could not be read today; press on 27 November reports no announcement."
+      "checked": "2026-11-28T20:04:34Z",
+      "lastOK": "2026-11-28T20:04:34Z",
+      "note": "Rockstar’s GTA VI page lists PS5 and Xbox Series X|S with a 19 November 2026 date and does not mention PC. The BBC reported on 28 November that Rockstar and Take-Two did not answer its request for comment, and no announcement about PC has appeared."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-11-27T13:21:05Z",
-      "lastOK": "2026-11-27T13:21:05Z",
-      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of the 24 that had new commits."
+      "checked": "2026-11-28T20:04:34Z",
+      "lastOK": "2026-11-28T20:04:34Z",
+      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of those with new commits. VIctory-7900XTX and VIctory-Belobug-AMD now return 404 along with their owners’ accounts. Leonida Continued moved to ProjectLeonida/mandy, and Palmetto’s owner archived it."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-11-27T13:21:05Z",
-      "lastOK": "2026-11-27T13:21:05Z",
-      "note": "Compared the list with PortWatch VI and GTA 6 PC Race and searched GitHub. Added foxhound and Vilocity. Left out cool_fox copies and small forks that publish no measurement of their own."
+      "checked": "2026-11-28T20:04:34Z",
+      "lastOK": "2026-11-28T20:04:34Z",
+      "note": "Searched GitHub with the runbook’s queries and compared PortWatch VI. GTA 6 PC Race stopped updating on 28 November. Added El1xr and VIctory-Hydra, which publish their own measurements. Left out cool_fox, whose measurement notes come from another fork, plus reposts, launchers, tracker copies, and two pages that promise a finished 60 fps port, which look like fake installers."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-11-27T13:21:05Z",
-      "lastOK": "2026-11-27T13:21:05Z",
-      "note": "GitHub has published no Take-Two notice since 24 November. The newest notice in the November folder is unrelated."
+      "checked": "2026-11-28T20:04:34Z",
+      "lastOK": "2026-11-28T20:04:34Z",
+      "note": "The November folder’s newest notices are dated 24 November, and nothing since names a Take-Two or Rockstar complaint or any tracked repository."
     },
     "press": {
       "ok": true,
-      "checked": "2026-11-27T13:21:05Z",
-      "lastOK": "2026-11-27T13:21:05Z",
-      "note": "Read TechRadar, TweakTown, Make Tech Easier, TechPowerUp, Tom’s Hardware and IGN from 26 and 27 November."
+      "checked": "2026-11-28T20:04:34Z",
+      "lastOK": "2026-11-28T20:04:34Z",
+      "note": "Read the BBC, VGTimes, Notebookcheck and Sportskeeda from 27 and 28 November. Polygon’s 27 November piece covers the multiplayer clip already listed."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-11-27T13:21:05Z",
-      "lastOK": "2026-11-27T13:21:05Z",
-      "note": "Read KytyPS5’s issue tracker and roadmap thread and AnyPS5’s discussions. Users of both report GTA VI starting, without a usable picture. shadPS4 has nothing for it."
+      "checked": "2026-11-28T20:04:34Z",
+      "lastOK": "2026-11-28T20:04:34Z",
+      "note": "Read AnyPS5’s GTA VI discussion, where testers now reach the setup screens, and KytyPS5’s issue tracker, where collaborators closed GTA VI reports and removed fake download posts as malware. Nothing for GTA VI turned up in shadPS4."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-11-27T13:21:05Z",
-      "lastOK": "2026-11-27T13:21:05Z",
-      "note": "Read Bitdefender’s 26 November report on two fake repositories, plus the earlier NordVPN kit and 355-domain reports."
+      "checked": "2026-11-28T20:04:34Z",
+      "lastOK": "2026-11-28T20:04:34Z",
+      "note": "Notebookcheck reported a 209 GB repack built from the leaked files on 28 November. Fake ‘PC port’ guide posts with paid-looking praise showed up in KytyPS5’s issue tracker, and a contributor flagged them as malware."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-11-27T23:05:22Z",
-      "lastOK": "2026-11-27T23:05:22Z",
-      "note": "Searched press, GitHub and both trackers for a leak of Microsoft’s console kit. Found one unsourced Reddit post and nothing that confirms it. Read DexNom’s public code, the November notices and the SDK rules in XCL, VIctory, OpenEra and BetterXen."
+      "checked": "2026-11-28T20:04:34Z",
+      "lastOK": "2026-11-28T20:04:34Z",
+      "note": "Read Sportskeeda and Notebookcheck on the kit claim, looked for a statement from Microsoft and found none, listed the November takedown notices and re-read the SDK rules of XCL and VIctory. Neither tracker confirms a leak, so the status stays unconfirmed."
     }
   },
   "gaps": [
