@@ -92,5 +92,17 @@
     "offline": 6,
     "sources": [],
     "note": "foxhound measures a 30 fps median over a 26 minute run, still short of a steady 30. GitHub removed the two leading AMD forks with their owners’ accounts. AnyPS5 testers reach GTA VI’s setup screens."
+  },
+  {
+    "date": "2026-11-29",
+    "stage": 5,
+    "fps": 30,
+    "fpsProject": "foxhound",
+    "privateFps": 25,
+    "tracked": 53,
+    "active": 47,
+    "offline": 6,
+    "sources": [],
+    "note": "AnyPS5 testers draw GTA VI’s 3D world for the first time, at about 0.01 fps. Leonida Continued now plays on its own Direct3D 12 layer at 16 to 18 fps, and VIctory for macOS gets past the prologue."
   }
 ]

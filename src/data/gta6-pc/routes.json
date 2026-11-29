@@ -6,7 +6,7 @@
     "platform": "Xbox Series",
     "method": "Translation",
     "how": "The Xbox Series CPU is x86-64, so the game’s code runs on a PC processor as it is. A layer loads the Xbox executable, answers its console system calls, turns the console’s Direct3D 12 into the PC’s and recompiles its GPU programs. Wine and Proton work the same way for Windows games.",
-    "standing": "The only route that plays the game. VIctory and its forks get through the prologue and early missions. The fastest open fork reports a 30 fps median over a 26 minute run on a GeForce RTX 4070 SUPER and still falls to 16 to 21 fps in heavier scenes; others run at 20 to 26 fps, mostly with ray tracing off. On 27 November GitHub removed the two leading AMD forks."
+    "standing": "The only route that plays the game. VIctory and its forks get through the prologue and early missions. The fastest open fork reports a 30 fps median over a 26 minute run on a GeForce RTX 4070 SUPER and still falls to 16 to 21 fps in heavier scenes; others run at 17 to 28 fps, mostly with ray tracing off. Leonida Continued now plays on its own layer at 16 to 18 fps. On 27 November GitHub removed the two leading AMD forks."
   },
   {
     "id": "xbox-recomp",
@@ -15,7 +15,7 @@
     "platform": "Xbox Series",
     "method": "Recompilation",
     "how": "Tools translate the executable and its shaders ahead of time and build a native Windows program around them, usually with a Vulkan renderer.",
-    "standing": "Leonida led this route until Take-Two’s takedown. Its continuations boot the game and reach its setup screens, and no recompiled build has drawn the world. Leonida Continued now also ships a separate Direct3D 12 layer that plays in the open world at 12 to 13 fps."
+    "standing": "Leonida led this route until Take-Two’s takedown. Its continuations boot the game and reach its setup screens or the story load, and no recompiled build has drawn the world. Leonida Continued moved its playable work to a Direct3D 12 layer and is now listed on that route."
   },
   {
     "id": "xbox-emulator",
@@ -33,7 +33,7 @@
     "platform": "PS5",
     "method": "Translation",
     "how": "A layer loads the PS5 executable and maps Sony’s system libraries and graphics calls to Windows, Linux or macOS. shadPS4 does this for PS4 games only.",
-    "standing": "A PS5 dump surfaced on 25 November. Since 26 November KytyPS5 users report GTA VI reaching its setup screens and start menu, then crashing as the world loads. The maintainers have not posted a result and now close GTA VI reports."
+    "standing": "A PS5 dump surfaced on 25 November. Since 26 November KytyPS5 users report GTA VI reaching its setup screens and start menu, and one got as far as the world-loading shaders before a crash. The maintainers have not posted a result and close GTA VI reports."
   },
   {
     "id": "ps5-relink",
@@ -42,6 +42,6 @@
     "platform": "PS5",
     "method": "Recompilation",
     "how": "A relinker converts the PS5 executable into a native Windows or Linux program and links it against rewritten system libraries, so no emulator runs beside the game.",
-    "standing": "Testers’ relinked AnyPS5 builds of GTA VI now reach the setup screens at about 30 fps and die in world loading, and one Linux run finished the story load to black frames. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
+    "standing": "Testers’ AnyPS5 builds now draw GTA VI’s 3D world on Windows after the story load, at about 0.01 fps with objects shown as plain boxes. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
   }
 ]

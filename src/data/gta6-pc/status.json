@@ -1,7 +1,7 @@
 {
   "verdict": "no",
   "answer": "Not yet",
-  "summary": "Rockstar has not announced a PC version of GTA VI. The fastest unofficial build made from a leaked Xbox copy now holds the game’s 30 fps cap at the median over a 26 minute run, by its own measurement with ray tracing off, and still falls to 16 to 21 fps in heavier scenes. Other forks run at 20 to 26 fps, and the consoles hold 30 throughout.",
+  "summary": "Rockstar has not announced a PC version of GTA VI. The fastest unofficial build made from a leaked Xbox copy holds the game’s 30 fps cap at the median over a 26 minute run, by its own measurement with ray tracing off, and still falls to 16 to 21 fps in heavier scenes. Other forks run at 17 to 28 fps, and the consoles hold 30 throughout. On the PS5 side, testers have drawn the world at about 0.01 fps.",
   "official": {
     "announced": false,
     "released": false,
@@ -40,5 +40,5 @@
       "Xbox Series X|S"
     ]
   },
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }

@@ -527,5 +527,65 @@
     "sources": [
       "notebookcheck-repack"
     ]
+  },
+  {
+    "id": "anyps5-world-frames",
+    "date": "2026-11-28",
+    "firstSeen": "2026-11-29T13:14:14Z",
+    "kind": "port",
+    "title": "AnyPS5 testers draw GTA VI’s 3D world",
+    "summary": "Two testers posted 3D world frames from their own AnyPS5 builds on Windows after the story load, one on an RTX 4090 and one on an RTX 3090. Frames take around 100 seconds each, objects show as plain boxes or float, and the builds depend on many unmerged changes. It is the first picture of GTA VI’s world on a PS5 route.",
+    "projects": [
+      "anyps5"
+    ],
+    "sources": [
+      "anyps5-gta-thread"
+    ]
+  },
+  {
+    "id": "mandy-layer-route",
+    "date": "2026-11-29",
+    "firstSeen": "2026-11-29T13:14:14Z",
+    "kind": "port",
+    "title": "Leonida Continued now plays on its own Direct3D 12 layer",
+    "summary": "The project measures 16 to 18 fps on an RTX 4060 Ti 16 GB at Series X settings with the game’s dynamic resolution at its lowest. Its Direct3D 12 runtime, grown from VIctory, is now how it plays, and its recompiled Vulkan runtime still stops at the story load. This page now lists it on the Xbox layer route.",
+    "projects": [
+      "leonida-continued"
+    ],
+    "sources": [
+      "repo-leonida-continued"
+    ]
+  },
+  {
+    "id": "mac-past-prologue",
+    "date": "2026-11-29",
+    "firstSeen": "2026-11-29T13:14:14Z",
+    "kind": "port",
+    "title": "VIctory for macOS gets past the prologue",
+    "summary": "On a 32 GB M1 Max, a tester played past the prison prologue into the pawn shop robbery and an airboat chase at 2 to 5 fps. The README still says the game is not playable.",
+    "projects": [
+      "victory-macos"
+    ],
+    "sources": [
+      "repo-victory-macos"
+    ]
+  },
+  {
+    "id": "new-forks-measured",
+    "date": "2026-11-29",
+    "firstSeen": "2026-11-29T13:14:14Z",
+    "kind": "port",
+    "title": "Three more forks publish their own measurements",
+    "summary": "VIctory TapIn reports a 19.9 fps median second on an 8 GB RTX 3070 and says it finished the first mission. gta6-macos-metal runs the game natively on Metal at 2 to 3 fps on a 16 GB M4. VIctory Polaris draws the world at about 3 fps on a Radeon RX 560 XT without hardware mesh shaders.",
+    "projects": [
+      "victory-tapin",
+      "gta6-macos-metal",
+      "victory-polaris"
+    ],
+    "sources": [
+      "repo-victory-tapin",
+      "repo-gta6-macos-metal",
+      "repo-victory-polaris"
+    ]
   }
 ]

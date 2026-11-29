@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-11-28T20:04:34Z",
-  "lastSuccessful": "2026-11-28T20:04:34Z",
+  "lastAttempt": "2026-11-29T13:14:14Z",
+  "lastSuccessful": "2026-11-29T13:14:14Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-11-28T20:04:34Z",
-      "lastOK": "2026-11-28T20:04:34Z",
-      "note": "Rockstar’s GTA VI page lists PS5 and Xbox Series X|S with a 19 November 2026 date and does not mention PC. The BBC reported on 28 November that Rockstar and Take-Two did not answer its request for comment, and no announcement about PC has appeared."
+      "checked": "2026-11-29T13:14:14Z",
+      "lastOK": "2026-11-29T13:14:14Z",
+      "note": "Rockstar’s GTA VI page still lists only PS5 and Xbox Series X|S. IGN wrote on 29 November that Rockstar and Take-Two have not commented on a PC version, and no announcement has appeared."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-11-28T20:04:34Z",
-      "lastOK": "2026-11-28T20:04:34Z",
-      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of those with new commits. VIctory-7900XTX and VIctory-Belobug-AMD now return 404 along with their owners’ accounts. Leonida Continued moved to ProjectLeonida/mandy, and Palmetto’s owner archived it."
+      "checked": "2026-11-29T13:14:14Z",
+      "lastOK": "2026-11-29T13:14:14Z",
+      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of those with new commits. No tracked repository went offline since the last run. Leonida Continued, now ProjectLeonida/mandy, plays on its Direct3D 12 layer, so its row moves to the layer route."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-11-28T20:04:34Z",
-      "lastOK": "2026-11-28T20:04:34Z",
-      "note": "Searched GitHub with the runbook’s queries and compared PortWatch VI. GTA 6 PC Race stopped updating on 28 November. Added El1xr and VIctory-Hydra, which publish their own measurements. Left out cool_fox, whose measurement notes come from another fork, plus reposts, launchers, tracker copies, and two pages that promise a finished 60 fps port, which look like fake installers."
+      "checked": "2026-11-29T13:14:14Z",
+      "lastOK": "2026-11-29T13:14:14Z",
+      "note": "Searched GitHub with the runbook’s queries and compared PortWatch VI. Added VIctory TapIn, gta6-macos-metal and VIctory Polaris, which publish their own measurements. Left out a private build with no stage evidence, launchers, tracker copies, forks without their own results, and two pages that promise a finished 60 fps port, which look like fake installers."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-11-28T20:04:34Z",
-      "lastOK": "2026-11-28T20:04:34Z",
-      "note": "The November folder’s newest notices are dated 24 November, and nothing since names a Take-Two or Rockstar complaint or any tracked repository."
+      "checked": "2026-11-29T13:14:14Z",
+      "lastOK": "2026-11-29T13:14:14Z",
+      "note": "GitHub’s notice repository has no commit since 25 November. The newest notices are still dated 24 November, and none names a tracked repository or kit files."
     },
     "press": {
       "ok": true,
-      "checked": "2026-11-28T20:04:34Z",
-      "lastOK": "2026-11-28T20:04:34Z",
-      "note": "Read the BBC, VGTimes, Notebookcheck and Sportskeeda from 27 and 28 November. Polygon’s 27 November piece covers the multiplayer clip already listed."
+      "checked": "2026-11-29T13:14:14Z",
+      "lastOK": "2026-11-29T13:14:14Z",
+      "note": "Read TweakTown, ZDNET, Notebookcheck and Tom’s Hardware pieces from 23 to 29 November. They repeat the takedown, the AnyPS5 post and frame rates already listed, and none changes a project’s status."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-11-28T20:04:34Z",
-      "lastOK": "2026-11-28T20:04:34Z",
-      "note": "Read AnyPS5’s GTA VI discussion, where testers now reach the setup screens, and KytyPS5’s issue tracker, where collaborators closed GTA VI reports and removed fake download posts as malware. Nothing for GTA VI turned up in shadPS4."
+      "checked": "2026-11-29T13:14:14Z",
+      "lastOK": "2026-11-29T13:14:14Z",
+      "note": "Read AnyPS5’s GTA VI discussion, where two testers now show 3D world frames on Windows at about 0.01 fps. In KytyPS5’s issue tracker a user reached world-loading shaders after patching out the game’s panic routines and then crashed. An experimental KytyPS5 fork claims local 3D rendering that nobody has verified. Nothing for GTA VI turned up in shadPS4."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-11-28T20:04:34Z",
-      "lastOK": "2026-11-28T20:04:34Z",
-      "note": "Notebookcheck reported a 209 GB repack built from the leaked files on 28 November. Fake ‘PC port’ guide posts with paid-looking praise showed up in KytyPS5’s issue tracker, and a contributor flagged them as malware."
+      "checked": "2026-11-29T13:14:14Z",
+      "lastOK": "2026-11-29T13:14:14Z",
+      "note": "ZDNET’s roundup cites 27,416 Kaspersky detections of GTA VI malware and unwanted apps since June. Another fake ‘PC port’ guide appeared in KytyPS5’s issue tracker on 29 November with bot-like praise and a command that runs a program with administrator rights, and users flagged it."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-11-28T20:04:34Z",
-      "lastOK": "2026-11-28T20:04:34Z",
-      "note": "Read Sportskeeda and Notebookcheck on the kit claim, looked for a statement from Microsoft and found none, listed the November takedown notices and re-read the SDK rules of XCL and VIctory. Neither tracker confirms a leak, so the status stays unconfirmed."
+      "checked": "2026-11-29T13:14:14Z",
+      "lastOK": "2026-11-29T13:14:14Z",
+      "note": "Looked for reporting and a Microsoft statement on the kit claim and found no confirmation or denial. GitHub’s notices still stop at 24 November with nothing about kit files. Re-read the SDK rules of XCL and VIctory, which have not changed. The status stays unconfirmed."
     }
   },
   "gaps": [

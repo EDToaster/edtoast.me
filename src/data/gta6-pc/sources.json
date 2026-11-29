@@ -555,5 +555,23 @@
     "label": "Notebookcheck on the kit leak claim",
     "kind": "press",
     "published": "2026-11-28"
+  },
+  "repo-victory-tapin": {
+    "url": "https://github.com/crbns/victory-tapin",
+    "publisher": "GitHub",
+    "label": "VIctory TapIn repository",
+    "kind": "repo"
+  },
+  "repo-gta6-macos-metal": {
+    "url": "https://github.com/Deya012/gta6-macos-metal",
+    "publisher": "GitHub",
+    "label": "gta6-macos-metal repository",
+    "kind": "repo"
+  },
+  "repo-victory-polaris": {
+    "url": "https://github.com/kalinizer/victory-polaris",
+    "publisher": "GitHub",
+    "label": "VIctory Polaris repository",
+    "kind": "repo"
   }
 }
