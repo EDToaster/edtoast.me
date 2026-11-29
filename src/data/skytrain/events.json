@@ -1776,5 +1776,69 @@
       "tl-current-alerts",
       "tl-expo-alert-mirror"
     ]
+  },
+  {
+    "id": "waterfront-cordova-platform-two-elevator-restored-nov28",
+    "published": "2026-11-28",
+    "effective": "2026-11-28",
+    "firstSeen": "2026-11-29T12:10:06Z",
+    "title": "Cordova Street elevator back in service at Waterfront",
+    "summary": "The elevator from the Cordova Street entrance to Expo Line platform 2 broke down at 5:44 p.m. on November 28. TransLink reported it back in service later that evening.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "metrotown-telford-up-escalator-nov28",
+    "published": "2026-11-28",
+    "effective": "2026-11-28",
+    "firstSeen": "2026-11-29T12:10:06Z",
+    "title": "Telford Avenue up escalator out at Metrotown",
+    "summary": "The up escalator from Metrotown’s east entrance to the Expo Line platform went out of service for repairs on November 28. TransLink gave no return time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "metrotown"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "expo-mark-v-trains-16-17-testing",
+    "published": "2026-11-27",
+    "effective": null,
+    "firstSeen": "2026-11-28T12:13:16Z",
+    "title": "Two more Mark V trains finish rounds of testing",
+    "summary": "The 16th Mark V train completed its second stage of testing and the 17th finished its first. An 18th train had arrived at the Edmonds yard in Burnaby.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "bcrtc-nov26-fleet-control",
+      "dh-mark-v-testing-nov28"
+    ]
   }
 ]

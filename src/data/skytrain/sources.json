@@ -598,5 +598,11 @@
     "publisher": "Surrey Langley SkyTrain",
     "label": "Weekly traffic advisory, November 30 to December 6",
     "authority": true
+  },
+  "dh-mark-v-testing-nov28": {
+    "url": "https://dailyhive.com/vancouver/skytrain-new-mark-v-fleet-service-numbers-update-november-2026",
+    "publisher": "Daily Hive",
+    "label": "November 28 Mark V fleet report",
+    "authority": false
   }
 }
