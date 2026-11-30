@@ -104,5 +104,17 @@
     "offline": 6,
     "sources": [],
     "note": "AnyPS5 testers draw GTA VI’s 3D world for the first time, at about 0.01 fps. Leonida Continued now plays on its own Direct3D 12 layer at 16 to 18 fps, and VIctory for macOS gets past the prologue."
+  },
+  {
+    "date": "2026-11-30",
+    "stage": 5,
+    "fps": 30,
+    "fpsProject": "foxhound",
+    "privateFps": 25,
+    "tracked": 54,
+    "active": 49,
+    "offline": 5,
+    "sources": [],
+    "note": "keylime is back on GitHub and loads the world. ScarlettPort testers finish the prologue, and a new Mac project, Halfwave, publishes its own measurements."
   }
 ]

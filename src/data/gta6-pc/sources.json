@@ -573,5 +573,25 @@
     "publisher": "GitHub",
     "label": "VIctory Polaris repository",
     "kind": "repo"
+  },
+  "repo-halfwave": {
+    "url": "https://github.com/halfwave50/VIctory-macOS-halfwave50",
+    "publisher": "GitHub",
+    "label": "Halfwave repository",
+    "kind": "repo"
+  },
+  "notebookcheck-scarlettport": {
+    "url": "https://www.notebookcheck.net/Unofficial-GTA-6-PC-project-boosts-RTX-3060-FPS-by-up-to-71-and-adds-FSR-3.1462938.0.html",
+    "publisher": "Notebookcheck",
+    "label": "Notebookcheck on ScarlettPort 0.5.9",
+    "kind": "press",
+    "published": "2026-11-30"
+  },
+  "pcguide-trojanpony": {
+    "url": "https://www.pcguide.com/news/hacker-used-fake-claude-code-skills-to-spread-malware-to-more-than-480-github-repos-including-gta-6-pc-ports/",
+    "publisher": "PC Guide",
+    "label": "PC Guide on the TrojanPony campaign",
+    "kind": "press",
+    "published": "2026-11-30"
   }
 }

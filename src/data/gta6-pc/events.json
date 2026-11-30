@@ -587,5 +587,60 @@
       "repo-gta6-macos-metal",
       "repo-victory-polaris"
     ]
+  },
+  {
+    "id": "keylime-back",
+    "date": "2026-11-30",
+    "firstSeen": "2026-11-30T13:14:19Z",
+    "kind": "port",
+    "title": "keylime is back on GitHub and loads the world",
+    "summary": "Its owner published a new repository under the same name on 30 November, four days after the old one went offline without a notice. The README says GTA VI now loads into gameplay with the HUD showing and world geometry drawing, though the picture is not right yet and the frame rate is low.",
+    "projects": [
+      "keylime"
+    ],
+    "sources": [
+      "repo-keylime"
+    ]
+  },
+  {
+    "id": "scarlettport-prologue",
+    "date": "2026-11-30",
+    "firstSeen": "2026-11-30T13:14:19Z",
+    "kind": "port",
+    "title": "ScarlettPort testers finish the prologue",
+    "summary": "Notebookcheck reports that a tester finished the prologue and reached Chapter 1 on an RTX 4060 Ti, averaging 17.4 fps over 24 samples. The project’s README lists other testers who played the whole prologue or went on into the first mission at 3 to 6 fps on older versions.",
+    "projects": [
+      "scarlettport"
+    ],
+    "sources": [
+      "notebookcheck-scarlettport",
+      "repo-scarlettport"
+    ]
+  },
+  {
+    "id": "halfwave-added",
+    "date": "2026-11-30",
+    "firstSeen": "2026-11-30T13:14:19Z",
+    "kind": "port",
+    "title": "Halfwave measures GTA VI on an M4 Pro Mac",
+    "summary": "Halfwave runs VIctory on Apple Silicon through Wine and D3DMetal and measures every change on a 48 GB MacBook Pro M4 Pro. It reports a 2.0 fps median while driving the boat in the first mission, and 3 to 5 fps in the prison and the mission’s opening cutscene.",
+    "projects": [
+      "halfwave"
+    ],
+    "sources": [
+      "repo-halfwave"
+    ]
+  },
+  {
+    "id": "trojanpony-fake-port",
+    "date": "2026-11-30",
+    "firstSeen": "2026-11-30T13:14:19Z",
+    "kind": "safety",
+    "title": "A fake GTA VI PC port on GitHub spreads a password stealer",
+    "summary": "PC Guide reports that AIR Security traced a campaign it calls TrojanPony to 487 public GitHub repositories as of 26 November. 51 of them were a fake GTA VI PC port and 50 bot-made forks of it. The malware hides behind a signed Notepad++ updater and steals passwords and tokens.",
+    "projects": [],
+    "sources": [
+      "pcguide-trojanpony"
+    ]
   }
 ]

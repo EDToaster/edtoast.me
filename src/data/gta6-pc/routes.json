@@ -42,6 +42,6 @@
     "platform": "PS5",
     "method": "Recompilation",
     "how": "A relinker converts the PS5 executable into a native Windows or Linux program and links it against rewritten system libraries, so no emulator runs beside the game.",
-    "standing": "Testers’ AnyPS5 builds now draw GTA VI’s 3D world on Windows after the story load, at about 0.01 fps with objects shown as plain boxes. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
+    "standing": "Testers’ AnyPS5 builds draw GTA VI’s 3D world on Windows after the story load, at about 0.01 to 0.04 fps, and one reached a car scene with a working pause menu. No one has player control yet. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
   }
 ]
