@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-11-29T12:16:15Z",
+  "lastAttempt": "2026-11-30T12:19:06Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": true,
-      "checked": "2026-11-29T12:16:15Z",
-      "lastOK": "2026-11-29T12:16:15Z",
-      "note": "The current ZIP and the November 27 archive are identical. Feed 26SEP_20261127 runs September 7 to January 3; importing all five rail patterns reproduced the existing stations, connections and track."
+      "checked": "2026-11-30T12:19:06Z",
+      "lastOK": "2026-11-30T12:19:06Z",
+      "note": "The current download matches the November 27 archive byte for byte. Importing feed 26SEP_20261127 reproduced all five rail patterns, stations and line connections."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-11-29T12:16:15Z",
-      "lastOK": "2026-11-29T12:16:15Z",
-      "note": "Checked the newsroom, The Buzzer, the December 2 board package, the Mayors’ Council agenda and the three rail alert feeds. TransLink reported the Waterfront elevator back in service and a separate escalator repair at Metrotown. The published return dates at Oakridge and 29th Avenue still differ between sources."
+      "checked": "2026-11-30T12:19:06Z",
+      "lastOK": "2026-11-30T12:19:06Z",
+      "note": "Read the three line alert feeds, newsroom, The Buzzer, board papers and Mayors’ Council listings. The November 29 bulletins identify three separate escalator repairs. Table 18 in the draft 2027 budget names elevator, rail and train-control replacements; the board vote is scheduled for December 2."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-11-29T12:16:15Z",
-      "lastOK": "2026-11-29T12:16:15Z",
-      "note": "Read current work, the notice archive, monthly reports and the two November notices for Broadway–City Hall. The sidewalk and water-main work and the operator’s track and test-train updates are already on the timeline. No city notice dating the Thornton Street restoration surfaced."
+      "checked": "2026-11-30T12:19:06Z",
+      "lastOK": "2026-11-30T12:19:06Z",
+      "note": "Checked current work, the construction archive, monthly reports and the Broadway–City Hall notices. The sidewalk and water-main notices are already recorded. No city notice confirming a Thornton Street restoration date surfaced."
     },
     "langley": {
-      "ok": true,
-      "checked": "2026-11-29T12:16:15Z",
+      "ok": false,
+      "checked": "2026-11-30T12:19:06Z",
       "lastOK": "2026-11-29T12:16:15Z",
-      "note": "Checked current work, archived notices and the November 27 Highway 10 and weekly traffic PDFs. The December 12 closure still stands. No replacement date was posted for the postponed Industrial Avenue work."
+      "note": "The notice index and advisory pages loaded. Fresh downloads of the weekly, Highway 10 and Industrial Avenue PDFs returned HTTP 502. Cached copies could be read; the December 12 closure and December 4 change at 189 Street are already recorded. PDF revisions could not be ruled out."
     },
     "province": {
       "ok": true,
-      "checked": "2026-11-29T12:16:15Z",
-      "lastOK": "2026-11-29T12:16:15Z",
-      "note": "Checked B.C. government and ministry releases and the transportation minister’s November 24 mandate. The Newton direction is already on the timeline. No new passenger-project approval or funding decision surfaced."
+      "checked": "2026-11-30T12:19:06Z",
+      "lastOK": "2026-11-30T12:19:06Z",
+      "note": "Read the ministry releases and the November 24 transportation mandate. The direction to advance SkyTrain to Newton is already recorded. No construction funding decision surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-11-29T12:16:15Z",
-      "lastOK": "2026-11-29T12:16:15Z",
-      "note": "Checked the city newsroom, council actions, the November 23 agenda and the earlier Newton motion. Council directed staff to advance the extension; no new vote on construction funding surfaced."
+      "checked": "2026-11-30T12:19:06Z",
+      "lastOK": "2026-11-30T12:19:06Z",
+      "note": "Reviewed the city newsroom, the adopted November 9 Newton motion and the November 23 agenda. The motion directs staff to advance the extension; no construction appropriation surfaced."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-11-29T12:16:15Z",
-      "lastOK": "2026-11-29T12:16:15Z",
-      "note": "Read the annual report, city news and notices, November 24 council and committee agendas, and the December 1 committee agenda. No new public decision on the proposed passenger branch surfaced."
+      "checked": "2026-11-30T12:19:06Z",
+      "lastOK": "2026-11-30T12:19:06Z",
+      "note": "Checked the annual report, city news, November 24 council and committee agendas and the December 1 committee agenda. None records a new decision on the proposed passenger branch."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-11-29T12:16:15Z",
-      "lastOK": "2026-11-29T12:16:15Z",
-      "note": "Checked the UBC project timeline, Vancouver’s extension and Cambie Corridor pages, the November council agenda and local funding coverage. No new approval for the UBC extension or an infill station surfaced."
+      "checked": "2026-11-30T12:19:06Z",
+      "lastOK": "2026-11-30T12:19:06Z",
+      "note": "Read the UBC project timeline, Vancouver’s UBC extension and Cambie Corridor pages, and the November 17 and December 1 council agendas. No new SkyTrain funding or station decision surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-11-29T12:16:15Z",
-      "lastOK": "2026-11-29T12:16:15Z",
-      "note": "Checked the corridor and council pages and read the November 23 North Vancouver agenda package, including the Transportation Network Plan update. No decision selecting rail technology or a crossing alignment surfaced."
+      "checked": "2026-11-30T12:19:06Z",
+      "lastOK": "2026-11-30T12:19:06Z",
+      "note": "Read the Burrard Inlet corridor material and the November 23 North Vancouver council agenda package. No decision selecting SkyTrain or a crossing alignment surfaced."
     },
     "local": {
       "ok": false,
-      "checked": "2026-11-29T12:16:15Z",
+      "checked": "2026-11-30T12:19:06Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index still returns HTTP 404. Its Transportation index and November 28 Mark V report loaded, as did local reports on the Langley Bypass and Fleetwood Flyer. The 15 trains in service were already recorded; two other trains had cleared separate rounds of testing."
+      "note": "Daily Hive’s Mapped index returned HTTP 404. Its Transportation index, individual local reports and the November 29 Weekly Alternative Buzzer were accessible. The digest repeated earlier coverage; the Burnaby fire report was published November 4."
     }
   },
   "gaps": [

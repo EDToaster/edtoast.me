@@ -604,5 +604,11 @@
     "publisher": "Daily Hive",
     "label": "November 28 Mark V fleet report",
     "authority": false
+  },
+  "tl-2027-draft-capital-renewals": {
+    "url": "https://www.translink.ca/-/media/translink/documents/about-translink/governance-and-board/board-of-directors/board-minutes-and-reports/2026/december/public_board_meeting_december_2.pdf#page=57",
+    "publisher": "TransLink",
+    "label": "Proposed 2027 capital projects, Table 18",
+    "authority": true
   }
 }

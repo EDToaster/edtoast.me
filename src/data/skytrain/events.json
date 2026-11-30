@@ -1840,5 +1840,130 @@
       "bcrtc-nov26-fleet-control",
       "dh-mark-v-testing-nov28"
     ]
+  },
+  {
+    "id": "burrard-concourse-down-escalator-nov29",
+    "published": "2026-11-29",
+    "firstSeen": "2026-11-30T12:10:37Z",
+    "effective": "2026-11-29",
+    "title": "Down escalator to the concourse out at Burrard",
+    "summary": "TransLink listed the down escalator from the Compass ticket machines to the concourse for repairs starting at 8:20 a.m. on November 29.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "burrard"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "stadium-chinatown-beatty-up-escalator-nov29",
+    "published": "2026-11-29",
+    "firstSeen": "2026-11-30T12:10:37Z",
+    "effective": "2026-11-29",
+    "title": "Beatty Street up escalator out at Stadium–Chinatown",
+    "summary": "The up escalator from the Compass ticket machines to Beatty Street closed for repairs at 8:20 a.m. on November 29.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "stadium-chinatown"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "waterfront-howe-up-escalator-nov29",
+    "published": "2026-11-29",
+    "firstSeen": "2026-11-30T12:10:37Z",
+    "effective": "2026-11-29",
+    "title": "Howe Street up escalator out at Waterfront",
+    "summary": "On November 29, TransLink reported that the up escalator from the Expo Line ticket machines to the Howe Street entrance was out for repairs. The notice gave no return time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "draft-2027-expo-millennium-elevator-renewal",
+    "published": "2026-11-27",
+    "firstSeen": "2026-11-29T12:11:54Z",
+    "effective": null,
+    "title": "TransLink proposes replacing nine SkyTrain elevators",
+    "summary": "The draft 2027 budget puts the full cost at $16.5 million, with $70,000 in spending proposed for 2027. It names the Expo and Millennium lines but leaves the station locations unspecified.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "tl-2027-draft-capital-renewals"
+    ]
+  },
+  {
+    "id": "draft-2027-expo-millennium-rail-renewals",
+    "published": "2026-11-27",
+    "firstSeen": "2026-11-29T12:11:54Z",
+    "effective": null,
+    "title": "Draft budget calls for replacing 40 km of power rail on the original Millennium Line",
+    "summary": "TransLink also proposes replacing up to 1.2 km of linear induction motor rail on the Expo Line and renewing running rails and rail pads on both lines. The board is due to consider the budget on December 2.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "tl-2027-draft-capital-renewals"
+    ]
+  },
+  {
+    "id": "draft-2027-millennium-train-control-renewal",
+    "published": "2026-11-27",
+    "firstSeen": "2026-11-29T12:11:54Z",
+    "effective": null,
+    "title": "TransLink proposes replacing Millennium Line train controls",
+    "summary": "TransLink’s draft budget puts the cost of replacing automatic train-control equipment on the Millennium Line at $28.7 million. Of that, $2.63 million would be spent in 2027.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "tl-2027-draft-capital-renewals"
+    ]
   }
 ]
