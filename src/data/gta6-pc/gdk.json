@@ -1,13 +1,13 @@
 {
   "status": "unconfirmed",
   "confirmedBy": [],
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "summary": "A Reddit post on 27 November says Microsoft’s confidential Xbox development kit has leaked and will speed up the GTA VI ports. Sportskeeda checked the claim on 28 November and called it unverified, and no outlet has confirmed a leak from its own reporting. If the kit is out, it would help the Xbox layers draw the game correctly with less guesswork, and it would do little for frame rates. The answer at the top of this page stays the same.",
   "claim": {
     "text": [
       "The post went up on r/pcmasterrace at 22:09 UTC on 27 November with a screenshot of a file list for the October 2026 kit and a chart rating what a leak would fix. Its author named no source beyond a chat server and pointed readers at DexNom’s fork of VIctory. This page does not link to the post, because threads like it collect links to files.",
       "On 28 November Sportskeeda looked into it and called the leak unverified: the commit the post cited is DexNom’s own Radeon code, the fork it named holds no kit files, and its author said the illustration was made with AI. Notebookcheck wrote the same day that the kit had leaked, citing a single post on X, and did not say it had seen the files. Microsoft has said nothing, and GitHub’s published notices still stop at 24 November with nothing about kit files. PortWatch VI repeats the claim in its headlines without confirming it.",
-      "By 30 November other outlets had repeated the claim as reported, citing Reddit, and none had confirmed it from its own checking. Microsoft has still said nothing, and GitHub has published no notice about kit files. A fact-check post on X argues that the claim grew from a one-line comment into an AI-made chart. This page cannot check that, so the status stays unconfirmed."
+      "By 1 December fact-checks such as Shattered’s still listed the claim as unconfirmed, and no outlet had confirmed it from its own checking. Microsoft has still said nothing, and GitHub has published no notice about kit files. One blog reports that the original poster said the chart that spread the claim was AI-made. This page cannot check that, so the status stays unconfirmed."
     ],
     "sources": [
       "sportskeeda-gdk",

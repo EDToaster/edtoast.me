@@ -116,5 +116,17 @@
     "offline": 5,
     "sources": [],
     "note": "keylime is back on GitHub and loads the world. ScarlettPort testers finish the prologue, and a new Mac project, Halfwave, publishes its own measurements."
+  },
+  {
+    "date": "2026-12-01",
+    "stage": 5,
+    "fps": 30,
+    "fpsProject": "foxhound",
+    "privateFps": 25,
+    "tracked": 54,
+    "active": 47,
+    "offline": 7,
+    "sources": [],
+    "note": "VItoriaBr and Native VIctory for macOS go offline without a notice. Five Star Recomp reaches player control at about 8 fps, and ScarlettPort 0.6.0 measures 12 to 17 fps."
   }
 ]

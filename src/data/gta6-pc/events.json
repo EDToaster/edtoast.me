@@ -642,5 +642,35 @@
     "sources": [
       "pcguide-trojanpony"
     ]
+  },
+  {
+    "id": "two-forks-offline",
+    "date": "2026-12-01",
+    "firstSeen": "2026-12-01T13:13:34Z",
+    "kind": "takedown",
+    "title": "VItoriaBr and Native VIctory for macOS go offline",
+    "summary": "Both repositories returned 404 on 1 December while their owners’ accounts stayed up, and GitHub has published no notice for either. VItoriaBr had reached the first story mission on NVIDIA cards, and its owner opened a new repository named VitoriaBr2.0 the same day. Native VIctory’s owner had said on 28 November that work was moving to a private repository.",
+    "projects": [
+      "vitoriabr",
+      "native-victory-macos"
+    ],
+    "sources": [
+      "repo-vitoriabr",
+      "repo-native-victory-macos"
+    ]
+  },
+  {
+    "id": "five-star-control",
+    "date": "2026-12-01",
+    "firstSeen": "2026-12-01T13:13:34Z",
+    "kind": "port",
+    "title": "Five Star Recomp reaches player control",
+    "summary": "Its README now says GTA VI reaches the first moment of control in the prison, where the character answers a gamepad or keyboard and mouse. It runs at about eight frames a second on an RTX 4090, and parts of the picture are still wrong.",
+    "projects": [
+      "five-star-recomp"
+    ],
+    "sources": [
+      "repo-five-star-recomp"
+    ]
   }
 ]

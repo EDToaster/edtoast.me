@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-11-30T13:14:19Z",
-  "lastSuccessful": "2026-11-30T13:14:19Z",
+  "lastAttempt": "2026-12-01T13:13:34Z",
+  "lastSuccessful": "2026-12-01T13:13:34Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-11-30T13:14:19Z",
-      "lastOK": "2026-11-30T13:14:19Z",
-      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S. Coverage from 29 and 30 November, including IGN, repeats that Rockstar and Take-Two have not announced a PC version, and no new statement has appeared."
+      "checked": "2026-12-01T13:13:34Z",
+      "lastOK": "2026-12-01T13:13:34Z",
+      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S. Coverage from 30 November and 1 December, including Eurogamer, heise and TweakTown, repeats that Rockstar and Take-Two have not announced a PC version, and no new statement has appeared."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-11-30T13:14:19Z",
-      "lastOK": "2026-11-30T13:14:19Z",
-      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of the 22 with new commits. keylime answers again: its owner published a new repository under the same name on 30 November. No tracked repository went offline. Palmetto stays archived."
+      "checked": "2026-12-01T13:13:34Z",
+      "lastOK": "2026-12-01T13:13:34Z",
+      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of the 22 with new commits. VItoriaBr and Native VIctory for macOS now return 404 while their owners’ accounts stay up. gta6-macos-metal moved to a new name under the same owner. Palmetto stays archived."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-11-30T13:14:19Z",
-      "lastOK": "2026-11-30T13:14:19Z",
-      "note": "Searched GitHub with the runbook’s queries and compared PortWatch VI; GTA 6 PC Race has not updated since 28 November. Added Halfwave, a Mac project that publishes its own measurements. Left out a foxhound rebase that reports the same scenes, launchers, mod menus, save tools, reposts, and a batch of new pages offering trainers or a finished port, which look like fake installers."
+      "checked": "2026-12-01T13:13:34Z",
+      "lastOK": "2026-12-01T13:13:34Z",
+      "note": "Searched GitHub with the runbook’s queries and compared PortWatch VI. Left out Project GTAC, a repository created on 1 December that holds only a README claiming 60 fps with no code or measurements, along with Uilian’s new VitoriaBr2.0, which has no measurements yet, small forks that repeat known builds, launchers, save tools, mod menus and pages that look like fake installers."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-11-30T13:14:19Z",
-      "lastOK": "2026-11-30T13:14:19Z",
-      "note": "GitHub’s notice repository has no commit since 25 November. The newest notices are still dated 24 November, and none names a tracked repository or kit files."
+      "checked": "2026-12-01T13:13:34Z",
+      "lastOK": "2026-12-01T13:13:34Z",
+      "note": "GitHub’s notice repository added one notice on 30 November, unrelated to GTA VI. No notice names a tracked repository or kit files. The 3,007 repositories in this week’s coverage are the Leonida notice of 24 November, already listed."
     },
     "press": {
       "ok": true,
-      "checked": "2026-11-30T13:14:19Z",
-      "lastOK": "2026-11-30T13:14:19Z",
-      "note": "Read Notebookcheck on ScarlettPort 0.5.9 and the prologue report, TweakTown on a private native Mac boot by a developer called JB with no code or frame rate published, and PC Guide on a malware campaign. Other 29 and 30 November pieces repeat the takedown and figures already listed."
+      "checked": "2026-12-01T13:13:34Z",
+      "lastOK": "2026-12-01T13:13:34Z",
+      "note": "Read TweakTown on ScarlettPort 0.6.0. Other 30 November and 1 December pieces, including IGN, Tom’s Hardware, Notebookcheck and Mashable, repeat the Leonida takedown and figures already listed."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-11-30T13:14:19Z",
-      "lastOK": "2026-11-30T13:14:19Z",
-      "note": "Read AnyPS5’s GTA VI discussion: one tester now reaches the world in under two minutes at about 0.04 fps on an RTX 3090, another reaches a car scene with a working pause menu on an RTX 3080 Laptop, and no one has player control. KytyPS5 users on an RTX 4090 still crash after Continue, and three more fake guide posts appeared in its tracker. Nothing for GTA VI turned up in shadPS4."
+      "checked": "2026-12-01T13:13:34Z",
+      "lastOK": "2026-12-01T13:13:34Z",
+      "note": "Read AnyPS5’s GTA VI discussion: world frames still take 26 to 30 seconds on an RTX 3090, a Linux RTX 4080 host now runs an hour past the story menu before a GPU wait stalls it, and no one has correct colours or player control. KytyPS5’s collaborators closed the GTA VI reports again, saying the game cannot be dumped legally yet. Nothing for GTA VI turned up in shadPS4."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-11-30T13:14:19Z",
-      "lastOK": "2026-11-30T13:14:19Z",
-      "note": "PC Guide reported AIR Security’s TrojanPony campaign, which put a password stealer into 487 GitHub repositories, 51 of them a fake GTA VI PC port and its bot-made forks. LevelUp repeated NordVPN’s scam kit findings, which this page already lists."
+      "checked": "2026-12-01T13:13:34Z",
+      "lastOK": "2026-12-01T13:13:34Z",
+      "note": "Looked for new reports of fake downloads. Coverage from 30 November and 1 December repeats the Bitdefender, NordVPN and TrojanPony findings this page already lists."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-11-30T13:14:19Z",
-      "lastOK": "2026-11-30T13:14:19Z",
-      "note": "Looked for reporting and a Microsoft statement on the kit claim. GBAtemp and iXBT repeated it as reported, citing Reddit, and Shattered and WindowsForum still call it unconfirmed. Microsoft has said nothing, and GitHub has published no notice about kit files. The SDK rules of XCL and VIctory are unchanged, and keylime’s returned README says it holds no console SDK code."
+      "checked": "2026-12-01T13:13:34Z",
+      "lastOK": "2026-12-01T13:13:34Z",
+      "note": "Looked for reporting and a Microsoft statement on the kit claim. Shattered and WindowsForum still call it unconfirmed, and one blog reports that the original poster said the chart behind it was AI-made. Microsoft has said nothing, and GitHub has published no notice about kit files. The SDK rules of XCL and Five Star Recomp are unchanged."
     }
   },
   "gaps": [
