@@ -1965,5 +1965,256 @@
     "sources": [
       "tl-2027-draft-capital-renewals"
     ]
+  },
+  {
+    "id": "arbutus-final-traffic-deck-removed",
+    "published": "2026-11-30",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-01T12:10:41Z",
+    "title": "Crews remove the last Broadway road deck at Arbutus",
+    "summary": "Workers lifted the last temporary road deck sections at Arbutus in November and are backfilling above the station. Across the Broadway Subway project, crews removed more than 400 panels and 80 girders.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "arbutus"
+    ],
+    "segments": [],
+    "sources": [
+      "bspwork",
+      "dh-broadway-decks-nov30"
+    ]
+  },
+  {
+    "id": "royal-oak-new-elevator-nov30",
+    "published": "2026-11-30",
+    "effective": "2026-11-30",
+    "firstSeen": "2026-12-01T12:10:39Z",
+    "title": "Royal Oak’s replacement elevator opens",
+    "summary": "TransLink announced on November 30 that riders could use the new elevator to the Expo Line platform. It has glass doors and 20% more space than the old elevator.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "royal-oak"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror",
+      "tl-elevator-program"
+    ]
+  },
+  {
+    "id": "royal-oak-beresford-elevator-out-nov30",
+    "published": "2026-11-30",
+    "effective": "2026-11-30",
+    "firstSeen": "2026-12-01T12:10:39Z",
+    "title": "Royal Oak elevator goes out of service later that day",
+    "summary": "After announcing the replacement elevator that morning, TransLink reported that the Beresford Street entrance-to-platform elevator was out of service that evening. The alert gave no return time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "royal-oak"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "royal-oak-edmonds-track-work-nov30-dec3",
+    "published": "2026-11-30",
+    "effective": "2026-11-30",
+    "firstSeen": "2026-12-01T12:10:39Z",
+    "title": "Four nights of single-track service at Royal Oak and Edmonds",
+    "summary": "Trains in both directions use platform 2 at both stations from 9:30 p.m. on November 30 and December 3, and from 11:30 p.m. on December 1 and 2, until the last train each night. TransLink advises allowing up to 15 extra minutes through Royal Oak.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "royal-oak",
+      "edmonds"
+    ],
+    "segments": [
+      "expo:royal-oak~edmonds"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "new-westminster-platform-one-up-escalator-dec1",
+    "published": "2026-11-30",
+    "effective": "2026-12-01",
+    "firstSeen": "2026-12-01T12:10:39Z",
+    "title": "Up escalator to platform 1 at New Westminster scheduled for maintenance",
+    "summary": "The up escalator from the concourse to the Waterfront-bound platform is scheduled to close from 8 a.m. December 1 to 4 p.m. December 2.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "new-westminster"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "scott-road-east-up-escalator-dec1",
+    "published": "2026-11-30",
+    "effective": "2026-12-01",
+    "firstSeen": "2026-12-01T12:10:39Z",
+    "title": "East-side up escalator at Scott Road scheduled for maintenance",
+    "summary": "TransLink plans to close the up escalator from the east-side ticket machines to the platform at 8 a.m. December 1. It is due back at 4 p.m. December 2.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "scott-road"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "patterson-up-escalator-dec1",
+    "published": "2026-11-30",
+    "effective": "2026-12-01",
+    "firstSeen": "2026-12-01T12:10:39Z",
+    "title": "Patterson’s up escalator scheduled to close December 1",
+    "summary": "Maintenance on the escalator from the ticket machines to the platform is scheduled for 8 a.m. December 1 through 4 p.m. December 2. The station elevator is already closed for replacement.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "patterson"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror",
+      "tl-elevator-program"
+    ]
+  },
+  {
+    "id": "waterfront-concourse-down-escalator-dec1",
+    "published": "2026-11-30",
+    "effective": "2026-12-01",
+    "firstSeen": "2026-12-01T12:10:39Z",
+    "title": "Down escalator from Waterfront’s SeaBus concourse to the Expo platform scheduled to close",
+    "summary": "The Expo Line escalator is scheduled for maintenance from 8 a.m. December 1 to 4 p.m. December 2.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "inlet-centre-barnet-north-down-escalator-dec1",
+    "published": "2026-11-30",
+    "effective": "2026-12-01",
+    "firstSeen": "2026-12-01T12:10:39Z",
+    "title": "Four days of escalator work at Inlet Centre’s north entrance",
+    "summary": "TransLink scheduled maintenance on the down escalator from the north side of Barnet Highway to the VCC–Clark-bound platform. The closure runs from 8 a.m. December 1 to 4 p.m. December 4.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "inlet-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "lafarge-lake-douglas-platform-elevator-dec1",
+    "published": "2026-11-30",
+    "effective": "2026-12-01",
+    "firstSeen": "2026-12-01T12:10:39Z",
+    "title": "Platform elevator at Lafarge Lake–Douglas scheduled for maintenance",
+    "summary": "The elevator from street level to the Millennium Line platform is scheduled to close at 8 a.m. December 1 and return at 4 p.m. December 2.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "lafarge-lake-douglas"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "canada-single-track-king-edward-olympic-village-nov29",
+    "published": "2026-11-29",
+    "effective": "2026-11-29",
+    "firstSeen": "2026-12-01T12:11:53Z",
+    "title": "Canada Line resumes regular service after Sunday morning delays",
+    "summary": "A technical issue put trains on one track between King Edward and Olympic Village at 6:51 a.m. on November 29. Riders had to change trains at King Edward. TransLink reported full service restored at 11:40 a.m.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "king-edward",
+      "broadway-city-hall",
+      "olympic-village"
+    ],
+    "segments": [
+      "canada:olympic-village~broadway-city-hall",
+      "canada:broadway-city-hall~king-edward"
+    ],
+    "sources": [
+      "tl-canada-alert-mirror"
+    ]
   }
 ]

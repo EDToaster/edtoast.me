@@ -610,5 +610,23 @@
     "publisher": "TransLink",
     "label": "Proposed 2027 capital projects, Table 18",
     "authority": true
+  },
+  "dh-broadway-decks-nov30": {
+    "url": "https://dailyhive.com/vancouver/broadway-subway-construction-progress-one-year-countdown-opening",
+    "publisher": "Daily Hive",
+    "label": "November 30 Broadway Subway progress report",
+    "authority": false
+  },
+  "tl-waterfront-stall-post-nov29": {
+    "url": "https://x.com/TransLink/status/2127136423337742495",
+    "publisher": "TransLink on X",
+    "label": "November 29 Waterfront service alert",
+    "authority": false
+  },
+  "tl-lougheed-platform-directions": {
+    "url": "https://www.translink.ca/news/2018/june/translink%20launches%20summer%20service%20changes%20june%2025",
+    "publisher": "TransLink",
+    "label": "Lougheed platform directions",
+    "authority": true
   }
 }

@@ -59,5 +59,29 @@
     ],
     "firstSeen": "2026-11-25T12:08:08Z",
     "reason": "TransLink’s replacement page now lists spring 2027 for the 29th Avenue elevator. Its September 16 release estimated four months from September 29. No dated revision surfaced; keep the original notice and check when TransLink announced the longer schedule."
+  },
+  {
+    "id": "lougheed-west-mezzanine-escalator-platform-wording",
+    "firstSeen": "2026-12-01T12:10:39Z",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror",
+      "tl-lougheed-platform-directions"
+    ],
+    "reason": "The November 27 notice named platform 3 toward VCC–Clark. The revised November 30 bulletin names the same mall entrance and work hours but calls the destination the Evergreen Extension platform. Check the escalator’s platform number before changing the original entry or recording a second closure."
+  },
+  {
+    "id": "waterfront-stalled-train-nov29-post",
+    "firstSeen": "2026-12-01T12:10:56Z",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-waterfront-stall-post-nov29"
+    ],
+    "reason": "TransLink’s November 29 post reports an Expo Line delay at 1:21 p.m. after a train stalled at Waterfront. The post is on X, outside the atlas’s approved official domains. Look for an archived operator bulletin or independent report before publishing the incident."
   }
 ]
