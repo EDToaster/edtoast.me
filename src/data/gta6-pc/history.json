@@ -128,5 +128,17 @@
     "offline": 7,
     "sources": [],
     "note": "VItoriaBr and Native VIctory for macOS go offline without a notice. Five Star Recomp reaches player control at about 8 fps, and ScarlettPort 0.6.0 measures 12 to 17 fps."
+  },
+  {
+    "date": "2026-12-02",
+    "stage": 5,
+    "fps": 30,
+    "fpsProject": "foxhound",
+    "privateFps": 25,
+    "tracked": 54,
+    "active": 32,
+    "offline": 22,
+    "sources": [],
+    "note": "Take-Two’s 1 December notices had GitHub block about 7,800 repositories, including VIctory and twelve other tracked projects. Leonida Legacy and Five Star Recomp went offline on 2 December without a notice."
   }
 ]

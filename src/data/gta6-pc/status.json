@@ -1,7 +1,7 @@
 {
   "verdict": "no",
   "answer": "Not yet",
-  "summary": "Rockstar has not announced a PC version of GTA VI. The fastest unofficial build made from a leaked Xbox copy holds the game’s 30 fps cap at the median over a 26 minute run, by its own measurement with ray tracing off, and still falls to 16 to 21 fps in heavier scenes. Other forks run at 17 to 28 fps, and the consoles hold 30 throughout. On the PS5 side, testers have drawn the world at about 0.01 fps.",
+  "summary": "Rockstar has not announced a PC version of GTA VI. The fastest unofficial build made from a leaked Xbox copy holds the game’s 30 fps cap at the median over a 26 minute run, by its own measurement with ray tracing off, and still falls to 16 to 21 fps in heavier scenes. On 1 December Take-Two had about 7,800 repositories blocked on GitHub, including VIctory and most of its best-known forks. Builds still online run at 16 to 24 fps, and the consoles hold 30 throughout. On the PS5 side, testers have drawn the world at about 0.07 fps.",
   "official": {
     "announced": false,
     "released": false,
@@ -14,11 +14,13 @@
   },
   "unofficial": {
     "eta": "No project gives a date. The leaker predicted more than 30 fps within a week of 19 November, and a tracker account on X guessed 30 fps around the weekend of 28 November. On 28 November foxhound measured a 30 fps median over a 26 minute run on an RTX 4070 SUPER and said it is not a stable 30 yet. Nobody has measured a steady 30 fps across the game.",
-    "caveat": "Every unofficial build needs the game’s Xbox files, which so far exist outside a console only as the leaked copy. Take-Two treats the projects as copyright infringement and has had the largest one removed. On 27 November GitHub also removed two leading AMD forks with their owners’ accounts, without a published notice.",
+    "caveat": "Every unofficial build needs the game’s Xbox files, which so far exist outside a console only as the leaked copy. Take-Two treats the projects as copyright infringement. It had Leonida removed on 24 November, and on 1 December ten more notices had GitHub block about 7,800 repositories, including VIctory and most of its leading forks. GitHub upheld the copyright claims and found the anti-circumvention claim insufficient. Several other repositories have gone offline without a published notice.",
     "sources": [
       "pcgamer-leak",
       "techradar-chapter1",
       "dmca-leonida",
+      "dmca-dec-victory",
+      "notebookcheck-7800",
       "repo-foxhound",
       "vgtimes-belobug"
     ]
@@ -41,5 +43,5 @@
       "Xbox Series X|S"
     ]
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-02"
 }

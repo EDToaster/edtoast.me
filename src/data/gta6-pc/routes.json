@@ -6,7 +6,7 @@
     "platform": "Xbox Series",
     "method": "Translation",
     "how": "The Xbox Series CPU is x86-64, so the game’s code runs on a PC processor as it is. A layer loads the Xbox executable, answers its console system calls, turns the console’s Direct3D 12 into the PC’s and recompiles its GPU programs. Wine and Proton work the same way for Windows games.",
-    "standing": "The only route that plays the game. VIctory and its forks get through the prologue and early missions. The fastest open fork reports a 30 fps median over a 26 minute run on a GeForce RTX 4070 SUPER and still falls to 16 to 21 fps in heavier scenes; others run at 17 to 28 fps, mostly with ray tracing off. Leonida Continued now plays on its own layer at 16 to 18 fps. On 27 November GitHub removed the two leading AMD forks."
+    "standing": "The only route that plays the game. On 1 December Take-Two had VIctory and most of its leading forks removed from GitHub. foxhound, still online, reports a 30 fps median over a 26 minute run on a GeForce RTX 4070 SUPER and still falls to 16 to 21 fps in heavier scenes. Other open builds still online run at 16 to 24 fps, mostly with ray tracing off, and Leonida Continued plays on its own layer at 16 to 18 fps."
   },
   {
     "id": "xbox-recomp",
@@ -42,6 +42,6 @@
     "platform": "PS5",
     "method": "Recompilation",
     "how": "A relinker converts the PS5 executable into a native Windows or Linux program and links it against rewritten system libraries, so no emulator runs beside the game.",
-    "standing": "Testers’ AnyPS5 builds draw GTA VI’s 3D world on Windows after the story load, at about 0.01 to 0.04 fps, and one reached a car scene with a working pause menu. No one has player control yet. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
+    "standing": "Testers’ AnyPS5 builds draw GTA VI’s 3D world on Windows after the story load. The fastest runs now take 13 to 15 seconds a frame, about 0.07 fps, and one tester reports correct world and character colours on an older build. No one has player control yet. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
   }
 ]

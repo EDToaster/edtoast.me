@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-01T13:13:34Z",
-  "lastSuccessful": "2026-12-01T13:13:34Z",
+  "lastAttempt": "2026-12-02T13:13:58Z",
+  "lastSuccessful": "2026-12-02T13:13:58Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-01T13:13:34Z",
-      "lastOK": "2026-12-01T13:13:34Z",
-      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S. Coverage from 30 November and 1 December, including Eurogamer, heise and TweakTown, repeats that Rockstar and Take-Two have not announced a PC version, and no new statement has appeared."
+      "checked": "2026-12-02T13:13:58Z",
+      "lastOK": "2026-12-02T13:13:58Z",
+      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S. Coverage of the 1 December takedowns repeats that Rockstar and Take-Two have not announced a PC version."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-01T13:13:34Z",
-      "lastOK": "2026-12-01T13:13:34Z",
-      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of the 22 with new commits. VItoriaBr and Native VIctory for macOS now return 404 while their owners’ accounts stay up. gta6-macos-metal moved to a new name under the same owner. Palmetto stays archived."
+      "checked": "2026-12-02T13:13:58Z",
+      "lastOK": "2026-12-02T13:13:58Z",
+      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of those with new commits. Thirteen tracked repositories now return HTTP 451, each blocked on 1 December with GitHub naming a Take-Two notice. Leonida Legacy and Five Star Recomp return 404 while their owners’ accounts stay up. VIctory-Hydra published v2.0 with new measurements, and VIctory-RDNA says it is moving to a new repository. Palmetto stays archived."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-01T13:13:34Z",
-      "lastOK": "2026-12-01T13:13:34Z",
-      "note": "Searched GitHub with the runbook’s queries and compared PortWatch VI. Left out Project GTAC, a repository created on 1 December that holds only a README claiming 60 fps with no code or measurements, along with Uilian’s new VitoriaBr2.0, which has no measurements yet, small forks that repeat known builds, launchers, save tools, mod menus and pages that look like fake installers."
+      "checked": "2026-12-02T13:13:58Z",
+      "lastOK": "2026-12-02T13:13:58Z",
+      "note": "Searched GitHub with the runbook’s queries and compared PortWatch VI. Left out XSEmu, which TechSpot covered on 1 December: its README calls it a launcher around XCL and makes no claims for any game. Also left out Leila and other launchers, Copperframe until it publishes measurements, pages that look like fake ports, and small forks that repeat known builds."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-01T13:13:34Z",
-      "lastOK": "2026-12-01T13:13:34Z",
-      "note": "GitHub’s notice repository added one notice on 30 November, unrelated to GTA VI. No notice names a tracked repository or kit files. The 3,007 repositories in this week’s coverage are the Leonida notice of 24 November, already listed."
+      "checked": "2026-12-02T13:13:58Z",
+      "lastOK": "2026-12-02T13:13:58Z",
+      "note": "GitHub published eleven Take-Two notices on 1 December. Ten cover GTA VI port repositories with networks that add up to about 7,800, including thirteen tracked projects; the eleventh covers a remake of an in-game arcade game. None mentions kit files."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-01T13:13:34Z",
-      "lastOK": "2026-12-01T13:13:34Z",
-      "note": "Read TweakTown on ScarlettPort 0.6.0. Other 30 November and 1 December pieces, including IGN, Tom’s Hardware, Notebookcheck and Mashable, repeat the Leonida takedown and figures already listed."
+      "checked": "2026-12-02T13:13:58Z",
+      "lastOK": "2026-12-02T13:13:58Z",
+      "note": "Read Notebookcheck, XDA and TweakTown on the 1 December takedowns, TechSpot on XSEmu, and Dexerto and GamesRadar on foxhound’s developer losing and regaining an AI coding subscription."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-01T13:13:34Z",
-      "lastOK": "2026-12-01T13:13:34Z",
-      "note": "Read AnyPS5’s GTA VI discussion: world frames still take 26 to 30 seconds on an RTX 3090, a Linux RTX 4080 host now runs an hour past the story menu before a GPU wait stalls it, and no one has correct colours or player control. KytyPS5’s collaborators closed the GTA VI reports again, saying the game cannot be dumped legally yet. Nothing for GTA VI turned up in shadPS4."
+      "checked": "2026-12-02T13:13:58Z",
+      "lastOK": "2026-12-02T13:13:58Z",
+      "note": "Read AnyPS5’s GTA VI discussion: world frames are down to about 13 to 15 seconds on an RTX 3090 and an RTX 4080, one 20 minute run finished without a crash, and one tester on an older tree reports correct colours. Nobody has player control. KytyPS5’s new GTA VI reports still stop at the menus or crash. Nothing for GTA VI turned up in shadPS4."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-01T13:13:34Z",
-      "lastOK": "2026-12-01T13:13:34Z",
-      "note": "Looked for new reports of fake downloads. Coverage from 30 November and 1 December repeats the Bitdefender, NordVPN and TrojanPony findings this page already lists."
+      "checked": "2026-12-02T13:13:58Z",
+      "lastOK": "2026-12-02T13:13:58Z",
+      "note": "Looked for new reports of fake downloads. Coverage from 30 November to 2 December repeats the Bitdefender, NordVPN and TrojanPony findings this page already lists."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-01T13:13:34Z",
-      "lastOK": "2026-12-01T13:13:34Z",
-      "note": "Looked for reporting and a Microsoft statement on the kit claim. Shattered and WindowsForum still call it unconfirmed, and one blog reports that the original poster said the chart behind it was AI-made. Microsoft has said nothing, and GitHub has published no notice about kit files. The SDK rules of XCL and Five Star Recomp are unchanged."
+      "checked": "2026-12-02T13:13:58Z",
+      "lastOK": "2026-12-02T13:13:58Z",
+      "note": "Looked for reporting and a Microsoft statement on the kit claim. Nobody has confirmed it from their own checking, VGTimes calls it unverified, and Microsoft has said nothing. The 1 December notices say nothing about kit files."
     }
   },
   "gaps": [

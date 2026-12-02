@@ -672,5 +672,58 @@
     "sources": [
       "repo-five-star-recomp"
     ]
+  },
+  {
+    "id": "takedown-wave-dec1",
+    "date": "2026-12-01",
+    "firstSeen": "2026-12-02T13:13:58Z",
+    "kind": "takedown",
+    "title": "Take-Two’s second wave removes VIctory and about 7,800 repositories",
+    "summary": "GitHub published ten Take-Two notices against GTA VI port repositories on 1 December, covering networks of about 7,800 repositories, among them VIctory’s 2.7k and VIctory-NVIDIA’s 3.4k. Thirteen tracked projects were blocked, including ScarlettPort, Vice-Tay, KLBF Lab, AnyXboxX and victory-fork. Take-Two says the projects decompile and recompile leaked console builds and break Rockstar’s terms, and calls “bring your own files” misleading. GitHub found the anti-circumvention claim insufficient but upheld the other copyright claims. An eleventh notice the same day covered a remake of an in-game arcade game.",
+    "projects": [
+      "victory",
+      "dexnom",
+      "vice-tay",
+      "victory-nvidia",
+      "anyxboxx",
+      "klbf-lab",
+      "vi-br-port",
+      "vilocity",
+      "victory-fork",
+      "victory-nvidia-8gb",
+      "victory-amd",
+      "scarlettport",
+      "halfwave"
+    ],
+    "sources": [
+      "dmca-dec-victory",
+      "dmca-dec-vice-tay",
+      "dmca-dec-victory-nvidia",
+      "dmca-dec-anyxboxx",
+      "dmca-dec-klbf-lab",
+      "dmca-dec-vi-br-port",
+      "dmca-dec-vilocity",
+      "dmca-dec-victory-fork",
+      "dmca-dec-scarlettport",
+      "dmca-dec-halfwave",
+      "notebookcheck-7800",
+      "xda-7800"
+    ]
+  },
+  {
+    "id": "legacy-fivestar-offline",
+    "date": "2026-12-02",
+    "firstSeen": "2026-12-02T13:13:58Z",
+    "kind": "takedown",
+    "title": "Leonida Legacy and Five Star Recomp go offline",
+    "summary": "Both repositories returned 404 on 2 December while their owners’ accounts stayed up, and GitHub has published no notice for either. Five Star Recomp had reported player control at about 8 fps the day before.",
+    "projects": [
+      "leonida-legacy",
+      "five-star-recomp"
+    ],
+    "sources": [
+      "repo-leonida-legacy",
+      "repo-five-star-recomp"
+    ]
   }
 ]

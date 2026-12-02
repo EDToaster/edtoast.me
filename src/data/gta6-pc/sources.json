@@ -600,5 +600,109 @@
     "label": "TweakTown on ScarlettPort 0.6.0",
     "kind": "press",
     "published": "2026-11-30"
+  },
+  "dmca-dec-vice-tay": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against Vice-Tay, 1 December",
+    "kind": "primary",
+    "published": "2026-12-01"
+  },
+  "dmca-dec-victory-nvidia": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against VIctory-NVIDIA, 1 December",
+    "kind": "primary",
+    "published": "2026-12-01"
+  },
+  "dmca-dec-anyxboxx": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-3.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against AnyXboxX, 1 December",
+    "kind": "primary",
+    "published": "2026-12-01"
+  },
+  "dmca-dec-klbf-lab": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-4.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against KLBF Lab, 1 December",
+    "kind": "primary",
+    "published": "2026-12-01"
+  },
+  "dmca-dec-vi-br-port": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-5.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against VI-BR-PORT, 1 December",
+    "kind": "primary",
+    "published": "2026-12-01"
+  },
+  "dmca-dec-victory": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against VIctory, 1 December",
+    "kind": "primary",
+    "published": "2026-12-01"
+  },
+  "dmca-dec-vilocity": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-7.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against Vilocity, 1 December",
+    "kind": "primary",
+    "published": "2026-12-01"
+  },
+  "dmca-dec-victory-fork": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-8.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against victory-fork, 1 December",
+    "kind": "primary",
+    "published": "2026-12-01"
+  },
+  "dmca-dec-scarlettport": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-9.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against ScarlettPort, 1 December",
+    "kind": "primary",
+    "published": "2026-12-01"
+  },
+  "dmca-dec-halfwave": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-10.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against Halfwave, 1 December",
+    "kind": "primary",
+    "published": "2026-12-01"
+  },
+  "dmca-december": {
+    "url": "https://github.com/github/dmca/tree/master/2026/12",
+    "publisher": "GitHub DMCA repository",
+    "label": "GitHub’s December takedown notices",
+    "kind": "primary"
+  },
+  "notebookcheck-7800": {
+    "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html",
+    "publisher": "Notebookcheck",
+    "label": "Notebookcheck on the 7,800 repository takedown",
+    "kind": "press",
+    "published": "2026-12-01"
+  },
+  "xda-7800": {
+    "url": "https://www.xda-developers.com/rockstars-biggest-gta-6-dmca-takedown-yet-wipes-7800-pc-ports-off-github/",
+    "publisher": "XDA",
+    "label": "XDA on Take-Two’s biggest takedown",
+    "kind": "press",
+    "published": "2026-12-02"
+  },
+  "dexerto-foxhound": {
+    "url": "https://www.dexerto.com/gta/unofficial-gta-6-pc-port-braces-for-legal-takedown-after-dev-maxes-out-their-companys-claude-subscription-3433190/",
+    "publisher": "Dexerto",
+    "label": "Dexerto on foxhound’s developer",
+    "kind": "press",
+    "published": "2026-12-01"
+  },
+  "vgtimes-gdk": {
+    "url": "https://vgtimes.com/gaming-news/176235-leaked-xbox-tools-could-speed-up-unofficial-gta-vi-pc-porting.html",
+    "publisher": "VGTimes",
+    "label": "VGTimes on the kit leak claim",
+    "kind": "press",
+    "published": "2026-11-30"
   }
 }
