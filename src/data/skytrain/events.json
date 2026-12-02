@@ -2216,5 +2216,72 @@
     "sources": [
       "tl-canada-alert-mirror"
     ]
+  },
+  {
+    "id": "granville-dunsmuir-centre-escalator-dec2",
+    "published": "2026-12-01",
+    "effective": "2026-12-02",
+    "firstSeen": "2026-12-02T12:10:27Z",
+    "title": "Granville’s centre escalator at Dunsmuir scheduled for maintenance",
+    "summary": "TransLink scheduled work on the escalator between the concourse and the westbound Expo Line platform from 8 a.m. December 2 to 4 p.m. December 3.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "granville"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "holdom-eastbound-up-escalator-dec2",
+    "published": "2026-12-01",
+    "effective": "2026-12-02",
+    "firstSeen": "2026-12-02T12:10:27Z",
+    "title": "Escalator work at Holdom’s eastbound platform",
+    "summary": "The up escalator from the ticket machines to the Lafarge Lake–Douglas-bound platform is scheduled to close at 8 a.m. December 2 and return at 4 p.m. December 3.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "holdom"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "oakridge-street-elevator-november-estimate-withdrawn",
+    "published": "2026-12-01",
+    "effective": null,
+    "firstSeen": "2026-12-02T12:10:27Z",
+    "title": "Oakridge–41st Avenue elevator closure extends past November",
+    "summary": "TransLink dropped the November reopening estimate from its December 1 alert. The station upgrade page lists the street-level elevator as closed through the end of January 2027. Riders who need an elevator can use King Edward or Langara–49th Avenue.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "oakridge-41st-avenue"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror",
+      "tl-oakridge-project"
+    ]
   }
 ]

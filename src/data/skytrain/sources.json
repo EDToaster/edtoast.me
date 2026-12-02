@@ -628,5 +628,41 @@
     "publisher": "TransLink",
     "label": "Lougheed platform directions",
     "authority": true
+  },
+  "tl-royal-oak-lift-nov30-return-post": {
+    "url": "https://x.com/TransLink/status/2127540285433372910",
+    "publisher": "TransLink on X",
+    "label": "November 30 Royal Oak elevator update",
+    "authority": false
+  },
+  "tl-royal-oak-lift-dec1-out-post": {
+    "url": "https://x.com/TransLink/status/2127816825366872203",
+    "publisher": "TransLink on X",
+    "label": "December 1 Royal Oak repair notice",
+    "authority": false
+  },
+  "tl-royal-oak-lift-dec1-return-post": {
+    "url": "https://x.com/TransLink/status/2127833048104173719",
+    "publisher": "TransLink on X",
+    "label": "December 1 Royal Oak return to service",
+    "authority": false
+  },
+  "tl-bridgeport-lift-dec1-return-post": {
+    "url": "https://x.com/TransLink/status/2127832597606564296",
+    "publisher": "TransLink on X",
+    "label": "December 1 Bridgeport elevator update",
+    "authority": false
+  },
+  "tl-yaletown-lift-dec1-out-post": {
+    "url": "https://x.com/TransLink/status/2127855802845163547",
+    "publisher": "TransLink on X",
+    "label": "December 1 Yaletown–Roundhouse repair notice",
+    "authority": false
+  },
+  "tl-lougheed-lift-nov28-return-post": {
+    "url": "https://x.com/TransLink/status/2126762090454991339",
+    "publisher": "TransLink on X",
+    "label": "November 28 Lougheed platform 3 elevator update",
+    "authority": false
   }
 }

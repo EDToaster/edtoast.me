@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-01T12:16:47Z",
+  "lastAttempt": "2026-12-02T12:17:23Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": true,
-      "checked": "2026-12-01T12:16:47Z",
-      "lastOK": "2026-12-01T12:16:47Z",
-      "note": "The November 27 archive and the current download are byte-identical. Feed 26SEP_20261127 runs through January 3. Importing the rail service reproduced all five patterns, stations and connections."
+      "checked": "2026-12-02T12:17:23Z",
+      "lastOK": "2026-12-02T12:17:23Z",
+      "note": "The November 27 dated feed matches the current download byte for byte. Its five SkyTrain patterns, station connections and track geometry match the atlas."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-01T12:16:47Z",
-      "lastOK": "2026-12-01T12:16:47Z",
-      "note": "Read the three rail feeds, newsroom, board papers, Mayors’ Council listings and elevator program. TransLink announced the new Royal Oak elevator and later reported an outage. Checked the next maintenance windows against the original notices. The board’s 2027 budget vote is still scheduled for December 2."
+      "checked": "2026-12-02T12:17:23Z",
+      "lastOK": "2026-12-02T12:17:23Z",
+      "note": "Read all three line feeds, station alerts, the elevator program and the December 2 board agenda. Granville and Holdom have new escalator notices. Oakridge’s revised alert drops the November estimate; the project page still expects the street elevator to stay closed through January. The 9 a.m. board meeting had not started at collection time. A social follow-up says the November 29 stalled train at Waterfront was cleared; there is still no separate bulletin for that incident."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-01T12:16:47Z",
-      "lastOK": "2026-12-01T12:16:47Z",
-      "note": "Checked current work, the notice archive and monthly reports. The project office confirms the Arbutus road deck is gone and crews are backfilling. A new local report dates the final removal to November. No dated city notice on Thornton Street restoration surfaced."
+      "checked": "2026-12-02T12:17:23Z",
+      "lastOK": "2026-12-02T12:17:23Z",
+      "note": "Checked current work, the construction archive, monthly reports and the Arbutus notice against local reporting. The final road deck removal is already recorded. The Thornton Street report quotes residents; no dated City restoration notice surfaced."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-01T12:16:47Z",
-      "lastOK": "2026-12-01T12:16:47Z",
-      "note": "The weekly, Highway 10 and Industrial Avenue PDFs all loaded fresh. The December 4 access change at 189 Street, the December 12 Highway 10 closure and the Industrial Avenue postponement match the timeline. No replacement date appeared in current work or the archive."
+      "checked": "2026-12-02T12:17:23Z",
+      "lastOK": "2026-12-02T12:17:23Z",
+      "note": "Read the November 27 weekly and revised Highway 10 PDFs, the Industrial Avenue postponement and the current and archived notice listings. The official schedule still puts the full Highway 10 closure on December 12. The Township’s supplemental closures link returned 404; the project office’s notices were available."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-01T12:16:47Z",
-      "lastOK": "2026-12-01T12:16:47Z",
-      "note": "Read the ministry releases and the transportation minister’s November 24 mandate. It directs work on Newton with TransLink, Surrey and Ottawa. No authorization for a construction budget or new extension start surfaced."
+      "checked": "2026-12-02T12:17:23Z",
+      "lastOK": "2026-12-02T12:17:23Z",
+      "note": "Read the provincial releases, the Surrey–Langley construction update and the transportation minister’s November 24 mandate. The direction to advance Newton does not identify a construction appropriation."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-01T12:16:47Z",
-      "lastOK": "2026-12-01T12:16:47Z",
-      "note": "Reviewed the city newsroom and action items, the adopted November 9 council minutes and the November 23 public hearing agenda. No new appropriation for the Newton extension surfaced."
+      "checked": "2026-12-02T12:17:23Z",
+      "lastOK": "2026-12-02T12:17:23Z",
+      "note": "Reviewed the city newsroom, the November 9 council minutes and the November 23 public hearing agenda. Council’s motion to advance SkyTrain to Newton is already recorded. No subsequent funding vote surfaced."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-01T12:16:47Z",
-      "lastOK": "2026-12-01T12:16:47Z",
-      "note": "Checked city news, public notices, the annual report, November 24 council and committee agendas and the December 1 committee agenda. The public items contained no new decision on the proposed SkyTrain branch."
+      "checked": "2026-12-02T12:17:23Z",
+      "lastOK": "2026-12-02T12:17:23Z",
+      "note": "Read the public notices, city news, annual report, November 24 council and committee material and December 1 committee agenda. The public items give no new decision on the passenger spur."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-01T12:16:47Z",
-      "lastOK": "2026-12-01T12:16:47Z",
-      "note": "Read the UBC project timeline, Vancouver’s extension and Cambie Corridor pages and the December 1 city council agenda. No new station or funding decision surfaced for the proposed UBC extension or Cambie infill stations."
+      "checked": "2026-12-02T12:17:23Z",
+      "lastOK": "2026-12-02T12:17:23Z",
+      "note": "Reviewed UBC’s project status, Vancouver’s UBC and Cambie Corridor pages and the December 1 council agenda. No new funding or station decision surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-01T12:16:47Z",
-      "lastOK": "2026-12-01T12:16:47Z",
-      "note": "Checked the corridor study and North Shore Connects pages. North Vancouver’s November 23 council minutes record a Transportation Network Plan update. No rail technology or crossing alignment was selected."
+      "checked": "2026-12-02T12:17:23Z",
+      "lastOK": "2026-12-02T12:17:23Z",
+      "note": "Checked the Burrard Inlet study, North Shore Connects and North Vancouver’s November 23 council minutes. The transportation plan update did not select a SkyTrain crossing."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-01T12:16:47Z",
+      "checked": "2026-12-02T12:17:23Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index still returned HTTP 404. Its Transportation section and full Broadway Subway report loaded, as did local reporting on the Surrey–Langley gantry. The new Newton column advocates a faster schedule; it reports no funding decision."
+      "note": "Daily Hive’s Mapped index returned 404. Its Transportation section and full Broadway Subway report loaded. For Highway 10, the project office’s November 27 revision supersedes the older closure dates in local coverage."
     }
   },
   "gaps": [

@@ -83,5 +83,52 @@
       "tl-waterfront-stall-post-nov29"
     ],
     "reason": "TransLink’s November 29 post reports an Expo Line delay at 1:21 p.m. after a train stalled at Waterfront. The post is on X, outside the atlas’s approved official domains. Look for an archived operator bulletin or independent report before publishing the incident."
+  },
+  {
+    "id": "royal-oak-elevator-repair-sequence-dec1",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-royal-oak-lift-nov30-return-post",
+      "tl-royal-oak-lift-dec1-out-post",
+      "tl-royal-oak-lift-dec1-return-post"
+    ],
+    "firstSeen": "2026-12-02T12:12:56Z",
+    "reason": "TransLink posted a November 30 return to service, then a repair and a return for the Beresford Street elevator on December 1. Check the sequence against an archived station bulletin before assigning those updates to the known November 30 outage or to a separate repair."
+  },
+  {
+    "id": "bridgeport-street-elevator-return-dec1",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-bridgeport-lift-dec1-return-post"
+    ],
+    "firstSeen": "2026-12-02T12:12:55Z",
+    "reason": "TransLink reported on X that the street-to-concourse elevator at Bridgeport was back in service on December 1. No archived station bulletin confirming the return surfaced."
+  },
+  {
+    "id": "yaletown-street-elevator-repair-dec1",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-yaletown-lift-dec1-out-post"
+    ],
+    "firstSeen": "2026-12-02T12:12:55Z",
+    "reason": "TransLink reported a repair to the street-to-concourse elevator at Yaletown–Roundhouse on December 1. Only the operator’s social post surfaced; check an archived Canada Line notice for the outage and its duration."
+  },
+  {
+    "id": "lougheed-platform-three-elevator-return-nov28",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-lougheed-lift-nov28-return-post",
+      "tl-millennium-alert-mirror"
+    ],
+    "firstSeen": "2026-12-02T12:14:01Z",
+    "reason": "TransLink’s November 28 social post says the platform 3 elevator at Lougheed was back in service. The November 27 outage is documented; no separate station bulletin confirming the return surfaced. The mall escalator is a different piece of equipment."
   }
 ]
