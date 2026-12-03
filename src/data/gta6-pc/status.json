@@ -1,19 +1,21 @@
 {
   "verdict": "no",
   "answer": "Not yet",
-  "summary": "Rockstar has not announced a PC version of GTA VI. The fastest unofficial build made from a leaked Xbox copy holds the game’s 30 fps cap at the median over a 26 minute run, by its own measurement with ray tracing off, and still falls to 16 to 21 fps in heavier scenes. On 1 December Take-Two had about 7,800 repositories blocked on GitHub, including VIctory and most of its best-known forks. Builds still online run at 16 to 24 fps, and the consoles hold 30 throughout. On the PS5 side, testers have drawn the world at about 0.07 fps.",
+  "summary": "Rockstar has not announced a PC version of GTA VI, though Take-Two’s 1 December takedown notices refer to its coming commercial release. Unofficial builds made from a leaked Xbox copy now report medians above the console’s 30 fps on a Radeon RX 9070 XT, 43 fps over a 3-hour Linux session and 47 in Windows benchmark spots, by their own measurement with ray tracing off; NVIDIA builds report about 24 to 34. On 1 December Take-Two had about 7,800 repositories blocked on GitHub, and on the PS5 side a tester reached player control at about 0.03 fps.",
   "official": {
     "announced": false,
     "released": false,
     "window": "Early 2027, reported",
-    "note": "Rockstar lists only PS5 and Xbox Series X|S. GamesBeat reported in October that a PC version is planned for the first three months of 2027, citing four unnamed sources. Rockstar has not confirmed it.",
+    "note": "Rockstar lists only PS5 and Xbox Series X|S. GamesBeat reported in October that a PC version is planned for the first three months of 2027, citing four unnamed sources. Take-Two’s 1 December takedown notices describe the ports as aiming at a PC build before Take-Two’s commercial release. Neither company has announced a PC version or given a date.",
     "sources": [
       "rockstar-vi",
-      "gamesbeat-q1"
+      "gamesbeat-q1",
+      "dmca-dec-victory",
+      "gamesradar-commercial"
     ]
   },
   "unofficial": {
-    "eta": "No project gives a date. The leaker predicted more than 30 fps within a week of 19 November, and a tracker account on X guessed 30 fps around the weekend of 28 November. On 28 November foxhound measured a 30 fps median over a 26 minute run on an RTX 4070 SUPER and said it is not a stable 30 yet. Nobody has measured a steady 30 fps across the game.",
+    "eta": "No project gives a date. On 28 November foxhound measured a 30 fps median over a 26 minute run on an RTX 4070 SUPER. On 2 December SlaktarnVI reported a 43.1 fps median over a 3-hour open-world session on one Radeon RX 9070 XT PC under Linux, with the slowest tenth at 35.3. Nobody outside the projects has confirmed a build that matches the console.",
     "caveat": "Every unofficial build needs the game’s Xbox files, which so far exist outside a console only as the leaked copy. Take-Two treats the projects as copyright infringement. It had Leonida removed on 24 November, and on 1 December ten more notices had GitHub block about 7,800 repositories, including VIctory and most of its leading forks. GitHub upheld the copyright claims and found the anti-circumvention claim insufficient. Several other repositories have gone offline without a published notice.",
     "sources": [
       "pcgamer-leak",
@@ -22,17 +24,20 @@
       "dmca-dec-victory",
       "notebookcheck-7800",
       "repo-foxhound",
-      "vgtimes-belobug"
+      "vgtimes-belobug",
+      "repo-slaktarnvi",
+      "repo-revictory"
     ]
   },
   "safety": {
-    "note": "Nothing here is a download, and no installer for a PC version exists. Security researchers have traced more than 355 websites offering fake GTA VI launchers and found a ready-made malware kit sold to scammers. Fake “KytyPS5 GTA 6” installers and cloned repositories with a zip file in place of code use the real projects’ names. Bitdefender found two GitHub pages that told visitors to paste a command into an administrator terminal. AIR Security found a fake GTA VI PC port on GitHub, copied into 50 bot-made forks, that installs a password stealer. A 209 GB repack of the leaked files is also circulating, and nobody has checked that it is safe. Never run a command that a download page gives you.",
+    "note": "Nothing here is a download, and no installer for a PC version exists. Security researchers have traced more than 355 websites offering fake GTA VI launchers and found a ready-made malware kit sold to scammers. Fake “KytyPS5 GTA 6” installers and cloned repositories with a zip file in place of code use the real projects’ names. Bitdefender found two GitHub pages that told visitors to paste a command into an administrator terminal. AIR Security found a fake GTA VI PC port on GitHub, copied into 50 bot-made forks, that installs a password stealer. A 209 GB repack of the leaked files is also circulating, and nobody has checked that it is safe. After the takedowns, a Reddit user warned that an unofficial website using VIctory-NVIDIA’s name gives out a modified archive that may steal passwords. Never run a command that a download page gives you.",
     "sources": [
       "techradar-malware",
       "csn-fakes",
       "bitdefender-clickfix",
       "notebookcheck-repack",
-      "pcguide-trojanpony"
+      "pcguide-trojanpony",
+      "twistedvoxel-fake-site"
     ]
   },
   "console": {
@@ -43,5 +48,5 @@
       "Xbox Series X|S"
     ]
   },
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }

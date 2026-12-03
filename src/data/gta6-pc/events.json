@@ -725,5 +725,65 @@
       "repo-leonida-legacy",
       "repo-five-star-recomp"
     ]
+  },
+  {
+    "id": "takedown-notices-commercial-release",
+    "date": "2026-12-01",
+    "firstSeen": "2026-12-03T13:14:22Z",
+    "kind": "official",
+    "title": "Take-Two’s notices refer to a commercial PC release",
+    "summary": "All ten of Take-Two’s 1 December notices against port repositories say the projects aim at a working PC build of GTA VI before Take-Two’s commercial release. GamesRadar+ calls it the first acknowledgement of a PC version, and IGN quotes the same line. Neither Rockstar nor Take-Two has announced a PC version or given a date.",
+    "projects": [],
+    "sources": [
+      "dmca-dec-victory",
+      "gamesradar-commercial",
+      "ign-7900"
+    ]
+  },
+  {
+    "id": "fake-victory-nvidia-site",
+    "date": "2026-12-02",
+    "firstSeen": "2026-12-03T13:14:22Z",
+    "kind": "safety",
+    "title": "A fake VIctory-NVIDIA website hands out a suspected password stealer",
+    "summary": "Twisted Voxel reports a Reddit user’s warning that an unofficial website using VIctory-NVIDIA’s name gives out a modified archive with fake Qt library files that run hidden scripts at launch. The user suspects an information stealer and advised anyone who ran it to change their passwords from another device and reinstall Windows.",
+    "projects": [],
+    "sources": [
+      "twistedvoxel-fake-site"
+    ]
+  },
+  {
+    "id": "anyps5-control",
+    "date": "2026-12-02",
+    "firstSeen": "2026-12-03T13:14:22Z",
+    "kind": "port",
+    "title": "AnyPS5 tester reaches player control in GTA VI",
+    "summary": "A tester in AnyPS5’s GTA VI discussion reports walking the character in an interior on an RTX 4080 with 16 GB. Control came about 2.5 hours after launch at 0.02 to 0.03 fps, in one boot with a local bypass, with no HUD, a very dark picture and broken audio.",
+    "projects": [
+      "anyps5"
+    ],
+    "sources": [
+      "anyps5-gta-thread"
+    ]
+  },
+  {
+    "id": "surviving-forks-added",
+    "date": "2026-12-03",
+    "firstSeen": "2026-12-03T13:14:22Z",
+    "kind": "port",
+    "title": "Surviving VIctory forks report more than 30 fps",
+    "summary": "Four forks outside the blocked networks are now tracked. Linux builds on VIctory-xmem report medians of 35 to 43 fps on Radeon cards, SlaktarnVI over a 3-hour session, and ReVIctory reports 47 in Windows benchmark spots on an RX 9070 XT. VIctory-Neo reports 34 standing and 28 walking on an RTX 3090 Ti. All are their own measurements with ray tracing off.",
+    "projects": [
+      "victory-xmem",
+      "slaktarnvi",
+      "revictory",
+      "victory-neo"
+    ],
+    "sources": [
+      "repo-victory-xmem",
+      "repo-slaktarnvi",
+      "repo-revictory",
+      "repo-victory-neo"
+    ]
   }
 ]

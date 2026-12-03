@@ -140,5 +140,17 @@
     "offline": 22,
     "sources": [],
     "note": "Take-Two’s 1 December notices had GitHub block about 7,800 repositories, including VIctory and twelve other tracked projects. Leonida Legacy and Five Star Recomp went offline on 2 December without a notice."
+  },
+  {
+    "date": "2026-12-03",
+    "stage": 5,
+    "fps": 47,
+    "fpsProject": "revictory",
+    "privateFps": 25,
+    "tracked": 58,
+    "active": 36,
+    "offline": 22,
+    "sources": [],
+    "note": "Added four VIctory forks outside the blocked networks; two Radeon builds report medians of 43 and 47 fps by their own measurement. Take-Two’s notices refer to a coming commercial PC release, an AnyPS5 tester reached player control, and a fake VIctory-NVIDIA website is handing out a suspected password stealer."
   }
 ]

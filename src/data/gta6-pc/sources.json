@@ -704,5 +704,50 @@
     "label": "VGTimes on the kit leak claim",
     "kind": "press",
     "published": "2026-11-30"
+  },
+  "gamesradar-commercial": {
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+    "publisher": "GamesRadar+",
+    "label": "GamesRadar+ on the commercial release wording",
+    "kind": "press",
+    "published": "2026-12-02"
+  },
+  "ign-7900": {
+    "url": "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
+    "publisher": "IGN",
+    "label": "IGN on the takedowns and Take-Two’s wording",
+    "kind": "press",
+    "published": "2026-12-02"
+  },
+  "twistedvoxel-fake-site": {
+    "url": "https://twistedvoxel.com/gta-vi-pc-port-github-dmca-takedown/",
+    "publisher": "Twisted Voxel",
+    "label": "Twisted Voxel on VIctory-NVIDIA and a fake website",
+    "kind": "press",
+    "published": "2026-12-02"
+  },
+  "repo-victory-xmem": {
+    "url": "https://github.com/lobomfz/VIctory-xmem",
+    "publisher": "GitHub",
+    "label": "VIctory-xmem repository",
+    "kind": "repo"
+  },
+  "repo-slaktarnvi": {
+    "url": "https://github.com/Slaktarn700/SlaktarnVI",
+    "publisher": "GitHub",
+    "label": "SlaktarnVI repository",
+    "kind": "repo"
+  },
+  "repo-revictory": {
+    "url": "https://github.com/ReTerryDavis/ReVIctory",
+    "publisher": "GitHub",
+    "label": "ReVIctory repository",
+    "kind": "repo"
+  },
+  "repo-victory-neo": {
+    "url": "https://github.com/KyleS98/VIctory-Neo",
+    "publisher": "GitHub",
+    "label": "VIctory-Neo repository",
+    "kind": "repo"
   }
 }
