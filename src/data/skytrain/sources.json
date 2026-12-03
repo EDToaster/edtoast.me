@@ -664,5 +664,35 @@
     "publisher": "TransLink on X",
     "label": "November 28 Lougheed platform 3 elevator update",
     "authority": false
+  },
+  "bsp-cityhall-catch-basins-dec2": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Catch-basin-installation-at-Broadway-City-Hall-Station-includes-night-work.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "Cambie crosswalk drainage notice",
+    "authority": true
+  },
+  "sls-fraser-highway15-dec1": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS-20261201-Traffic-Update-at-Fraser-Highway-and-Highway-15.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "Revised Highway 15 turn restrictions",
+    "authority": true
+  },
+  "sls-precast-hours-dec2": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS-20261202-Extended-Hours-at-Precast-Concrete-Facility.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "Guideway plant’s revised overnight hours",
+    "authority": true
+  },
+  "tl-evergreen-decade": {
+    "url": "https://www.translink.ca/news/2026/december/evergreen%20extension%2010%20years%20of%20tri-cities%20growth",
+    "publisher": "TransLink",
+    "label": "Ten years of Evergreen boardings",
+    "authority": true
+  },
+  "board-2027-budget-vote-dec2": {
+    "url": "https://surreynowleader.com/2026/12/02/translink-expects-to-spend-2-8b-in-2027/",
+    "publisher": "Surrey Now-Leader",
+    "label": "December 2 board vote",
+    "authority": false
   }
 }

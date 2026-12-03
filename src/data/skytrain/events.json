@@ -2283,5 +2283,274 @@
       "tl-canada-alert-mirror",
       "tl-oakridge-project"
     ]
+  },
+  {
+    "id": "board-2027-skytrain-service-budget-adopted",
+    "published": "2026-12-02",
+    "effective": "2026-12-02",
+    "firstSeen": "2026-12-03T12:11:35Z",
+    "title": "TransLink board approves 2027 budget with longer Millennium Line trains planned",
+    "summary": "The board approved the operating and capital budget on December 2. The service plan calls for four-car Millennium Line trains and one extra Waterfront to Richmond–Brighouse trip in each peak period when the Broadway Subway opens.",
+    "projects": [
+      "network",
+      "broadway"
+    ],
+    "lines": [
+      "millennium",
+      "canada"
+    ],
+    "stations": [
+      "waterfront",
+      "richmond-brighouse"
+    ],
+    "segments": [],
+    "sources": [
+      "board-2027-budget-vote-dec2",
+      "tl-2027-proposed-rail-service",
+      "tl-2027-draft-capital-renewals"
+    ]
+  },
+  {
+    "id": "evergreen-first-decade-boardings",
+    "published": "2026-12-02",
+    "effective": null,
+    "firstSeen": "2026-12-03T12:11:37Z",
+    "title": "TransLink counts more than 56 million boardings in Evergreen’s first decade",
+    "summary": "Burquitlam was the busiest of the six, with 3.5 million entries and exits in the past 12 months. The extension’s busiest day was June 24, when Canada played Switzerland at BC Place.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "burquitlam",
+      "moody-centre",
+      "inlet-centre",
+      "coquitlam-central",
+      "lincoln",
+      "lafarge-lake-douglas"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-evergreen-decade"
+    ]
+  },
+  {
+    "id": "broadway-city-hall-catch-basins-dec2",
+    "published": "2026-12-02",
+    "effective": "2026-12-02",
+    "firstSeen": "2026-12-03T12:10:24Z",
+    "title": "Overnight drainage work at Broadway and Cambie",
+    "summary": "Crews planned to install catch basins beside the east crosswalk between 7 p.m. December 2 and 7 a.m. December 4. Northbound Cambie narrows to one lane at Broadway, and pedestrians may be directed around the work.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-cityhall-catch-basins-dec2"
+    ]
+  },
+  {
+    "id": "fraser-highway15-revised-turns-dec1",
+    "published": "2026-12-01",
+    "effective": "2026-12-01",
+    "firstSeen": "2026-12-03T12:10:24Z",
+    "title": "New dates for overnight turn restrictions at Highway 15",
+    "summary": "For guideway work, crews scheduled the northbound Highway 15 right turn onto Fraser Highway to close December 1 to 4, and the eastbound Fraser Highway right turn onto Highway 15 to close December 6 and 7. Both restrictions run from 9 p.m. to 6 a.m.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:bakerview-166-street~hillcrest-184-street"
+    ],
+    "sources": [
+      "sls-fraser-highway15-dec1",
+      "slsgeo"
+    ],
+    "corrects": "fraser-highway15-overnight-guideway-nov26"
+  },
+  {
+    "id": "guideway-precast-overnight-loading-through-summer-2027",
+    "published": "2026-12-02",
+    "effective": null,
+    "firstSeen": "2026-12-03T12:10:24Z",
+    "title": "Overnight loading at Surrey’s guideway plant to continue until summer 2027",
+    "summary": "Crews at 195 Street and 24 Avenue can move and load concrete segments overnight for delivery to Fraser Highway. Casting stays within the 6 a.m. to 10 p.m. shift, Monday to Saturday. The notice rules out Sunday and statutory holiday work.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-precast-hours-dec2"
+    ]
+  },
+  {
+    "id": "brentwood-lougheed-entrance-elevator-out-dec2",
+    "published": "2026-12-02",
+    "effective": "2026-12-02",
+    "firstSeen": "2026-12-03T12:10:24Z",
+    "title": "Lougheed Highway entrance elevator out at Brentwood Town Centre",
+    "summary": "TransLink reported on December 2 that the elevator between the Lougheed Highway entrance and the concourse was out of service. The alert gave no return time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "brentwood-town-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "brentwood-south-lougheed-elevator-maintenance-dec3",
+    "published": "2026-12-02",
+    "effective": "2026-12-03",
+    "firstSeen": "2026-12-03T12:10:24Z",
+    "title": "Brentwood’s south-side elevator scheduled for maintenance",
+    "summary": "A separate notice schedules maintenance on the elevator from the south side of Lougheed Highway to the concourse from 7 a.m. to 5 p.m. December 3.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "brentwood-town-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "lincoln-vcc-clark-elevator-maintenance-dec3",
+    "published": "2026-12-02",
+    "effective": "2026-12-03",
+    "firstSeen": "2026-12-03T12:10:24Z",
+    "title": "Lincoln’s westbound platform elevator scheduled to close",
+    "summary": "Maintenance on the street-level elevator to the VCC–Clark-bound platform is scheduled for 9 a.m. to 3 p.m. December 3.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "lincoln"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "bridgeport-street-elevator-return-dec2",
+    "published": "2026-12-02",
+    "effective": "2026-12-02",
+    "firstSeen": "2026-12-03T12:10:24Z",
+    "title": "Street-level elevator back in service at Bridgeport",
+    "summary": "TransLink’s December 2 bulletin confirmed riders could again take the elevator between the street and the Canada Line concourse.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "bridgeport"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
+  },
+  {
+    "id": "vancouver-city-centre-street-elevator-out-dec2",
+    "published": "2026-12-02",
+    "effective": "2026-12-02",
+    "firstSeen": "2026-12-03T12:10:24Z",
+    "title": "Street-level elevator at Vancouver City Centre closes for repairs",
+    "summary": "TransLink reported the street-to-concourse elevator out of service on December 2. The repair notice gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "vancouver-city-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
+  },
+  {
+    "id": "royal-oak-beresford-elevator-out-dec2",
+    "published": "2026-12-02",
+    "effective": "2026-12-02",
+    "firstSeen": "2026-12-03T12:10:24Z",
+    "title": "Royal Oak’s Beresford Street elevator out again",
+    "summary": "A December 2 notice reported that the replacement elevator from Beresford Street to the Expo Line platform was out of service that evening. TransLink gave no return time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "royal-oak"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "patterson-up-escalator-out-dec2-evening",
+    "published": "2026-12-02",
+    "effective": "2026-12-02",
+    "firstSeen": "2026-12-03T12:10:24Z",
+    "title": "Evening outage notice for Patterson’s up escalator",
+    "summary": "TransLink listed the escalator from the ticket machines to the platform as out of service on December 2 in the evening, after its scheduled maintenance window. The notice gave no return time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "patterson"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
   }
 ]
