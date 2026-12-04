@@ -2552,5 +2552,154 @@
       "tl-current-alerts",
       "tl-expo-alert-mirror"
     ]
+  },
+  {
+    "id": "braid-platform-one-elevator-maintenance-dec4",
+    "published": "2026-12-03",
+    "effective": "2026-12-04",
+    "firstSeen": "2026-12-04T12:10:20Z",
+    "title": "Braid’s platform 1 elevator scheduled for maintenance December 4",
+    "summary": "TransLink scheduled the elevator closure from 8 a.m. to 4 p.m. Friday. The elevator connects Braid’s main entrance to Expo Line platform 1.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "braid"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "burquitlam-platform-two-down-escalator-dec3",
+    "published": "2026-12-03",
+    "effective": "2026-12-03",
+    "firstSeen": "2026-12-04T12:10:20Z",
+    "title": "Down escalator out at Burquitlam",
+    "summary": "The escalator from the Lafarge Lake–Douglas platform to street level was out of service on December 3. TransLink gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "burquitlam"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "granville-platform-one-up-escalator-dec3",
+    "published": "2026-12-03",
+    "effective": "2026-12-03",
+    "firstSeen": "2026-12-04T12:10:20Z",
+    "title": "TransLink reports Granville’s up escalator to Dunsmuir out of service",
+    "summary": "The December 3 alert covers the ride up from Expo Line platform 1 to the Dunsmuir Street concourse. It gives no return time and does not identify whether this is the centre escalator listed for maintenance the day before.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "granville"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "vancouver-city-centre-elevator-mall-detour-dec3",
+    "published": "2026-12-03",
+    "effective": "2026-12-03",
+    "firstSeen": "2026-12-04T12:10:20Z",
+    "title": "Pacific Centre offers elevator access to Vancouver City Centre",
+    "summary": "TransLink’s December 3 update directs riders through Pacific Centre Mall for elevator access between the street and concourse while the station elevator is under repair.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "vancouver-city-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ],
+    "corrects": "vancouver-city-centre-street-elevator-out-dec2"
+  },
+  {
+    "id": "downtown-expo-lim-rail-work-dec5",
+    "published": "2026-12-03",
+    "effective": "2026-12-05",
+    "firstSeen": "2026-12-04T12:10:20Z",
+    "title": "Downtown Expo trains use platform 1 on December 5 and 6",
+    "summary": "Use platform 1 at Waterfront, Burrard and Granville until 10:15 a.m. both mornings and again after 9:30 p.m. Sunday. Morning trains from Production Way–University will turn back at Stadium–Chinatown. TransLink advises allowing 20 extra minutes for downtown trips.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront",
+      "burrard",
+      "granville",
+      "stadium-chinatown",
+      "main-street-science-world",
+      "commercial-broadway"
+    ],
+    "segments": [
+      "expo:waterfront~burrard",
+      "expo:burrard~granville",
+      "expo:granville~stadium-chinatown"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror",
+      "tl-lim-rail-project"
+    ]
+  },
+  {
+    "id": "richmond-branch-track-maintenance-dec6",
+    "published": "2026-12-03",
+    "effective": "2026-12-06",
+    "firstSeen": "2026-12-04T12:10:20Z",
+    "title": "Late trains to Richmond and YVR run every 20 minutes December 6 to 10",
+    "summary": "After 11 p.m. each night, trains will share one track between Bridgeport and Richmond–Brighouse. Waterfront to Bridgeport service will run every 10 minutes, and the last trains will leave about five minutes later than usual.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "bridgeport",
+      "richmond-brighouse"
+    ],
+    "segments": [
+      "canada:bridgeport~capstan",
+      "canada:capstan~aberdeen",
+      "canada:aberdeen~lansdowne",
+      "canada:lansdowne~richmond-brighouse"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
   }
 ]

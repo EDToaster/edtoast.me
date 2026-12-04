@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-03T12:16:50Z",
+  "lastAttempt": "2026-12-04T12:16:32Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": true,
-      "checked": "2026-12-03T12:16:50Z",
-      "lastOK": "2026-12-03T12:16:50Z",
-      "note": "The current ZIP matches the November 27 dated archive byte for byte. Feed 26SEP_20261127 runs through January 3. Its rail import reproduced the atlas’s stations, line connections and track geometry."
+      "checked": "2026-12-04T12:16:32Z",
+      "lastOK": "2026-12-04T12:16:32Z",
+      "note": "The current ZIP matches the November 27 dated archive byte for byte. Importing its rail patterns reproduced the existing stations, connections and track geometry."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-03T12:16:50Z",
-      "lastOK": "2026-12-03T12:16:50Z",
-      "note": "Read the three rail alert feeds, Evergreen release, board papers and elevator program. The Surrey Now-Leader confirms the budget vote; TransLink’s paper gives the service assumptions. The meeting recording was listed, but its transcript was unavailable. The December 2 Royal Oak and Bridgeport bulletins do not establish the December 1 repair sequence."
+      "checked": "2026-12-04T12:16:32Z",
+      "lastOK": "2026-12-04T12:16:32Z",
+      "note": "Read the operator’s notices, timestamps for the three rail lines, the rail replacement page, board papers and Evergreen release. The December 3 Royal Oak bulletin still reports the elevator out; no intervening return since December 2 was confirmed. The Production Way elevator return has only a social post."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-03T12:16:50Z",
-      "lastOK": "2026-12-03T12:16:50Z",
-      "note": "Checked current work, the archive, monthly reports and the December 2 catch basin PDF. The Cambie crosswalk notice is separate from the November sidewalk work. No City notice dating restoration on Thornton Street surfaced."
+      "checked": "2026-12-04T12:16:32Z",
+      "lastOK": "2026-12-04T12:16:32Z",
+      "note": "Checked current work, the notices archive, monthly reports and the Cambie catch basin PDF against the published timeline. No later construction milestone or dated reopening of the Thornton Street path surfaced."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-03T12:16:50Z",
-      "lastOK": "2026-12-03T12:16:50Z",
-      "note": "Read the December 1 Highway 15 correction and December 2 precast plant PDF alongside their earlier notices, the weekly traffic advisory, and the Highway 10 and Industrial Avenue revisions. The additional Township closures page returned 404; the project office’s notices were available."
+      "checked": "2026-12-04T12:16:32Z",
+      "lastOK": "2026-12-04T12:16:32Z",
+      "note": "Checked the project’s work listings and archives against the November 30 to December 6 traffic advisory and the Highway 15, Industrial Avenue and precast plant notices. The gantry and casting figures in local coverage were already on the timeline."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-03T12:16:50Z",
-      "lastOK": "2026-12-03T12:16:50Z",
-      "note": "Reviewed ministry releases, the Surrey–Langley progress report and the transportation minister’s November mandate. The direction to advance Newton still identifies no construction appropriation."
+      "checked": "2026-12-04T12:16:32Z",
+      "lastOK": "2026-12-04T12:16:32Z",
+      "note": "Read the ministry releases, the province’s gantry progress report and the transportation minister’s November mandate. No new passenger opening, construction authorization or funding decision surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-03T12:16:50Z",
-      "lastOK": "2026-12-03T12:16:50Z",
-      "note": "Read city news, council priorities, the November 9 council minutes and the public hearing agenda. No subsequent funding vote for the Newton extension surfaced."
+      "checked": "2026-12-04T12:16:32Z",
+      "lastOK": "2026-12-04T12:16:32Z",
+      "note": "Reviewed city news and the council records for the King George corridor. Surrey’s December 3 bank headquarters bid names a site beside SkyTrain; it contains no decision about the Newton extension."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-03T12:16:50Z",
-      "lastOK": "2026-12-03T12:16:50Z",
-      "note": "Read the city news and public notices, the November 24 council and committee agendas and the December 1 public agenda. None records a new passenger-branch decision. The anniversary release concerns the existing Evergreen extension."
+      "checked": "2026-12-04T12:16:32Z",
+      "lastOK": "2026-12-04T12:16:32Z",
+      "note": "Read city notices, the December 1 committee agenda and the December 8 council meeting time change. None of these records contains a decision on a passenger branch."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-03T12:16:50Z",
-      "lastOK": "2026-12-03T12:16:50Z",
-      "note": "Reviewed UBC’s project status, the Vancouver UBC and Cambie pages and the December 1 council agenda. No new station or funding decision surfaced for either proposal."
+      "checked": "2026-12-04T12:16:32Z",
+      "lastOK": "2026-12-04T12:16:32Z",
+      "note": "Reviewed UBC’s project status, Vancouver’s UBC and Cambie project pages and the December council agenda. No funding vote or new station decision surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-03T12:16:50Z",
-      "lastOK": "2026-12-03T12:16:50Z",
-      "note": "Checked the corridor study, North Shore Connects, local reporting and North Vancouver’s November 23 council minutes. No SkyTrain technology or alignment decision surfaced."
+      "checked": "2026-12-04T12:16:32Z",
+      "lastOK": "2026-12-04T12:16:32Z",
+      "note": "Read the corridor study, North Shore coverage, November 23 council minutes and the December 7 City of North Vancouver agenda. None selects SkyTrain or a route for the crossing."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-03T12:16:50Z",
+      "checked": "2026-12-04T12:16:32Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index returned 404. Its Transportation section and Broadway Subway report loaded. The Surrey Now-Leader’s December 2 meeting report confirms the budget vote. Local reporting also covered TransLink’s ten-year Evergreen figures."
+      "note": "Daily Hive’s Mapped index returned 404. Its Transportation section and Broadway coverage were available. The December 3 Aldergrove Star budget story repeats the board vote already recorded. The seasonal station names on the DasherTrain map are temporary."
     }
   },
   "gaps": [

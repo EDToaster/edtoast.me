@@ -130,5 +130,17 @@
     ],
     "firstSeen": "2026-12-02T12:14:01Z",
     "reason": "TransLink’s November 28 social post says the platform 3 elevator at Lougheed was back in service. The November 27 outage is documented; no separate station bulletin confirming the return surfaced. The mall escalator is a different piece of equipment."
+  },
+  {
+    "id": "production-way-concourse-elevator-return-dec3",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-production-way-elevator-return-post-dec3",
+      "tl-expo-alert-mirror"
+    ],
+    "firstSeen": "2026-12-04T12:12:46Z",
+    "reason": "TransLink reported on December 3 that the concourse-to-platform elevator at Production Way–University was back in service. The post names the Expo Line; no archived station bulletin confirming the return surfaced. The station’s long-term replacement work concerns its escalator."
   }
 ]
