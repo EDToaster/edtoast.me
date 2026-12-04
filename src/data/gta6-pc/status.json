@@ -1,7 +1,7 @@
 {
   "verdict": "no",
   "answer": "Not yet",
-  "summary": "Rockstar has not announced a PC version of GTA VI, though Take-Two’s 1 December takedown notices refer to its coming commercial release. Unofficial builds made from a leaked Xbox copy now report medians above the console’s 30 fps on a Radeon RX 9070 XT, 43 fps over a 3-hour Linux session and 47 in Windows benchmark spots, by their own measurement with ray tracing off; NVIDIA builds report about 24 to 34. On 1 December Take-Two had about 7,800 repositories blocked on GitHub, and on the PS5 side a tester reached player control at about 0.03 fps.",
+  "summary": "Rockstar has not announced a PC version of GTA VI, though Take-Two’s takedown notices refer to its coming commercial release. Unofficial builds made from a leaked Xbox copy report medians above the console’s 30 fps on a Radeon RX 9070 XT, 43 fps over a 3-hour Linux session and 47 in Windows benchmark spots, by their own measurement with ray tracing off; builds on NVIDIA cards report about 16 to 24. Take-Two has had about 13,800 repositories blocked on GitHub, including XCL on 3 December, and on the PS5 side testers draw the world at about 0.2 fps.",
   "official": {
     "announced": false,
     "released": false,
@@ -15,8 +15,8 @@
     ]
   },
   "unofficial": {
-    "eta": "No project gives a date. On 28 November foxhound measured a 30 fps median over a 26 minute run on an RTX 4070 SUPER. On 2 December SlaktarnVI reported a 43.1 fps median over a 3-hour open-world session on one Radeon RX 9070 XT PC under Linux, with the slowest tenth at 35.3. Nobody outside the projects has confirmed a build that matches the console.",
-    "caveat": "Every unofficial build needs the game’s Xbox files, which so far exist outside a console only as the leaked copy. Take-Two treats the projects as copyright infringement. It had Leonida removed on 24 November, and on 1 December ten more notices had GitHub block about 7,800 repositories, including VIctory and most of its leading forks. GitHub upheld the copyright claims and found the anti-circumvention claim insufficient. Several other repositories have gone offline without a published notice.",
+    "eta": "No project gives a date. On 2 December SlaktarnVI reported a 43.1 fps median over a 3-hour open-world session on one Radeon RX 9070 XT PC under Linux, with the slowest tenth at 35.3. foxhound’s 30 fps median from 28 November no longer applies to its current build, which it measures at about 20. Nobody outside the projects has confirmed a build that matches the console.",
+    "caveat": "Every unofficial build needs the game’s Xbox files, which so far exist outside a console only as the leaked copy. Take-Two treats the projects as copyright infringement. It had Leonida removed on 24 November; on 1 December ten more notices had GitHub block about 7,800 repositories, including VIctory and most of its leading forks, and on 3 December ten more blocked about 3,000, including XCL. GitHub upheld the copyright claims and found the anti-circumvention claim insufficient. Several other repositories have gone offline without a published notice.",
     "sources": [
       "pcgamer-leak",
       "techradar-chapter1",
@@ -26,7 +26,9 @@
       "repo-foxhound",
       "vgtimes-belobug",
       "repo-slaktarnvi",
-      "repo-revictory"
+      "repo-revictory",
+      "dmca-dec3-xcl",
+      "videocardz-13800"
     ]
   },
   "safety": {
@@ -48,5 +50,5 @@
       "Xbox Series X|S"
     ]
   },
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }

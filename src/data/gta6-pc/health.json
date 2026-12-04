@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-03T13:14:22Z",
-  "lastSuccessful": "2026-12-03T13:14:22Z",
+  "lastAttempt": "2026-12-04T13:13:00Z",
+  "lastSuccessful": "2026-12-04T13:13:00Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-03T13:14:22Z",
-      "lastOK": "2026-12-03T13:14:22Z",
-      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S. GamesRadar+ and IGN point out that Take-Two’s 1 December notices refer to the game’s commercial release on PC; both asked for comment and got no reply."
+      "checked": "2026-12-04T13:13:00Z",
+      "lastOK": "2026-12-04T13:13:00Z",
+      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S. Take-Two’s 3 December notices repeat the line about a commercial release, already recorded, and neither company has announced a PC version."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-03T13:14:22Z",
-      "lastOK": "2026-12-03T13:14:22Z",
-      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of those with new commits. VIctory-Hydra published v2.1 and the macOS Metal port moved to Deya012/VIvid with lower figures. The thirteen blocked repositories still return HTTP 451."
+      "checked": "2026-12-04T13:13:00Z",
+      "lastOK": "2026-12-04T13:13:00Z",
+      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of those with new commits. Seven more tracked repositories return HTTP 451, each with GitHub naming a 3 December Take-Two notice, and VIctory-Neo returns 404. foxhound’s status page says its 30 fps figure from 28 November does not apply to its current build. ReVIctory and VIctory-xmem changed no figures. Palmetto stays archived."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-03T13:14:22Z",
-      "lastOK": "2026-12-03T13:14:22Z",
-      "note": "Searched GitHub with the runbook’s queries and compared PortWatch VI. Added VIctory-xmem, SlaktarnVI, ReVIctory and VIctory-Neo, forks outside the blocked networks that publish their own measurements. Left out XSEmu and other launchers, Copperframe until it publishes measurements, repositories that look like fake ports, and small forks that repeat known builds."
+      "checked": "2026-12-04T13:13:00Z",
+      "lastOK": "2026-12-04T13:13:00Z",
+      "note": "Searched GitHub with the runbook’s queries and compared PortWatch VI. Added nothing: the new forks seen either repeat known builds or publish no measurements."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-03T13:14:22Z",
-      "lastOK": "2026-12-03T13:14:22Z",
-      "note": "GitHub has published no Take-Two notice since the eleven of 1 December. The newer December notices concern unrelated projects."
+      "checked": "2026-12-04T13:13:00Z",
+      "lastOK": "2026-12-04T13:13:00Z",
+      "note": "GitHub published ten Take-Two notices on 3 December covering networks of about 3,000 repositories, seven of them tracked projects. The other three cover small untracked repositories. None mentions kit files, and GitHub again found the anti-circumvention claim insufficient."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-03T13:14:22Z",
-      "lastOK": "2026-12-03T13:14:22Z",
-      "note": "Read GamesRadar+ and IGN on the commercial release wording in Take-Two’s notices, and Twisted Voxel on VIctory-NVIDIA’s takedown and a fake website using its name."
+      "checked": "2026-12-04T13:13:00Z",
+      "lastOK": "2026-12-04T13:13:00Z",
+      "note": "Read VideoCardz and PC Guide on the 3 December wave and the running total of about 13,800 repositories, and Dexerto and tbreak on Leonida Legacy’s shutdown and the unconfirmed arrest claim."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-03T13:14:22Z",
-      "lastOK": "2026-12-03T13:14:22Z",
-      "note": "Read AnyPS5’s GTA VI discussion: on 2 December a tester reached player control on an RTX 4080, about 2.5 hours after launch at 0.02 to 0.03 fps, with one local bypass. Other testers report world frames of about 13 to 21 seconds. KytyPS5 has nothing new, and nothing for GTA VI turned up in shadPS4."
+      "checked": "2026-12-04T13:13:00Z",
+      "lastOK": "2026-12-04T13:13:00Z",
+      "note": "Read AnyPS5’s GTA VI discussion since 3 December: the fastest tester’s world frames now take about 4 seconds with working lighting on a local branch, and an 8 GB card reached the world. KytyPS5 has nothing new beyond closed crash reports, and nothing for GTA VI turned up in shadPS4."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-03T13:14:22Z",
-      "lastOK": "2026-12-03T13:14:22Z",
-      "note": "Twisted Voxel reports a Reddit user’s warning that an unofficial VIctory-NVIDIA website hands out a modified archive that may steal information. Added it without naming the site."
+      "checked": "2026-12-04T13:13:00Z",
+      "lastOK": "2026-12-04T13:13:00Z",
+      "note": "Found no new findings from security vendors. Recent reports repeat the known fake ports and stealers."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-03T13:14:22Z",
-      "lastOK": "2026-12-03T13:14:22Z",
-      "note": "Looked for reporting and a Microsoft statement on the kit claim. Nobody has confirmed it from their own checking, and Microsoft has said nothing. GitHub has published no notice about kit files."
+      "checked": "2026-12-04T13:13:00Z",
+      "lastOK": "2026-12-04T13:13:00Z",
+      "note": "Looked for reporting and a Microsoft statement on the kit claim. Nobody has confirmed it from their own checking, and Microsoft has said nothing. The 3 December notices say nothing about kit files."
     }
   },
   "gaps": [

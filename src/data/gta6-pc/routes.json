@@ -6,7 +6,7 @@
     "platform": "Xbox Series",
     "method": "Translation",
     "how": "The Xbox Series CPU is x86-64, so the game’s code runs on a PC processor as it is. A layer loads the Xbox executable, answers its console system calls, turns the console’s Direct3D 12 into the PC’s and recompiles its GPU programs. Wine and Proton work the same way for Windows games.",
-    "standing": "The only route that plays the game. On 1 December Take-Two had VIctory and most of its leading forks removed from GitHub, but forks outside those networks remain. On a Radeon RX 9070 XT, SlaktarnVI reports a 43 fps median over a 3-hour Linux session and ReVIctory 47 in Windows benchmark spots, both their own measurements with ray tracing off. NVIDIA builds report about 24 to 34 fps, led by foxhound’s 30 median over 26 minutes, and Leonida Continued plays on its own layer at 16 to 18 fps."
+    "standing": "The only route that plays the game. Take-Two had VIctory and most of its leading forks removed from GitHub on 1 December, and on 3 December XCL, Leonida Continued, VIctory-RDNA, Kelvaroq, VIctory-macOS and TuxBox followed. Forks outside those networks remain: on a Radeon RX 9070 XT, SlaktarnVI reports a 43 fps median over a 3-hour Linux session and ReVIctory 47 in Windows benchmark spots, both their own measurements with ray tracing off. Builds on NVIDIA cards report about 16 to 24 fps."
   },
   {
     "id": "xbox-recomp",
@@ -15,7 +15,7 @@
     "platform": "Xbox Series",
     "method": "Recompilation",
     "how": "Tools translate the executable and its shaders ahead of time and build a native Windows program around them, usually with a Vulkan renderer.",
-    "standing": "Leonida led this route until Take-Two’s takedown. Its continuations boot the game and reach its setup screens or the story load, and no recompiled build has drawn the world. Leonida Continued moved its playable work to a Direct3D 12 layer and is now listed on that route."
+    "standing": "Leonida led this route until Take-Two’s takedown. The remaining continuations boot the game and reach its setup screens or the story load, and no recompiled build has drawn the world. On 3 December GitHub blocked Xbox2Windows and Leonida Continued, which had moved its playable work to a Direct3D 12 layer."
   },
   {
     "id": "xbox-emulator",
@@ -42,6 +42,6 @@
     "platform": "PS5",
     "method": "Recompilation",
     "how": "A relinker converts the PS5 executable into a native Windows or Linux program and links it against rewritten system libraries, so no emulator runs beside the game.",
-    "standing": "Testers’ AnyPS5 builds play GTA VI on Windows. On 2 December one tester reached player control on an RTX 4080, about 2.5 hours after launch at 0.02 to 0.03 fps, with a local bypass, no HUD and a very dark picture. Other testers report world frames of 13 to 21 seconds. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
+    "standing": "Testers’ AnyPS5 builds play GTA VI on Windows. On 2 December one tester reached player control on an RTX 4080 at 0.02 to 0.03 fps with a local bypass. By 4 December the fastest tester’s world frames took about 4 seconds, with working lighting on a local branch, and an 8 GB card reached the world. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
   }
 ]

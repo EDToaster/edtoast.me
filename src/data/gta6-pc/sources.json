@@ -749,5 +749,82 @@
     "publisher": "GitHub",
     "label": "VIctory-Neo repository",
     "kind": "repo"
+  },
+  "dmca-dec3-kelvaroq": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against Kelvaroq, 3 December",
+    "kind": "primary",
+    "published": "2026-12-03"
+  },
+  "dmca-dec3-victory-rdna": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-2.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against VIctory-RDNA, 3 December",
+    "kind": "primary",
+    "published": "2026-12-03"
+  },
+  "dmca-dec3-xcl": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-3.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against XCL, 3 December",
+    "kind": "primary",
+    "published": "2026-12-03"
+  },
+  "dmca-dec3-mandy": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-4.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against mandy, 3 December",
+    "kind": "primary",
+    "published": "2026-12-03"
+  },
+  "dmca-dec3-xbox2windows": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-5.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against Xbox2Windows, 3 December",
+    "kind": "primary",
+    "published": "2026-12-03"
+  },
+  "dmca-dec3-victory-macos": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-6.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against VIctory-macOS, 3 December",
+    "kind": "primary",
+    "published": "2026-12-03"
+  },
+  "dmca-dec3-tuxbox": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-7.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against TuxBox, 3 December",
+    "kind": "primary",
+    "published": "2026-12-03"
+  },
+  "videocardz-13800": {
+    "url": "https://videocardz.com/newz/take-two-expands-gta-vi-pc-crackdown-nearly-14000-github-repositories-taken-down",
+    "publisher": "VideoCardz",
+    "label": "VideoCardz on nearly 14,000 repositories taken down",
+    "kind": "press",
+    "published": "2026-12-04"
+  },
+  "pcguide-xcl": {
+    "url": "https://www.pcguide.com/news/gta-6-pc-ports-continue-to-be-halted-by-take-two-interactive-with-nearly-14000-repos-taken-down/",
+    "publisher": "PC Guide",
+    "label": "PC Guide on the XCL takedown",
+    "kind": "press",
+    "published": "2026-12-04"
+  },
+  "dexerto-orkan": {
+    "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+    "publisher": "Dexerto",
+    "label": "Dexerto on Leonida Legacy’s founder",
+    "kind": "press",
+    "published": "2026-12-03"
+  },
+  "tbreak-orkan": {
+    "url": "https://tbreak.com/gta-6-pc-port-leonida-legacy-shutting-down/",
+    "publisher": "tbreak",
+    "label": "tbreak on Leonida Legacy shutting down",
+    "kind": "press",
+    "published": "2026-12-03"
   }
 }

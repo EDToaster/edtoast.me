@@ -785,5 +785,62 @@
       "repo-revictory",
       "repo-victory-neo"
     ]
+  },
+  {
+    "id": "takedown-wave-dec3",
+    "date": "2026-12-03",
+    "firstSeen": "2026-12-04T13:13:00Z",
+    "kind": "takedown",
+    "title": "Take-Two’s third wave blocks XCL and six other tracked projects",
+    "summary": "GitHub published ten more Take-Two notices on 3 December, covering networks of about 3,000 repositories. Seven tracked projects were blocked: XCL, Leonida Continued (under the notice against its new home, mandy), VIctory-RDNA, Kelvaroq, VIctory-macOS, TuxBox and Xbox2Windows. The notice against XCL cites the credit it gives VIctory. GitHub again upheld the copyright claims and found the anti-circumvention claim insufficient. VideoCardz counts about 13,800 repositories taken down since 24 November.",
+    "projects": [
+      "kelvaroq",
+      "victory-rdna",
+      "xcl",
+      "leonida-continued",
+      "xbox2windows",
+      "victory-macos",
+      "tuxbox"
+    ],
+    "sources": [
+      "dmca-dec3-kelvaroq",
+      "dmca-dec3-victory-rdna",
+      "dmca-dec3-xcl",
+      "dmca-dec3-mandy",
+      "dmca-dec3-xbox2windows",
+      "dmca-dec3-victory-macos",
+      "dmca-dec3-tuxbox",
+      "videocardz-13800",
+      "pcguide-xcl"
+    ]
+  },
+  {
+    "id": "leonida-legacy-ends",
+    "date": "2026-12-03",
+    "firstSeen": "2026-12-04T13:13:00Z",
+    "kind": "port",
+    "title": "Leonida Legacy ends development",
+    "summary": "Leonida Legacy’s founder, Orkan, said on Discord that development would not continue and that this had nothing to do with Rockstar Games. He blamed a damages claim of more than $600,000 over a since-patched exploit in Claude Opus 5.5. The project’s admins said he had been arrested, which neither Anthropic nor the police have confirmed.",
+    "projects": [
+      "leonida-legacy"
+    ],
+    "sources": [
+      "dexerto-orkan",
+      "tbreak-orkan"
+    ]
+  },
+  {
+    "id": "victory-neo-offline",
+    "date": "2026-12-04",
+    "firstSeen": "2026-12-04T13:13:00Z",
+    "kind": "takedown",
+    "title": "VIctory-Neo goes offline",
+    "summary": "VIctory-Neo’s repository returned 404 on 4 December while its owner’s account stayed up. GitHub has published no notice for it. It had reported 34 fps standing and 28 walking on an RTX 3090 Ti.",
+    "projects": [
+      "victory-neo"
+    ],
+    "sources": [
+      "repo-victory-neo"
+    ]
   }
 ]
