@@ -2701,5 +2701,382 @@
       "tl-current-alerts",
       "tl-canada-alert-mirror"
     ]
+  },
+  {
+    "id": "langley-launcher-spans-bypass-dec4",
+    "published": "2026-12-04",
+    "effective": "2026-12-04",
+    "firstSeen": "2026-12-05T12:11:58Z",
+    "title": "Langley Launcher reaches across the Langley Bypass",
+    "summary": "By the morning of December 4, the gantry spanned Highway 10 and was ready to lift the next concrete sections. It had less than 1.3 km to go to the end of the guideway at 203 Street.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:willowbrook~langley-city-centre"
+    ],
+    "sources": [
+      "langley-bypass-field-report-dec4"
+    ]
+  },
+  {
+    "id": "fleetwood-flyer-dismantled-by-dec4",
+    "published": "2026-12-04",
+    "effective": null,
+    "firstSeen": "2026-12-05T12:11:58Z",
+    "title": "Crews have taken down the Fleetwood Flyer",
+    "summary": "The Langley Advance Times reported on December 4 that crews had dismantled the gantry. It lifted nearly 1,000 guideway sections on its way west from Bakerview–166 Street to 152 Street.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:152-street~fleetwood",
+      "expo:fleetwood~bakerview-166-street"
+    ],
+    "sources": [
+      "langley-bypass-field-report-dec4",
+      "fleetwood-flyer-removal-report",
+      "flyer-revised-nov25"
+    ]
+  },
+  {
+    "id": "south-granville-hemlock-bypass-pipe-removal-dec8",
+    "published": "2026-12-04",
+    "effective": "2026-12-08",
+    "firstSeen": "2026-12-05T12:10:47Z",
+    "title": "Temporary pipes to come out at Broadway and Hemlock",
+    "summary": "South Granville crews plan to dig out the bypass pipes from 10 p.m. to 6 a.m. on December 8 and 9. Broadway will have one alternating lane between Granville and Hemlock, and Hemlock will be southbound only between 8th and 10th avenues during the work.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "south-granville"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-south-granville-bypass-pipes-dec4"
+    ]
+  },
+  {
+    "id": "whalley-beam-lifts-access-through-dec18",
+    "published": "2026-12-04",
+    "effective": "2026-12-13",
+    "firstSeen": "2026-12-05T12:12:55Z",
+    "title": "Beam lifts extend the Fraser Highway restriction through December 18",
+    "summary": "Fraser Highway will stay open to local traffic only between Whalley Boulevard and 140 Street for six days longer than first announced. People walking or cycling on the north side may have to wait while crews lift beams overhead.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:king-george~green-timbers"
+    ],
+    "sources": [
+      "sls-whalley-beam-lifts-dec4",
+      "sls-week-dec7",
+      "western-beams"
+    ],
+    "corrects": "western-guideway-beam-lifts"
+  },
+  {
+    "id": "langley-industrial-guideway-night-work-through-march",
+    "published": "2026-12-04",
+    "effective": null,
+    "firstSeen": "2026-12-05T12:12:54Z",
+    "title": "Overnight work along Industrial Avenue to continue through March",
+    "summary": "Crews can work nights, Sundays and statutory holidays along the laneway east of Highway 10 and on Industrial Avenue through March 2027. Track and systems installation continues at 203 Street beside Langley City Centre Station. Industrial Avenue remains eastbound only from 200 to 203 Street.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "langley-city-centre"
+    ],
+    "segments": [
+      "expo:willowbrook~langley-city-centre"
+    ],
+    "sources": [
+      "sls-industrial-laneway-hours-dec4"
+    ]
+  },
+  {
+    "id": "189-street-fraser-access-dec11",
+    "published": "2026-12-04",
+    "effective": "2026-12-11",
+    "firstSeen": "2026-12-05T12:13:39Z",
+    "title": "189 Street access at Fraser Highway to close December 11",
+    "summary": "The project’s weekly advisory schedules another closure at 189 Street, this time from 9 a.m. to 3 p.m. Friday.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:hillcrest-184-street~clayton"
+    ],
+    "sources": [
+      "sls-week-dec7"
+    ]
+  },
+  {
+    "id": "162-street-north-fraser-access-dec16",
+    "published": "2026-12-04",
+    "effective": "2026-12-16",
+    "firstSeen": "2026-12-05T12:13:39Z",
+    "title": "North-side access at 162 Street to close for three days",
+    "summary": "The guideway contractor expects to close the connection between Fraser Highway and 162 Street on the north side from 9 a.m. to 3 p.m., December 16 to 18.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:fleetwood~bakerview-166-street"
+    ],
+    "sources": [
+      "sls-week-dec7"
+    ]
+  },
+  {
+    "id": "fraser-184-traffic-control-dec14",
+    "published": "2026-12-04",
+    "effective": "2026-12-14",
+    "firstSeen": "2026-12-05T12:13:39Z",
+    "title": "Flaggers planned at Fraser Highway and 184 Street",
+    "summary": "Traffic crews are scheduled to direct all movements through the intersection from 7 a.m. to 10 p.m. on December 14.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-week-dec7"
+    ]
+  },
+  {
+    "id": "royal-oak-edmonds-single-track-dec7",
+    "published": "2026-12-04",
+    "effective": "2026-12-07",
+    "firstSeen": "2026-12-05T12:10:42Z",
+    "title": "Expo trains share one track at Royal Oak and Edmonds December 7 to 10",
+    "summary": "Use platform 2 in both directions after 10:30 p.m. Monday and Thursday, and after 9:30 p.m. Tuesday and Wednesday. Allow up to 15 extra minutes through Royal Oak.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "royal-oak",
+      "edmonds"
+    ],
+    "segments": [
+      "expo:royal-oak~edmonds"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "vancouver-city-centre-platform-elevator-out-dec4",
+    "published": "2026-12-04",
+    "effective": "2026-12-04",
+    "firstSeen": "2026-12-05T12:10:42Z",
+    "title": "Second elevator out at Vancouver City Centre",
+    "summary": "TransLink reported the platform-to-concourse elevator out for repairs on December 4. The Pacific Centre detour in the earlier alert serves only the trip between the street and concourse.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "vancouver-city-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
+  },
+  {
+    "id": "22nd-street-westbound-elevator-out-dec4",
+    "published": "2026-12-04",
+    "effective": "2026-12-04",
+    "firstSeen": "2026-12-05T12:10:40Z",
+    "title": "Westbound platform elevator out at 22nd Street",
+    "summary": "TransLink reported the elevator from the main entrance to platform 1 out of service from 4:53 p.m. Friday. No reopening time was given.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "22nd-street"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "lougheed-east-entrance-down-escalator-dec7",
+    "published": "2026-12-04",
+    "effective": "2026-12-07",
+    "firstSeen": "2026-12-05T12:10:36Z",
+    "title": "Lougheed’s east-entrance down escalator to close December 7 and 8",
+    "summary": "The Expo and Millennium line notices cover the same escalator from the shared platform to the east entrance. The closure runs from 8 a.m. Monday to 4 p.m. Tuesday.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium"
+    ],
+    "stations": [
+      "lougheed-town-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "new-westminster-mcneely-eastbound-elevator-dec7",
+    "published": "2026-12-04",
+    "effective": "2026-12-07",
+    "firstSeen": "2026-12-05T12:10:40Z",
+    "title": "McNeely Street elevator at New Westminster to close December 7",
+    "summary": "The elevator from the McNeely Street entrance to the eastbound Expo platform is scheduled to close from 9 a.m. to 3 p.m. Monday.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "new-westminster"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "scott-road-west-entrance-elevator-dec7",
+    "published": "2026-12-04",
+    "effective": "2026-12-07",
+    "firstSeen": "2026-12-05T12:10:40Z",
+    "title": "Scott Road’s west-entrance elevator to close December 7",
+    "summary": "The elevator between the bus loop entrance and the Expo platform is scheduled to close from 9 a.m. to 3 p.m. Monday.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "scott-road"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "surrey-central-city-parkway-up-escalator-dec7",
+    "published": "2026-12-04",
+    "effective": "2026-12-07",
+    "firstSeen": "2026-12-05T12:10:40Z",
+    "title": "Escalator work at Surrey Central’s City Parkway entrance",
+    "summary": "The up escalator from the mezzanine to the platform is scheduled to close at 8 a.m. December 7 and reopen at 4 p.m. December 10.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "surrey-central"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "main-street-science-world-west-up-escalator-dec7",
+    "published": "2026-12-04",
+    "effective": "2026-12-07",
+    "firstSeen": "2026-12-05T12:10:40Z",
+    "title": "West-entrance up escalator at Main Street–Science World to close",
+    "summary": "TransLink scheduled maintenance from 8 a.m. December 7 to 4 p.m. December 8. The escalator runs from the west-side ticket machines to the platform.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "main-street-science-world"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "waterfront-howe-escalator-maintenance-dec7",
+    "published": "2026-12-04",
+    "effective": "2026-12-07",
+    "firstSeen": "2026-12-05T12:10:40Z",
+    "title": "Waterfront’s Howe Street escalator scheduled for December maintenance",
+    "summary": "TransLink set a maintenance window from 8 a.m. December 7 to 4 p.m. December 8 for the up escalator from the ticket machines to Howe Street.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
   }
 ]

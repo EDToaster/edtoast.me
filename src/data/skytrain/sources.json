@@ -700,5 +700,53 @@
     "publisher": "TransLink on X",
     "label": "December 3 Production Way elevator update",
     "authority": false
+  },
+  "bsp-south-granville-bypass-pipes-dec4": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/South-Granville-Station-–-Scheduled-night-work-December-8-and-9.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "South Granville pipe-removal notice",
+    "authority": true
+  },
+  "sls-whalley-beam-lifts-dec4": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/20261202-SLS-Whalley-Blvd-140-St-Notice-1.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "Revised Fraser Highway beam-lift dates",
+    "authority": true
+  },
+  "sls-industrial-laneway-hours-dec4": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS-Advisory-Industrial-Ave-Dec-2026.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "Industrial Avenue guideway and station work",
+    "authority": true
+  },
+  "sls-week-dec7": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS-20261204-Weekly_Traffic_Advisory.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "December 7 to 13 traffic advisory",
+    "authority": true
+  },
+  "langley-bypass-field-report-dec4": {
+    "url": "https://langleyadvancetimes.com/2026/12/04/skytrain-guideway-construction-reaches-langley-bypass/",
+    "publisher": "Langley Advance Times",
+    "label": "Langley Launcher over the bypass",
+    "authority": false
+  },
+  "fleetwood-flyer-removal-report": {
+    "url": "https://peacearchnews.com/2026/11/25/fleetwood-flyer-launching-gantry-dismantled-on-surrey-langley-skytrain-line/",
+    "publisher": "Peace Arch News",
+    "label": "Fleetwood Flyer removal and lifting record",
+    "authority": false
+  },
+  "tl-royal-oak-return-dec3-post": {
+    "url": "https://x.com/TransLink/status/2128542609303871603",
+    "publisher": "TransLink on X",
+    "label": "December 3 Royal Oak elevator return",
+    "authority": false
+  },
+  "tl-royal-oak-out-dec3-post": {
+    "url": "https://x.com/TransLink/status/2128578194324271595",
+    "publisher": "TransLink on X",
+    "label": "Later December 3 Royal Oak outage",
+    "authority": false
   }
 }

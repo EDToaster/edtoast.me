@@ -142,5 +142,19 @@
     ],
     "firstSeen": "2026-12-04T12:12:46Z",
     "reason": "TransLink reported on December 3 that the concourse-to-platform elevator at Production Way–University was back in service. The post names the Expo Line; no archived station bulletin confirming the return surfaced. The station’s long-term replacement work concerns its escalator."
+  },
+  {
+    "id": "royal-oak-elevator-return-and-new-alert-dec3",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-royal-oak-return-dec3-post",
+      "tl-royal-oak-out-dec3-post",
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ],
+    "firstSeen": "2026-12-05T12:16:32Z",
+    "reason": "TransLink reported the Beresford Street elevator back in service on December 3, then issued another outage notice later that day. The later alert matches the Expo Line bulletin, but no archived return bulletin surfaced. Confirm that return before counting a separate breakdown after the December 2 outage."
   }
 ]
