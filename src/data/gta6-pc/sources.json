@@ -826,5 +826,25 @@
     "label": "tbreak on Leonida Legacy shutting down",
     "kind": "press",
     "published": "2026-12-03"
+  },
+  "repo-darner": {
+    "url": "https://github.com/tyr0nsur/Darner",
+    "publisher": "GitHub",
+    "label": "Darner repository",
+    "kind": "repo"
+  },
+  "flare-cobalt": {
+    "url": "https://flare.io/learn/resources/blog/fake-gta-vi-cobalt-strike-github",
+    "publisher": "Flare",
+    "label": "Flare on fake KytyPS5 repositories delivering Cobalt Strike",
+    "kind": "press",
+    "published": "2026-12-04"
+  },
+  "netcraft-hijackloader": {
+    "url": "https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader",
+    "publisher": "Netcraft",
+    "label": "Netcraft on fake GTA VI cloud play ads",
+    "kind": "press",
+    "published": "2026-12-04"
   }
 }

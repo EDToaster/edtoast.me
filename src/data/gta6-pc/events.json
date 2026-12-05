@@ -842,5 +842,59 @@
     "sources": [
       "repo-victory-neo"
     ]
+  },
+  {
+    "id": "flare-fake-kyty",
+    "date": "2026-12-04",
+    "firstSeen": "2026-12-05T13:12:26Z",
+    "kind": "safety",
+    "title": "Flare finds 124 fake KytyPS5 repositories spreading Cobalt Strike",
+    "summary": "Flare found 59 GitHub accounts and organizations running 124 repositories that pose as KytyPS5 builds able to run GTA VI on PC. Their release archives hold a loader that turns off Microsoft Defender and installs a Cobalt Strike Beacon, giving attackers remote control. GitHub had suspended 13 of the accounts by 2 December, and the same toolchain has used more than 30 other lures since early October.",
+    "projects": [
+      "kytyps5"
+    ],
+    "sources": [
+      "flare-cobalt"
+    ]
+  },
+  {
+    "id": "netcraft-cloud-clickfix",
+    "date": "2026-12-04",
+    "firstSeen": "2026-12-05T13:12:26Z",
+    "kind": "safety",
+    "title": "Netcraft finds fake GTA VI cloud play ads delivering HijackLoader",
+    "summary": "Netcraft found social media ads for a free “browser edition” of GTA VI that led to a fake Cloudflare check. It asked visitors to paste a command, which installed HijackLoader and then an implant that steals browser passwords and cookies and allows hidden remote control. The ads came down within hours of being reported.",
+    "projects": [],
+    "sources": [
+      "netcraft-hijackloader"
+    ]
+  },
+  {
+    "id": "foxhound-offline",
+    "date": "2026-12-05",
+    "firstSeen": "2026-12-05T13:12:26Z",
+    "kind": "takedown",
+    "title": "foxhound goes offline",
+    "summary": "foxhound’s repository returned 404 on 5 December while its owner’s account stayed up with no public repositories. GitHub has published no notice for it. It had measured about 20 fps on its current build with an RTX card.",
+    "projects": [
+      "foxhound"
+    ],
+    "sources": [
+      "repo-foxhound"
+    ]
+  },
+  {
+    "id": "darner-tracked",
+    "date": "2026-12-05",
+    "firstSeen": "2026-12-05T13:12:26Z",
+    "kind": "port",
+    "title": "Darner added: a VIctory-derived layer for RTX cards",
+    "summary": "Darner, a compatibility layer that began as a fork of VIctory, reports about 27 to 30 fps in gameplay in the opening scenes and about 21 on the first boat ride on an RTX 4070 SUPER with DLSS, by its own frame count. Ray tracing is off, and its target is 60 fps.",
+    "projects": [
+      "darner"
+    ],
+    "sources": [
+      "repo-darner"
+    ]
   }
 ]

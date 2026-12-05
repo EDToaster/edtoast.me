@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-04T13:13:00Z",
-  "lastSuccessful": "2026-12-04T13:13:00Z",
+  "lastAttempt": "2026-12-05T13:12:26Z",
+  "lastSuccessful": "2026-12-05T13:12:26Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-04T13:13:00Z",
-      "lastOK": "2026-12-04T13:13:00Z",
-      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S. Take-Two’s 3 December notices repeat the line about a commercial release, already recorded, and neither company has announced a PC version."
+      "checked": "2026-12-05T13:12:26Z",
+      "lastOK": "2026-12-05T13:12:26Z",
+      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S, and neither Rockstar nor Take-Two has announced a PC version. Press coverage repeats the line about a commercial release from Take-Two’s notices, already recorded."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-04T13:13:00Z",
-      "lastOK": "2026-12-04T13:13:00Z",
-      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of those with new commits. Seven more tracked repositories return HTTP 451, each with GitHub naming a 3 December Take-Two notice, and VIctory-Neo returns 404. foxhound’s status page says its 30 fps figure from 28 November does not apply to its current build. ReVIctory and VIctory-xmem changed no figures. Palmetto stays archived."
+      "checked": "2026-12-05T13:12:26Z",
+      "lastOK": "2026-12-05T13:12:26Z",
+      "note": "Read repository metadata for every listed project through the GitHub API and the READMEs of those with new commits. foxhound now returns 404 with no published notice. SlaktarnVI took a crash fix from VIctory-xmem and kept its 43 fps median. ReVIctory moved its status into images with the same figures and now lists car bodywork as working. VIctory-xmem added only an experimental option."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-04T13:13:00Z",
-      "lastOK": "2026-12-04T13:13:00Z",
-      "note": "Searched GitHub with the runbook’s queries and compared PortWatch VI. Added nothing: the new forks seen either repeat known builds or publish no measurements."
+      "checked": "2026-12-05T13:12:26Z",
+      "lastOK": "2026-12-05T13:12:26Z",
+      "note": "Searched GitHub with the runbook’s queries and compared trackers. Added Darner, a VIctory-derived layer for RTX cards with about 1,500 stars and its own frame counts. Skipped small forks with no measurements and look-alike repositories that publish no code."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-04T13:13:00Z",
-      "lastOK": "2026-12-04T13:13:00Z",
-      "note": "GitHub published ten Take-Two notices on 3 December covering networks of about 3,000 repositories, seven of them tracked projects. The other three cover small untracked repositories. None mentions kit files, and GitHub again found the anti-circumvention claim insufficient."
+      "checked": "2026-12-05T13:12:26Z",
+      "lastOK": "2026-12-05T13:12:26Z",
+      "note": "GitHub has published no Take-Two, Rockstar or Microsoft notice since 3 December. The newer December notices concern unrelated projects."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-04T13:13:00Z",
-      "lastOK": "2026-12-04T13:13:00Z",
-      "note": "Read VideoCardz and PC Guide on the 3 December wave and the running total of about 13,800 repositories, and Dexerto and tbreak on Leonida Legacy’s shutdown and the unconfirmed arrest claim."
+      "checked": "2026-12-05T13:12:26Z",
+      "lastOK": "2026-12-05T13:12:26Z",
+      "note": "Read recent coverage of the takedowns and the kit claim. It adds nothing about the tracked projects beyond what is recorded."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-04T13:13:00Z",
-      "lastOK": "2026-12-04T13:13:00Z",
-      "note": "Read AnyPS5’s GTA VI discussion since 3 December: the fastest tester’s world frames now take about 4 seconds with working lighting on a local branch, and an 8 GB card reached the world. KytyPS5 has nothing new beyond closed crash reports, and nothing for GTA VI turned up in shadPS4."
+      "checked": "2026-12-05T13:12:26Z",
+      "lastOK": "2026-12-05T13:12:26Z",
+      "note": "Read AnyPS5’s GTA VI discussion since 4 December: the fastest tester’s world frames now take about 2.4 to 2.9 seconds on an RTX 3090, with lighting working in some runs on a local branch. KytyPS5 and shadPS4 have nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-04T13:13:00Z",
-      "lastOK": "2026-12-04T13:13:00Z",
-      "note": "Found no new findings from security vendors. Recent reports repeat the known fake ports and stealers."
+      "checked": "2026-12-05T13:12:26Z",
+      "lastOK": "2026-12-05T13:12:26Z",
+      "note": "Added two vendor reports from 4 December: Flare on 124 fake KytyPS5 repositories that deliver Cobalt Strike, and Netcraft on fake cloud play ads that lead to HijackLoader."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-04T13:13:00Z",
-      "lastOK": "2026-12-04T13:13:00Z",
-      "note": "Looked for reporting and a Microsoft statement on the kit claim. Nobody has confirmed it from their own checking, and Microsoft has said nothing. The 3 December notices say nothing about kit files."
+      "checked": "2026-12-05T13:12:26Z",
+      "lastOK": "2026-12-05T13:12:26Z",
+      "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },
   "gaps": [
