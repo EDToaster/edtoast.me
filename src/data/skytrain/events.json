@@ -3078,5 +3078,97 @@
       "tl-current-alerts",
       "tl-expo-alert-mirror"
     ]
+  },
+  {
+    "id": "waterfront-platform-up-escalator-repairs-nov9",
+    "published": "2026-11-15",
+    "effective": "2026-11-09",
+    "firstSeen": "2026-12-06T12:13:38.229Z",
+    "title": "Waterfront’s up escalator from the Expo platform closed for repairs",
+    "summary": "The November 15 service bulletin lists the up escalator from the Expo platform to the concourse and Skywalk as out of service from November 9. The November 22 bulletin still listed the repair with no end date.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront"
+    ],
+    "segments": [],
+    "sources": [
+      "wab-nov15-access",
+      "wab-nov22-station-access"
+    ]
+  },
+  {
+    "id": "downtown-expo-saturday-night-single-track-dec5",
+    "published": "2026-12-05",
+    "effective": "2026-12-05",
+    "firstSeen": "2026-12-06T12:09:57.689Z",
+    "title": "Downtown Expo trains shared one track on Saturday night",
+    "summary": "At 10:20 p.m., riders between Waterfront and Stadium–Chinatown were told to use platform 2 at Burrard and Granville. At 11:30 p.m., TransLink directed King George riders to board at Waterfront and riders for Braid or Production Way–University to board at Burrard.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront",
+      "burrard",
+      "granville",
+      "stadium-chinatown"
+    ],
+    "segments": [
+      "expo:waterfront~burrard",
+      "expo:burrard~granville",
+      "expo:granville~stadium-chinatown"
+    ],
+    "sources": [
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "edmonds-stalled-train-dec5",
+    "published": "2026-12-05",
+    "effective": "2026-12-05",
+    "firstSeen": "2026-12-06T12:09:57.689Z",
+    "title": "Stalled train delayed Expo service near Edmonds",
+    "summary": "A train stalled near Edmonds late Saturday. TransLink put the start of the delays at 11:50 p.m.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "edmonds"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "edmonds-delays-cleared-dec6",
+    "published": "2026-12-06",
+    "effective": "2026-12-06",
+    "firstSeen": "2026-12-06T12:09:57.689Z",
+    "title": "Delays near Edmonds cleared at midnight",
+    "summary": "In its midnight update, TransLink said the delays from Saturday’s stalled train had cleared. It warned riders that gaps between trains were still possible as service resumed.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "edmonds"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-expo-alert-mirror"
+    ]
   }
 ]

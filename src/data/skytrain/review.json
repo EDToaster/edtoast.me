@@ -156,5 +156,39 @@
     ],
     "firstSeen": "2026-12-05T12:16:32Z",
     "reason": "TransLink reported the Beresford Street elevator back in service on December 3, then issued another outage notice later that day. The later alert matches the Expo Line bulletin, but no archived return bulletin surfaced. Confirm that return before counting a separate breakdown after the December 2 outage."
+  },
+  {
+    "id": "royal-oak-elevator-return-dec4",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-royal-oak-return-dec4-post"
+    ],
+    "firstSeen": "2026-12-06T12:13:38.970Z",
+    "reason": "TransLink posted another Royal Oak elevator return on December 4, after the December 3 outage. No archived station bulletin confirmed this return. The earlier notice about installing the new elevator describes different work."
+  },
+  {
+    "id": "yaletown-street-elevator-return-dec1",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-yaletown-street-return-dec1-post",
+      "tl-yaletown-lift-dec1-out-post"
+    ],
+    "firstSeen": "2026-12-06T12:17:36.264Z",
+    "reason": "A December 1 TransLink post reports the street-to-concourse elevator back in service after the repair already under review. Check both posts against a dated station bulletin before publishing the outage and return."
+  },
+  {
+    "id": "yaletown-platform-elevator-return-nov27",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-yaletown-platform-return-nov27-post"
+    ],
+    "firstSeen": "2026-12-06T12:17:36.265Z",
+    "reason": "TransLink reported on November 27 that the platform-to-concourse elevator at Yaletown–Roundhouse was back in service. No archived bulletin confirming the return surfaced. The December 1 posts concern the separate street elevator."
   }
 ]

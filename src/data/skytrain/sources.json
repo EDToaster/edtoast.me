@@ -748,5 +748,29 @@
     "publisher": "TransLink on X",
     "label": "Later December 3 Royal Oak outage",
     "authority": false
+  },
+  "wab-nov22-station-access": {
+    "url": "https://cityhallwatch.wordpress.com/wp-content/uploads/2026/11/weekly-alternative-buzzer-wab-vol6no47-on-22-nov-2026-davidowicz.pdf",
+    "publisher": "Weekly Alternative Buzzer",
+    "authority": false,
+    "label": "November 22 station access bulletin"
+  },
+  "tl-royal-oak-return-dec4-post": {
+    "url": "https://x.com/TransLink/status/2128869579891843304",
+    "publisher": "TransLink on X",
+    "authority": false,
+    "label": "December 4 Royal Oak elevator update"
+  },
+  "tl-yaletown-street-return-dec1-post": {
+    "url": "https://x.com/TransLink/status/2127873553248784825",
+    "publisher": "TransLink on X",
+    "authority": false,
+    "label": "December 1 Yaletown street elevator return"
+  },
+  "tl-yaletown-platform-return-nov27-post": {
+    "url": "https://x.com/TransLink/status/2126380448007831712",
+    "publisher": "TransLink on X",
+    "authority": false,
+    "label": "November 27 Yaletown platform elevator return"
   }
 }

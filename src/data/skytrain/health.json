@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-05T12:17:55Z",
+  "lastAttempt": "2026-12-06T12:20:30Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": true,
-      "checked": "2026-12-05T12:17:55Z",
-      "lastOK": "2026-12-05T12:17:55Z",
-      "note": "The December 4 dated archive matches the current ZIP. Feed 26SEP_20261204 runs through January 3. All five rail patterns reproduced the same 54 stations, 58 line connections and 55 track sections."
+      "checked": "2026-12-06T12:20:30Z",
+      "lastOK": "2026-12-06T12:20:30Z",
+      "note": "The December 4 dated ZIP and the current download are byte-identical. Feed 26SEP_20261204 runs through January 3; its five rail patterns reproduce all 54 stations, 58 line connections and 55 track sections in the atlas."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-05T12:17:55Z",
-      "lastOK": "2026-12-05T12:17:55Z",
-      "note": "Read the three rail alert feeds, the December board papers and the December 10 Mayors’ Council agenda. Both line notices identify the same east-entrance escalator at Lougheed. No archived return-to-service bulletin surfaced for the December 3 Royal Oak elevator report."
+      "checked": "2026-12-06T12:20:30Z",
+      "lastOK": "2026-12-06T12:20:30Z",
+      "note": "Checked the newsroom, December board materials, Mayors’ Council agenda and all three line feeds. The Expo bulletins give separate times for Saturday’s downtown single-tracking and the stalled train near Edmonds. The December 4 Whitecaps release concerns a recorded station greeting."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-05T12:17:55Z",
-      "lastOK": "2026-12-05T12:17:55Z",
-      "note": "Read the current notices, archive, monthly report index and South Granville’s December 4 pipe-removal PDF. Vancouver’s December 2 vote concerned street-level cycling improvements after road handback."
+      "checked": "2026-12-06T12:20:30Z",
+      "lastOK": "2026-12-06T12:20:30Z",
+      "note": "Read the current notices, archive, monthly report index and South Granville pipe-removal notice. December 5 coverage of the Broadway cycling vote concerned street design after subway work."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-05T12:17:55Z",
-      "lastOK": "2026-12-05T12:17:55Z",
-      "note": "Read the December 4 project PDFs for Whalley, Industrial Avenue and the December 7 to 13 traffic advisory. The new weekly table confirms the December 12 Highway 10 closure. The Langley Advance Times photographed the gantry over the bypass; its traffic dates repeat an older schedule."
+      "checked": "2026-12-06T12:20:30Z",
+      "lastOK": "2026-12-06T12:20:30Z",
+      "note": "Checked the current-work pages, notice archive and December 4 PDFs for Whalley, Industrial Avenue and the December 7 to 13 traffic advisory. The gantry crossing and revised Highway 10 dates were already recorded."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-05T12:17:55Z",
-      "lastOK": "2026-12-05T12:17:55Z",
-      "note": "Checked the B.C. news and transportation ministry listings against the November mandate letter. Its direction on the Newton extension gives no construction funding or start date."
+      "checked": "2026-12-06T12:20:30Z",
+      "lastOK": "2026-12-06T12:20:30Z",
+      "note": "Reviewed B.C. news and transportation ministry releases, including the Newton mandate. No new construction authorization or funding decision surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-05T12:17:55Z",
-      "lastOK": "2026-12-05T12:17:55Z",
-      "note": "Reviewed Surrey’s council priorities and December 7 land-use package and addendum. References to housing near King George Station do not authorize a rail extension."
+      "checked": "2026-12-06T12:20:30Z",
+      "lastOK": "2026-12-06T12:20:30Z",
+      "note": "Read Surrey’s council priorities and December 7 land-use package and addendum. The references to King George Station concern nearby development."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-05T12:17:55Z",
-      "lastOK": "2026-12-05T12:17:55Z",
-      "note": "Read the annual-report index, public notices, December 1 committee agenda and December 8 meeting time change. No passenger branch funding or route decision surfaced."
+      "checked": "2026-12-06T12:20:30Z",
+      "lastOK": "2026-12-06T12:20:30Z",
+      "note": "Read the annual-report index, public notices, December 1 committee agenda and notice changing the December 8 council meeting time. No passenger spur decision surfaced."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-05T12:17:55Z",
-      "lastOK": "2026-12-05T12:17:55Z",
-      "note": "Read UBC’s project status, the city’s UBC and Cambie plans and Vancouver’s council agenda. The Broadway cycling vote does not change the rail project or approve the UBC extension."
+      "checked": "2026-12-06T12:20:30Z",
+      "lastOK": "2026-12-06T12:20:30Z",
+      "note": "Reviewed UBC’s project status, Vancouver’s UBC and Cambie plans and council agenda. No new decision on the westward extension or an infill station surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-05T12:17:55Z",
-      "lastOK": "2026-12-05T12:17:55Z",
-      "note": "Reviewed the Burrard Inlet study, North Shore Connects, local reporting and North Vancouver’s December 7 council agenda. No selection of SkyTrain technology or route surfaced."
+      "checked": "2026-12-06T12:20:30Z",
+      "lastOK": "2026-12-06T12:20:30Z",
+      "note": "Reviewed the Burrard Inlet study, North Shore Connects, local coverage and North Vancouver’s December 7 council agenda. No SkyTrain route or technology selection surfaced."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-05T12:17:55Z",
+      "checked": "2026-12-06T12:20:30Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index returned 404. Its Transportation section and Broadway coverage loaded. The Langley Advance Times reported from the bypass; other Black Press editions carried the same story."
+      "note": "Daily Hive’s Mapped index returned 404. Its Transportation section, CityNews, the Langley Advance Times and the Weekly Alternative Buzzer were readable. The November bulletin identifies which Waterfront escalator closed for repairs."
     }
   },
   "gaps": [
