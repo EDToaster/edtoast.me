@@ -176,5 +176,17 @@
     "offline": 31,
     "sources": [],
     "note": "foxhound went offline with no published notice, Darner joined the list at about 27 to 30 fps on an RTX 4070 SUPER, AnyPS5 testers reached about 0.4 fps, and Flare and Netcraft reported two new malware campaigns using GTA VI."
+  },
+  {
+    "date": "2026-12-06",
+    "stage": 5,
+    "fps": 47,
+    "fpsProject": "revictory",
+    "privateFps": 25,
+    "tracked": 59,
+    "active": 28,
+    "offline": 31,
+    "sources": [],
+    "note": "Corrected Darner’s figures to its own measurements and updated AnyPS5’s best world frame to 2.0 seconds. No repository changed state and no new notices."
   }
 ]

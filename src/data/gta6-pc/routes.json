@@ -42,6 +42,6 @@
     "platform": "PS5",
     "method": "Recompilation",
     "how": "A relinker converts the PS5 executable into a native Windows or Linux program and links it against rewritten system libraries, so no emulator runs beside the game.",
-    "standing": "Testers’ AnyPS5 builds play GTA VI on Windows. On 2 December one tester reached player control on an RTX 4080 at 0.02 to 0.03 fps with a local bypass. By 4 December the fastest tester’s world frames took about 2.5 seconds, about 0.4 fps, with lighting working in some runs on a local branch. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
+    "standing": "Testers’ AnyPS5 builds play GTA VI on Windows. On 2 December one tester reached player control on an RTX 4080 at 0.02 to 0.03 fps with a local bypass. By 5 December the fastest tester’s best run took 2.0 seconds per world frame, about 0.5 fps, in a lit scene on an RTX 3090, with lighting working in only some runs on a local branch. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
   }
 ]

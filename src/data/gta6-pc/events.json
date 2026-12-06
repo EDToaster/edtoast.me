@@ -896,5 +896,19 @@
     "sources": [
       "repo-darner"
     ]
+  },
+  {
+    "id": "darner-correction",
+    "date": "2026-12-06",
+    "firstSeen": "2026-12-06T13:14:37Z",
+    "kind": "port",
+    "title": "Correction to Darner’s figures",
+    "summary": "The figures first shown for Darner came from foxhound’s notes, which Darner kept in its repository after adopting foxhound’s code on 26 November. Darner’s own README reports mostly 26 to 30 fps in the opening rooms on an RTX 5070 with DLSS Quality, and 16 to 18 fps on its native 1440p test route.",
+    "projects": [
+      "darner"
+    ],
+    "sources": [
+      "repo-darner"
+    ]
   }
 ]
