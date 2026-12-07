@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-06T13:14:37Z",
-  "lastSuccessful": "2026-12-06T13:14:37Z",
+  "lastAttempt": "2026-12-07T13:15:42Z",
+  "lastSuccessful": "2026-12-07T13:15:42Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-06T13:14:37Z",
-      "lastOK": "2026-12-06T13:14:37Z",
-      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S, and neither Rockstar nor Take-Two has announced a PC version. Coverage on 5 and 6 December repeats the commercial release line from the takedown notices, already recorded."
+      "checked": "2026-12-07T13:15:42Z",
+      "lastOK": "2026-12-07T13:15:42Z",
+      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S, and neither Rockstar nor Take-Two has announced a PC version. Coverage on 6 and 7 December repeats the commercial release line from the takedown notices and an unconfirmed GamesBeat report of an early 2027 window."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-06T13:14:37Z",
-      "lastOK": "2026-12-06T13:14:37Z",
-      "note": "The connected GitHub credential refused requests for public repositories outside the site’s own, so every tracked repository was read from its public GitHub page and commit feed instead: status code, stars and latest commit. No repository changed state. Darner’s README now credits its NVIDIA notes to foxhound’s authors, so its record now uses Darner’s own figures. ReVIctory’s status images show the same figures as on 5 December."
+      "checked": "2026-12-07T13:15:42Z",
+      "lastOK": "2026-12-07T13:15:42Z",
+      "note": "The connected GitHub credential still refuses other owners’ public repositories, so every tracked repository was read from its public GitHub page and commit feed. foxhound and VIctory-Neo returned to 200: foxhound unchanged since 3 December, VIctory-Neo republished as a new repository. SlaktarnVI moved to larp’s runtime and reports a 66.8 fps median with ray tracing on. ReVIctory’s figures are unchanged."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-06T13:14:37Z",
-      "lastOK": "2026-12-06T13:14:37Z",
-      "note": "Searched GitHub for repositories created since 3 December and compared trackers. Added nothing: the new repositories are small forks, mirrors of Darner or look-alike repositories that publish no code or measurements."
+      "checked": "2026-12-07T13:15:42Z",
+      "lastOK": "2026-12-07T13:15:42Z",
+      "note": "Searched GitHub by stars and recent activity and compared trackers. Added larp, the community fork of the CNF build with about 7,800 stars. Skipped AnyBox and MacBox GDK, general layers with no GTA VI result, launchers that install other projects, and small larp forks."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-06T13:14:37Z",
-      "lastOK": "2026-12-06T13:14:37Z",
+      "checked": "2026-12-07T13:15:42Z",
+      "lastOK": "2026-12-07T13:15:42Z",
       "note": "GitHub has published no Take-Two, Rockstar or Microsoft notice since 3 December; the last notices, from 4 December, concern unrelated projects."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-06T13:14:37Z",
-      "lastOK": "2026-12-06T13:14:37Z",
-      "note": "Read VGTimes, PCMag and TechPowerUp on the takedown total of about 13,900 repositories across 22 notices. Nothing new about the tracked projects."
+      "checked": "2026-12-07T13:15:42Z",
+      "lastOK": "2026-12-07T13:15:42Z",
+      "note": "Read Beebom on larp, also called the CNF build, with players posting 30 to 50 fps on an RTX 5080, and Notebookcheck on a VIctory-xmem build running on a Lenovo Legion Go S at 17 to 22 fps."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-06T13:14:37Z",
-      "lastOK": "2026-12-06T13:14:37Z",
-      "note": "Read AnyPS5’s GTA VI discussion through 6 December: the fastest tester’s best run reached 2.0 seconds per world frame, about 0.5 fps, in the lit cell on an RTX 3090, and his latest build measures 3.2 to 4.0 seconds. KytyPS5 and shadPS4 have nothing new for GTA VI."
+      "checked": "2026-12-07T13:15:42Z",
+      "lastOK": "2026-12-07T13:15:42Z",
+      "note": "Read AnyPS5’s GTA VI discussion through 7 December: a second tester, on an RTX 4090, walked the character out of the cell on two runs at about 1.9 seconds per frame and ran 110 minutes without a crash. KytyPS5 and shadPS4 have nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-06T13:14:37Z",
-      "lastOK": "2026-12-06T13:14:37Z",
-      "note": "No new vendor findings. Coverage on 5 and 6 December repeats Flare’s Cobalt Strike report and older reports already recorded."
+      "checked": "2026-12-07T13:15:42Z",
+      "lastOK": "2026-12-07T13:15:42Z",
+      "note": "No new vendor findings. Coverage on 6 and 7 December repeats Flare’s Cobalt Strike report and older reports already recorded."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-06T13:14:37Z",
-      "lastOK": "2026-12-06T13:14:37Z",
-      "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files. The READMEs of the leading forks still in reach say nothing new about kit material."
+      "checked": "2026-12-07T13:15:42Z",
+      "lastOK": "2026-12-07T13:15:42Z",
+      "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },
   "gaps": [

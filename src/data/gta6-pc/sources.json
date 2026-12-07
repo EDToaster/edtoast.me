@@ -846,5 +846,25 @@
     "label": "Netcraft on fake GTA VI cloud play ads",
     "kind": "press",
     "published": "2026-12-04"
+  },
+  "repo-larp": {
+    "url": "https://github.com/larpcity/larp",
+    "publisher": "GitHub",
+    "label": "larp repository",
+    "kind": "repo"
+  },
+  "beebom-larp": {
+    "url": "https://beebom.com/gta-6-unofficial-pc-port-hits-50-fps/",
+    "publisher": "Beebom",
+    "label": "Beebom on larp reaching 50 fps on an RTX 5080",
+    "kind": "press",
+    "published": "2026-12-07"
+  },
+  "notebookcheck-legion": {
+    "url": "https://www.notebookcheck.net/Unofficial-GTA-6-PC-port-runs-on-Lenovo-s-Legion-Go-S-handheld.1470144.0.html",
+    "publisher": "Notebookcheck",
+    "label": "Notebookcheck on a port running on the Legion Go S",
+    "kind": "press",
+    "published": "2026-12-07"
   }
 }

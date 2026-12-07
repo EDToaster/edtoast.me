@@ -6,7 +6,7 @@
     "platform": "Xbox Series",
     "method": "Translation",
     "how": "The Xbox Series CPU is x86-64, so the game’s code runs on a PC processor as it is. A layer loads the Xbox executable, answers its console system calls, turns the console’s Direct3D 12 into the PC’s and recompiles its GPU programs. Wine and Proton work the same way for Windows games.",
-    "standing": "The only route that plays the game. Take-Two had VIctory and most of its leading forks removed from GitHub on 1 December, and on 3 December XCL, Leonida Continued, VIctory-RDNA, Kelvaroq, VIctory-macOS and TuxBox followed; foxhound went offline on 5 December. Forks outside those networks remain: on a Radeon RX 9070 XT, SlaktarnVI reports a 43 fps median over a 3-hour Linux session and ReVIctory 47 in Windows benchmark spots, both their own measurements with ray tracing off. Builds on NVIDIA cards report about 16 to 30 fps."
+    "standing": "The only route that plays the game. Take-Two had VIctory and most of its leading forks removed from GitHub on 1 December, and on 3 December XCL, Leonida Continued, VIctory-RDNA, Kelvaroq, VIctory-macOS and TuxBox followed. Forks outside those networks carry on, and larp, the community fork of the CNF build, has become the largest. On a Radeon RX 9070 XT under Linux, SlaktarnVI reports a 66.8 fps median uncapped with ray tracing on since moving to larp, and ReVIctory 47 in Windows benchmark spots with ray tracing off, both their own measurements. Builds on NVIDIA cards report about 16 to 34 fps."
   },
   {
     "id": "xbox-recomp",
@@ -42,6 +42,6 @@
     "platform": "PS5",
     "method": "Recompilation",
     "how": "A relinker converts the PS5 executable into a native Windows or Linux program and links it against rewritten system libraries, so no emulator runs beside the game.",
-    "standing": "Testers’ AnyPS5 builds play GTA VI on Windows. On 2 December one tester reached player control on an RTX 4080 at 0.02 to 0.03 fps with a local bypass. By 5 December the fastest tester’s best run took 2.0 seconds per world frame, about 0.5 fps, in a lit scene on an RTX 3090, with lighting working in only some runs on a local branch. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
+    "standing": "Testers’ AnyPS5 builds play GTA VI on Windows. By 7 December two testers had shown player control: on an RTX 4090 one walked the character out of the prologue cell at about 1.9 seconds per frame, about 0.5 fps, and the fastest RTX 3090 run reached 2.0 seconds. Lighting works in only some runs, on local branches. The one GTA VI project built on AnyPS5 refuses leaked files and is waiting for a lawful way to study the game."
   }
 ]

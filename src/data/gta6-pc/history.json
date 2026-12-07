@@ -188,5 +188,17 @@
     "offline": 31,
     "sources": [],
     "note": "Corrected Darner’s figures to its own measurements and updated AnyPS5’s best world frame to 2.0 seconds. No repository changed state and no new notices."
+  },
+  {
+    "date": "2026-12-07",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 60,
+    "active": 31,
+    "offline": 29,
+    "sources": [],
+    "note": "SlaktarnVI moved to larp and reports a 67 fps median with ray tracing on. Added larp, the CNF build’s community fork. foxhound and VIctory-Neo are public again, and a second AnyPS5 tester showed player control."
   }
 ]

@@ -910,5 +910,62 @@
     "sources": [
       "repo-darner"
     ]
+  },
+  {
+    "id": "foxhound-back",
+    "date": "2026-12-07",
+    "firstSeen": "2026-12-07T13:15:42Z",
+    "kind": "port",
+    "title": "foxhound is public again",
+    "summary": "foxhound’s repository, which returned 404 on 5 December, was public again on 7 December with no commits since 3 December. GitHub published no notice either time.",
+    "projects": [
+      "foxhound"
+    ],
+    "sources": [
+      "repo-foxhound"
+    ]
+  },
+  {
+    "id": "victory-neo-back",
+    "date": "2026-12-07",
+    "firstSeen": "2026-12-07T13:15:42Z",
+    "kind": "port",
+    "title": "VIctory-Neo returns as a new public repository",
+    "summary": "VIctory-Neo, offline since 4 December, was republished on 7 December as a new public repository under the same name. Its README reports 33 to 34 fps rendered at 2560x1440 on an RTX 3090 Ti, from a status table dated 1 December.",
+    "projects": [
+      "victory-neo"
+    ],
+    "sources": [
+      "repo-victory-neo"
+    ]
+  },
+  {
+    "id": "larp-tracked",
+    "date": "2026-12-07",
+    "firstSeen": "2026-12-07T13:15:42Z",
+    "kind": "port",
+    "title": "larp added: the CNF build’s community fork",
+    "summary": "larp is a community fork of the modified VIctory layer first released as the CNF build, with about 7,800 stars. It turns on hardware ray tracing by default and ships builds for Windows and Linux. Its own A/B test reports a 23.4 fps median on an RTX 3070 Ti, and Beebom reports players posting 30 to 50 fps on an RTX 5080 at 4K.",
+    "projects": [
+      "larp"
+    ],
+    "sources": [
+      "repo-larp",
+      "beebom-larp"
+    ]
+  },
+  {
+    "id": "slaktarnvi-larp",
+    "date": "2026-12-07",
+    "firstSeen": "2026-12-07T13:15:42Z",
+    "kind": "port",
+    "title": "SlaktarnVI moves to larp and reports 67 fps with ray tracing",
+    "summary": "SlaktarnVI switched its runtime to larp’s AMD branch on 7 December. On its Radeon RX 9070 XT under Linux it reports a 66.8 fps median uncapped with the game’s own ray tracing on, and 46.2 real frames with its default 60 fps cap and frame generation, by its own one-PC measurement.",
+    "projects": [
+      "slaktarnvi"
+    ],
+    "sources": [
+      "repo-slaktarnvi"
+    ]
   }
 ]
