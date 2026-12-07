@@ -3170,5 +3170,132 @@
     "sources": [
       "tl-expo-alert-mirror"
     ]
+  },
+  {
+    "id": "cypress-arbutus-utility-work-dec4",
+    "published": "2026-12-04",
+    "effective": "2026-12-04",
+    "firstSeen": "2026-12-07T12:14:35.327Z",
+    "title": "Utility work puts Broadway on one lane between Cypress and Arbutus",
+    "summary": "The subway project scheduled alternating traffic from 10 a.m. to 3 p.m. on Friday, December 4, Monday, December 7 and Tuesday, December 8.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "bsp-cypress-arbutus-utilities-dec4"
+    ]
+  },
+  {
+    "id": "broadway-city-hall-transfer-tunnels-nov30",
+    "published": "2026-11-30",
+    "effective": null,
+    "firstSeen": "2026-12-07T12:12:30.190Z",
+    "title": "Crews build the underground transfer at Broadway–City Hall",
+    "summary": "Crews are connecting the existing Canada Line platforms to the future Millennium Line platforms with pedestrian tunnels. Riders will be able to change lines without going up to the street or passing another fare gate.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium",
+      "canada"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "dh-broadway-decks-nov30"
+    ]
+  },
+  {
+    "id": "langley-substation-equipment-fall-2026",
+    "published": "2026-11-27",
+    "effective": null,
+    "firstSeen": "2026-12-07T12:10:48.437346426Z",
+    "title": "Crews begin installing equipment for Surrey–Langley’s traction power",
+    "summary": "BCRTC reported that crews had begun installing equipment at several sites that fall. The work includes the substations that will supply power to trains along the extension.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "bcrtc-nov26-expansions"
+    ]
+  },
+  {
+    "id": "coquitlam-yard-shops-and-flyover-q3-2026",
+    "published": "2026-11-27",
+    "effective": null,
+    "firstSeen": "2026-12-07T12:10:48.437346426Z",
+    "title": "Work advances on the Coquitlam train yard and its track connection",
+    "summary": "Crews are building maintenance shops, a train cleaning and inspection facility, and a power substation at the new Mark V yard. Work also continued on the pocket track and flyover between Braid and Lougheed Town Centre.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:braid~lougheed-town-centre"
+    ],
+    "sources": [
+      "bcrtc-nov26-expansions",
+      "tl-coquitlam-maintenance-yard"
+    ]
+  },
+  {
+    "id": "gilmore-westbound-escalator-replacement-july-2026",
+    "published": "2026-11-27",
+    "effective": "2026-07",
+    "firstSeen": "2026-12-07T12:10:48.437346426Z",
+    "title": "Gilmore’s westbound escalator is first of three to be replaced",
+    "summary": "BCRTC confirmed crews began work in July on the escalator serving trains to VCC–Clark. TransLink expects that escalator to be ready in spring 2027; the stairs and elevator remain available during the work.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "gilmore"
+    ],
+    "segments": [],
+    "sources": [
+      "bcrtc-nov26-rail-lifts",
+      "tl-elevator-program"
+    ]
+  },
+  {
+    "id": "production-way-platform-escalator-replacement-july-2026",
+    "published": "2026-11-27",
+    "effective": "2026-07",
+    "firstSeen": "2026-12-07T12:10:48.437346426Z",
+    "title": "Platform escalator replacement underway at Production Way–University",
+    "summary": "BCRTC confirmed work began in July. TransLink expects the replacement to be ready in summer 2027 and directs riders to the stairs or elevator to reach the shared Expo and Millennium Line platform.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium"
+    ],
+    "stations": [
+      "production-way-university"
+    ],
+    "segments": [],
+    "sources": [
+      "bcrtc-nov26-rail-lifts",
+      "tl-elevator-program"
+    ]
   }
 ]

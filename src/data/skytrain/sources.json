@@ -772,5 +772,23 @@
     "publisher": "TransLink on X",
     "authority": false,
     "label": "November 27 Yaletown platform elevator return"
+  },
+  "bsp-cypress-arbutus-utilities-dec4": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Single-lane-alternating-traffic-on-Broadway-between-Cypress-and-Arbutus-streets.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "December 4 Cypress–Arbutus utility notice",
+    "authority": true
+  },
+  "wab-dec6-project-notices": {
+    "url": "https://cityhallwatch.wordpress.com/wp-content/uploads/2026/12/weekly-alternative-buzzer-wab-vol6no49-on-6-dec-2026-davidowicz.pdf#page=11",
+    "publisher": "Weekly Alternative Buzzer",
+    "label": "December 6 Broadway construction notices, p. 11",
+    "authority": false
+  },
+  "tl-coquitlam-maintenance-yard": {
+    "url": "https://www.translink.ca/plans-and-projects/projects/rapid-transit-projects/skytrain-expansion-program/skytrain-facilities",
+    "publisher": "TransLink",
+    "label": "Coquitlam yard and track connection",
+    "authority": true
   }
 }

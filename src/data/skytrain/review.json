@@ -190,5 +190,18 @@
     ],
     "firstSeen": "2026-12-06T12:17:36.265Z",
     "reason": "TransLink reported on November 27 that the platform-to-concourse elevator at Yaletown–Roundhouse was back in service. No archived bulletin confirming the return surfaced. The December 1 posts concern the separate street elevator."
+  },
+  {
+    "id": "broadway-city-hall-concrete-pour-dec4-report",
+    "projects": [
+      "broadway"
+    ],
+    "sources": [
+      "wab-dec6-project-notices",
+      "bspwork",
+      "bsp-cityhall-catch-basins-dec2"
+    ],
+    "firstSeen": "2026-12-07T12:11:27.106Z",
+    "reason": "The December 6 Weekly Alternative Buzzer lists a December 4 notice about a concrete pour and night work at Broadway–City Hall. The forwarded notice was unavailable. Check the original for the work area and dates before treating it as separate from the December 2 catch basin work."
   }
 ]
