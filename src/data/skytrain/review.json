@@ -203,5 +203,18 @@
     ],
     "firstSeen": "2026-12-07T12:11:27.106Z",
     "reason": "The December 6 Weekly Alternative Buzzer lists a December 4 notice about a concrete pour and night work at Broadway–City Hall. The forwarded notice was unavailable. Check the original for the work area and dates before treating it as separate from the December 2 catch basin work."
+  },
+  {
+    "id": "production-way-concourse-elevator-out-dec7",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-production-way-lift-out-dec7",
+      "tl-expo-alert-mirror",
+      "tl-production-way-elevator-return-post-dec3"
+    ],
+    "firstSeen": "2026-12-08T12:12:25.831Z",
+    "reason": "TransLink reported another repair to the concourse-to-platform elevator at Production Way–University on December 7, after reporting it back in service December 3. No archived station bulletin or subsequent return notice surfaced for this outage. The long-term escalator replacement is separate."
   }
 ]

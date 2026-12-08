@@ -3297,5 +3297,433 @@
       "bcrtc-nov26-rail-lifts",
       "tl-elevator-program"
     ]
+  },
+  {
+    "id": "broadway-yukon-curbs-overnight-dec6",
+    "published": "2026-12-04",
+    "effective": "2026-12-06",
+    "firstSeen": "2026-12-08T12:15:24.390Z",
+    "title": "Overnight curb and gutter pour at Broadway and Yukon",
+    "summary": "Crews planned to pour concrete at Yukon Street from 10 p.m. December 6 to 6 a.m. December 7 as part of street reconstruction at Broadway–City Hall. The notice allowed for work to continue into the day, weather permitting.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-cityhall-yukon-pour-dec4",
+      "wab-dec6-project-notices"
+    ]
+  },
+  {
+    "id": "skytrain-network-suspension-and-reopening-dec7",
+    "published": "2026-12-07",
+    "effective": "2026-12-07",
+    "firstSeen": "2026-12-08T12:12:28.027Z",
+    "title": "All three SkyTrain lines shut down during Monday’s evening rush",
+    "summary": "A police incident stopped Expo, Millennium and Canada Line trains on December 7. Stations began reopening around 5:15 p.m.; all three lines resumed service that evening, with delays as waiting passengers boarded.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium",
+      "canada"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "cbc-skytrain-shutdown-dec7",
+      "citynews-skytrain-shutdown-dec7"
+    ]
+  },
+  {
+    "id": "metrotown-telford-up-escalator-dec8",
+    "published": "2026-12-07",
+    "effective": "2026-12-08",
+    "firstSeen": "2026-12-08T12:10:30.399Z",
+    "title": "Metrotown’s Telford Avenue up escalator scheduled for maintenance",
+    "summary": "TransLink scheduled work on the escalator from the Telford entrance to the platform from 8 a.m. December 8 until 4 p.m. December 9.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "metrotown"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "metrotown-mckay-down-escalator-dec8",
+    "published": "2026-12-07",
+    "effective": "2026-12-08",
+    "firstSeen": "2026-12-08T12:10:30.399Z",
+    "title": "Down escalator to McKay Avenue to close at Metrotown",
+    "summary": "The escalator from the platform to the west station house was due to close at 8 a.m. December 8 for maintenance through 4 p.m. December 9.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "metrotown"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "new-westminster-platform-two-up-escalator-dec8",
+    "published": "2026-12-07",
+    "effective": "2026-12-08",
+    "firstSeen": "2026-12-08T12:10:30.399Z",
+    "title": "Escalator work at New Westminster’s eastbound platform",
+    "summary": "The up escalator from the concourse to platform 2, for King George and Production Way–University trains, was due to close from 8 a.m. December 8 to 4 p.m. December 9.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "new-westminster"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "joyce-collingwood-west-entrance-elevator-dec8",
+    "published": "2026-12-07",
+    "effective": "2026-12-08",
+    "firstSeen": "2026-12-08T12:10:30.399Z",
+    "title": "West entrance elevator work at Joyce–Collingwood",
+    "summary": "TransLink scheduled maintenance on the elevator between the west entrance and the platform from 8 a.m. December 8 to 4 p.m. December 9.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "joyce-collingwood"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "inlet-centre-barnet-north-elevator-dec8",
+    "published": "2026-12-07",
+    "effective": "2026-12-08",
+    "firstSeen": "2026-12-08T12:10:24.502Z",
+    "title": "Elevator to Inlet Centre’s eastbound platform scheduled to close",
+    "summary": "The elevator on the north side of Barnet Highway serves platform 2 for Lafarge Lake–Douglas. TransLink scheduled the closure from 8 a.m. December 8 until 4 p.m. December 9.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "inlet-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "sperling-burnaby-lake-platform-one-elevator-dec8",
+    "published": "2026-12-07",
+    "effective": "2026-12-08",
+    "firstSeen": "2026-12-08T12:10:24.502Z",
+    "title": "Six hours of elevator work at Sperling–Burnaby Lake",
+    "summary": "The main entrance elevator to platform 1 for VCC–Clark was due to close from 9 a.m. to 3 p.m. December 8.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "sperling-burnaby-lake"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "gilmore-platform-two-elevator-dec8",
+    "published": "2026-12-07",
+    "effective": "2026-12-08",
+    "firstSeen": "2026-12-08T12:10:24.502Z",
+    "title": "Gilmore Avenue elevator to platform 2 scheduled for maintenance",
+    "summary": "TransLink set aside 9 a.m. to 3 p.m. December 8 for work on the elevator to Lafarge Lake–Douglas-bound trains.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "gilmore"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "langley-precast-ninety-five-percent",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Surrey plant passes 95% of its guideway casting work",
+    "summary": "The plant at 195 Street and 24 Avenue has cast more than 95% of the 4,400 concrete sections for the elevated guideway. The project office expects casting to wind down in early 2027.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "willowbrook-guideway-spans-complete",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Guideway spans through Willowbrook Station are complete",
+    "summary": "The elevated spans are in place through the station. Crews still have foundation work and pits for the elevators and escalators to build into the new year.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "willowbrook"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "king-george-langley-guideway-link-beams",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Crews fit beams for the guideway link east of King George",
+    "summary": "Steel and concrete beams are going into the westernmost spans between the existing Expo Line and the extension. Crews will lay concrete deck panels on top.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:king-george~green-timbers"
+    ],
+    "sources": [
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "152-street-pedestrian-bridge-foundation",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Foundation work begins for the pedestrian bridge at 152 Street",
+    "summary": "Crews are building the concrete foundation for the bridge across 152 Street. Work on the station concourse and utilities continues alongside it.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "152-street"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "green-timbers-power-substation-testing",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Power equipment enters testing at Green Timbers",
+    "summary": "Testing and commissioning are underway at the stand-alone substation that will supply electricity to trains. The project office expects the work to continue through 2027.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "green-timbers-steel-january-plan",
+    "published": "2026-12-07",
+    "effective": "2027-01",
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Green Timbers station steelwork moves to January",
+    "summary": "The fall schedule put the start of structural steel installation in November. The winter advisory gives January 2027 as the new start and says crews are still building the station entrance.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "green-timbers"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory",
+      "slsfall"
+    ]
+  },
+  {
+    "id": "surrey-sprinter-removal-early-2027-plan",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Surrey Sprinter to come down west of 140 Street in early 2027",
+    "summary": "Crews plan to take the guideway gantry apart between 138 and 140 streets. Traffic patterns will change while they remove it.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:king-george~green-timbers"
+    ],
+    "sources": [
+      "sls-winter-2027-advisory",
+      "slsfall"
+    ]
+  },
+  {
+    "id": "fleetwood-station-mezzanine-and-power-equipment",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Fleetwood’s mezzanine takes shape as power equipment goes in",
+    "summary": "Crews are building the mezzanine and fitting power distribution and train-power equipment inside the station’s substation.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "fleetwood"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "bakerview-station-steel-underway",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Structural steel goes up at Bakerview–166 Street",
+    "summary": "Crews are installing the station’s steel frame while work continues on the concourse and power substation.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "bakerview-166-street"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "clayton-winter-concourse-pours",
+    "published": "2026-12-07",
+    "effective": "2026-12",
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Clayton concourse pours scheduled for December",
+    "summary": "The winter schedule calls for concrete pours on the concourse in December. Crews are also excavating and installing utilities at the station.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "clayton"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "langley-152-bakerview-power-equipment-march",
+    "published": "2026-12-07",
+    "effective": "2027-03",
+    "firstSeen": "2026-12-08T12:13:57.989Z",
+    "title": "Power equipment work planned for March at two stations",
+    "summary": "The project office expects crews to start installing distribution and train-power equipment at 152 Street and Bakerview–166 Street in March 2027. The Bakerview work also includes cabling.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "152-street",
+      "bakerview-166-street"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory"
+    ]
   }
 ]

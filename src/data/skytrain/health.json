@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-07T12:18:46Z",
+  "lastAttempt": "2026-12-08T12:18:14.055Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": true,
-      "checked": "2026-12-07T12:18:46Z",
-      "lastOK": "2026-12-07T12:18:46Z",
-      "note": "The December 4 dated archive matches the current ZIP. Feed 26SEP_20261204 runs through January 3 and reproduces all 54 stations, 58 line connections and 55 track sections."
+      "checked": "2026-12-08T12:18:14.055Z",
+      "lastOK": "2026-12-08T12:18:14.055Z",
+      "note": "The current ZIP and the December 4 archive match byte for byte. Feed 26SEP_20261204 is valid through January 3 and reproduces all 54 stations, 58 line connections and 55 track sections."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-07T12:18:46Z",
-      "lastOK": "2026-12-07T12:18:46Z",
-      "note": "Read TransLink’s station alerts, all three line feeds, the December 2 board package and the December 10 Mayors’ Council agenda. The Royal Oak and Richmond branch track notices cover December 10 in the existing entries."
+      "checked": "2026-12-08T12:18:14.055Z",
+      "lastOK": "2026-12-08T12:18:14.055Z",
+      "note": "Checked the newsroom, Buzzer, December 2 board package, station alerts and three line feeds. Seven December 8 maintenance notices match the official alerts. CBC and CityNews reported the December 7 shutdown and reopening."
     },
     "broadway": {
-      "ok": false,
-      "checked": "2026-12-07T12:18:46Z",
-      "lastOK": "2026-12-06T12:20:30Z",
-      "note": "The current-work pages, traffic advisories and dated PDF index were readable, including the December 4 Cypress–Arbutus utility notice. The concrete pour listed separately in the December 6 newsletter could not be checked: the forwarded notice returned 403 and no matching project-office PDF surfaced."
+      "ok": true,
+      "checked": "2026-12-08T12:18:14.055Z",
+      "lastOK": "2026-12-08T12:18:14.055Z",
+      "note": "Read the current-work and traffic pages and the project office’s original December 4 PDF. It confirms the previously unverified curb and gutter pour at Yukon on December 6, separate from the catch basins at Cambie."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-07T12:18:46Z",
-      "lastOK": "2026-12-07T12:18:46Z",
-      "note": "Checked the notice archive, dated PDFs, weekly traffic tables and project-office listings back to November 11. The December 4 restrictions and gantry crossing are already in the atlas. BCRTC’s board report also documents installation of substation equipment."
+      "checked": "2026-12-08T12:18:14.055Z",
+      "lastOK": "2026-12-08T12:18:14.055Z",
+      "note": "Read the project archive, December 4 weekly traffic tables and December 7 winter advisory against the fall schedule and existing events. The 162 Street notice dated December 9 is outside this review."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-07T12:18:46Z",
-      "lastOK": "2026-12-07T12:18:46Z",
-      "note": "Read B.C. news and transportation ministry releases and checked the Newton mandate against Surrey’s decision. No new passenger opening, funding approval or construction start surfaced."
+      "checked": "2026-12-08T12:18:14.055Z",
+      "lastOK": "2026-12-08T12:18:14.055Z",
+      "note": "Checked provincial and ministry releases for the extensions and compared the Newton mandate with Surrey’s December 7 council reporting. No new construction authorization or passenger opening surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-07T12:18:46Z",
-      "lastOK": "2026-12-07T12:18:46Z",
-      "note": "Reviewed Surrey’s council priorities and December 7 land-use package and addendum. References to SkyTrain concerned development near existing stations."
+      "checked": "2026-12-08T12:18:14.055Z",
+      "lastOK": "2026-12-08T12:18:14.055Z",
+      "note": "Read the December 7 land-use package and addendum, council priorities and coverage of the proposed Newton hospital. The hospital zoning readings did not authorize SkyTrain construction."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-07T12:18:46Z",
-      "lastOK": "2026-12-07T12:18:46Z",
-      "note": "Read the city’s annual-report and media pages, December 1 committee agenda and December 8 meeting-time notice. No decision to fund a passenger spur surfaced."
+      "checked": "2026-12-08T12:18:14.055Z",
+      "lastOK": "2026-12-08T12:18:14.055Z",
+      "note": "Checked the city’s annual report and media centre, December 1 committee agenda, December 8 meeting notice and published council agenda. The December 8 council business covered utilities and E-Comm appointments."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-07T12:18:46Z",
-      "lastOK": "2026-12-07T12:18:46Z",
-      "note": "Reviewed UBC’s project status, Vancouver’s council agenda, UBC extension and Cambie plans. No change to funding or the alignment surfaced."
+      "checked": "2026-12-08T12:18:14.055Z",
+      "lastOK": "2026-12-08T12:18:14.055Z",
+      "note": "Checked UBC’s project status, Vancouver’s council materials and the UBC extension and Cambie plans. No change to funding, route or station selection surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-07T12:18:46Z",
-      "lastOK": "2026-12-07T12:18:46Z",
-      "note": "Reviewed the Burrard Inlet study, North Shore Connects, local reporting and North Vancouver’s December 7 agenda. No new choice of technology or route surfaced."
+      "checked": "2026-12-08T12:18:14.055Z",
+      "lastOK": "2026-12-08T12:18:14.055Z",
+      "note": "Reviewed the Burrard Inlet study, North Shore Connects, local reporting and North Vancouver’s December 7 council agenda. No decision selecting SkyTrain for the crossing surfaced."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-07T12:18:46Z",
+      "checked": "2026-12-08T12:18:14.055Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index still returned 404. Its Transportation section, the December 6 Weekly Alternative Buzzer, CityNews and the Langley Advance Times were readable."
+      "note": "Daily Hive’s Mapped index still returns 404. Its transportation section remained readable; CBC, CityNews, Global News and other local reports were checked separately."
     }
   },
   "gaps": [

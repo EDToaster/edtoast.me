@@ -790,5 +790,35 @@
     "publisher": "TransLink",
     "label": "Coquitlam yard and track connection",
     "authority": true
+  },
+  "sls-winter-2027-advisory": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS-20261207-Construction-Advisory.pdf",
+    "publisher": "Surrey Langley SkyTrain",
+    "label": "Winter construction advisory, pp. 4–11",
+    "authority": true
+  },
+  "bsp-cityhall-yukon-pour-dec4": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Concrete-pour-activities-at-Broadway-City-Hall-Station-includes-night-work.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "December 4 curb and gutter notice",
+    "authority": true
+  },
+  "cbc-skytrain-shutdown-dec7": {
+    "url": "https://www.cbc.ca/news/canada/british-columbia/livestory/metro-vancouver-transit-stations-evacuated-dec-7-9.7451744",
+    "publisher": "CBC News",
+    "label": "December 7 service and reopening updates",
+    "authority": false
+  },
+  "citynews-skytrain-shutdown-dec7": {
+    "url": "https://vancouver.citynews.ca/2026/12/07/skytrain-service-suspended-metro-vancouver/",
+    "publisher": "CityNews Vancouver / The Canadian Press",
+    "label": "December 7 shutdown and service restoration",
+    "authority": false
+  },
+  "tl-production-way-lift-out-dec7": {
+    "url": "https://x.com/TransLink/status/2130015809720168571",
+    "publisher": "TransLink on X",
+    "label": "December 7 Production Way elevator repair notice",
+    "authority": false
   }
 }
