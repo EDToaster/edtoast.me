@@ -866,5 +866,30 @@
     "label": "Notebookcheck on a port running on the Legion Go S",
     "kind": "press",
     "published": "2026-12-07"
+  },
+  "repo-victory-sandbar": {
+    "url": "https://github.com/SandBar-developer/VIctory-SandBar",
+    "publisher": "GitHub",
+    "label": "VIctory-SandBar repository",
+    "kind": "repo"
+  },
+  "repo-mandy-macos": {
+    "url": "https://github.com/ProjectLeonida/Mandy-MacOS",
+    "publisher": "GitHub",
+    "label": "Mandy-MacOS repository",
+    "kind": "repo"
+  },
+  "repo-victoryx": {
+    "url": "https://github.com/VictoryX-dev/VictoryX",
+    "publisher": "GitHub",
+    "label": "VictoryX repository",
+    "kind": "repo"
+  },
+  "bleeping-flare-ecosystem": {
+    "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "publisher": "BleepingComputer (Flare)",
+    "label": "Flare on GTA VI as a cybercrime lure",
+    "kind": "press",
+    "published": "2026-12-07"
   }
 }

@@ -1,7 +1,7 @@
 {
   "verdict": "no",
   "answer": "Not yet",
-  "summary": "Rockstar has not announced a PC version of GTA VI, though Take-Two’s takedown notices refer to its coming commercial release. Unofficial builds made from a leaked Xbox copy report medians above the console’s 30 fps on a Radeon RX 9070 XT: SlaktarnVI 67 fps uncapped with ray tracing on under Linux, and ReVIctory 47 in Windows benchmark spots with it off, by their own measurement; builds on NVIDIA cards report about 16 to 34. Take-Two has had about 13,800 repositories blocked on GitHub, and on the PS5 side testers draw the world at about 0.3 to 0.5 fps.",
+  "summary": "Rockstar has not announced a PC version of GTA VI, though Take-Two’s takedown notices refer to its coming commercial release. Unofficial builds made from a leaked Xbox copy report frame rates above the console’s 30 fps on a Radeon RX 9070 XT, all with ray tracing on and by their own measurement: SlaktarnVI 67 fps uncapped under Linux, ReVIctory 45 and VictoryX 38 at 4K. Builds on NVIDIA cards report about 16 to 34. Take-Two has had about 13,800 repositories blocked on GitHub, and on the PS5 side testers draw the world at about 0.3 to 0.5 fps.",
   "official": {
     "announced": false,
     "released": false,
@@ -31,11 +31,12 @@
       "videocardz-13800",
       "repo-darner",
       "repo-victory-neo",
-      "repo-larp"
+      "repo-larp",
+      "repo-victoryx"
     ]
   },
   "safety": {
-    "note": "Nothing here is a download, and no installer for a PC version exists. Security researchers have traced more than 355 websites offering fake GTA VI launchers and found a ready-made malware kit sold to scammers. Fake “KytyPS5 GTA 6” installers and cloned repositories with a zip file in place of code use the real projects’ names. Bitdefender found two GitHub pages that told visitors to paste a command into an administrator terminal. AIR Security found a fake GTA VI PC port on GitHub, copied into 50 bot-made forks, that installs a password stealer. A 209 GB repack of the leaked files is also circulating, and nobody has checked that it is safe. After the takedowns, a Reddit user warned that an unofficial website using VIctory-NVIDIA’s name gives out a modified archive that may steal passwords. Flare found 124 GitHub repositories posing as KytyPS5 builds for GTA VI that install Cobalt Strike, a remote control tool used by attackers. Netcraft found social media ads for a free GTA VI “browser edition” that lead to a fake Cloudflare check and a password-stealing implant. Never run a command that a download page gives you.",
+    "note": "Nothing here is a download, and no installer for a PC version exists. Security researchers have traced more than 355 websites offering fake GTA VI launchers and found a ready-made malware kit sold to scammers. Fake “KytyPS5 GTA 6” installers and cloned repositories with a zip file in place of code use the real projects’ names. Bitdefender found two GitHub pages that told visitors to paste a command into an administrator terminal. AIR Security found a fake GTA VI PC port on GitHub, copied into 50 bot-made forks, that installs a password stealer. A 209 GB repack of the leaked files is also circulating, and nobody has checked that it is safe. After the takedowns, a Reddit user warned that an unofficial website using VIctory-NVIDIA’s name gives out a modified archive that may steal passwords. Flare found 124 GitHub repositories posing as KytyPS5 builds for GTA VI that install Cobalt Strike, a remote control tool used by attackers. Netcraft found social media ads for a free GTA VI “browser edition” that lead to a fake Cloudflare check and a password-stealing implant. In a second report Flare found fake cloud gaming sites that take a monthly fee and card details, and stealer infections on gamers’ PCs that exposed work logins. Never run a command that a download page gives you.",
     "sources": [
       "techradar-malware",
       "csn-fakes",
@@ -44,7 +45,8 @@
       "pcguide-trojanpony",
       "twistedvoxel-fake-site",
       "flare-cobalt",
-      "netcraft-hijackloader"
+      "netcraft-hijackloader",
+      "bleeping-flare-ecosystem"
     ]
   },
   "console": {
@@ -55,5 +57,5 @@
       "Xbox Series X|S"
     ]
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }

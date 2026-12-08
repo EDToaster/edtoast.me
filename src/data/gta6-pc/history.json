@@ -200,5 +200,17 @@
     "offline": 29,
     "sources": [],
     "note": "SlaktarnVI moved to larp and reports a 67 fps median with ray tracing on. Added larp, the CNF build’s community fork. foxhound and VIctory-Neo are public again, and a second AnyPS5 tester showed player control."
+  },
+  {
+    "date": "2026-12-08",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 63,
+    "active": 34,
+    "offline": 29,
+    "sources": [],
+    "note": "Added VictoryX, VIctory-SandBar and Mandy-MacOS. ReVIctory, VIctory-xmem and VIctory-Hydra published new figures. Recorded Flare’s second report on GTA VI scams. Headline unchanged at 67 fps and stage 5."
   }
 ]

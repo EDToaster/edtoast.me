@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-07T13:15:42Z",
-  "lastSuccessful": "2026-12-07T13:15:42Z",
+  "lastAttempt": "2026-12-08T13:14:05Z",
+  "lastSuccessful": "2026-12-08T13:14:05Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-07T13:15:42Z",
-      "lastOK": "2026-12-07T13:15:42Z",
-      "note": "Rockstar’s GTA VI page still names only PlayStation 5 and Xbox Series X|S, and neither Rockstar nor Take-Two has announced a PC version. Coverage on 6 and 7 December repeats the commercial release line from the takedown notices and an unconfirmed GamesBeat report of an early 2027 window."
+      "checked": "2026-12-08T13:14:05Z",
+      "lastOK": "2026-12-08T13:14:05Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 8 December repeats the commercial release line from the takedown notices; Notebookcheck’s report of a leaker’s guess about an earlier PC release is speculation."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-07T13:15:42Z",
-      "lastOK": "2026-12-07T13:15:42Z",
-      "note": "The connected GitHub credential still refuses other owners’ public repositories, so every tracked repository was read from its public GitHub page and commit feed. foxhound and VIctory-Neo returned to 200: foxhound unchanged since 3 December, VIctory-Neo republished as a new repository. SlaktarnVI moved to larp’s runtime and reports a 66.8 fps median with ray tracing on. ReVIctory’s figures are unchanged."
+      "checked": "2026-12-08T13:14:05Z",
+      "lastOK": "2026-12-08T13:14:05Z",
+      "note": "The connected GitHub credential works again, so the tracker’s own probe read every tracked repository. ReVIctory now reports 45.4 fps with hardware ray tracing on, VIctory-xmem a 34.2 fps average on a fixed route, and VIctory-Hydra 3.0 25 fps or more. SlaktarnVI, larp and VIctory-Neo report the same figures as on 7 December."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-07T13:15:42Z",
-      "lastOK": "2026-12-07T13:15:42Z",
-      "note": "Searched GitHub by stars and recent activity and compared trackers. Added larp, the community fork of the CNF build with about 7,800 stars. Skipped AnyBox and MacBox GDK, general layers with no GTA VI result, launchers that install other projects, and small larp forks."
+      "checked": "2026-12-08T13:14:05Z",
+      "lastOK": "2026-12-08T13:14:05Z",
+      "note": "Searched GitHub by stars and recent activity and compared trackers. Added VIctory-SandBar, Mandy-MacOS and VictoryX, each with its own code and measurements. larp-amd, which trackers and Notebookcheck now rank first, has no repository that could be found on GitHub, so it is not tracked. Skipped launchers, mod menus, save tools and small forks."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-07T13:15:42Z",
-      "lastOK": "2026-12-07T13:15:42Z",
-      "note": "GitHub has published no Take-Two, Rockstar or Microsoft notice since 3 December; the last notices, from 4 December, concern unrelated projects."
+      "checked": "2026-12-08T13:14:05Z",
+      "lastOK": "2026-12-08T13:14:05Z",
+      "note": "GitHub has published no Take-Two, Rockstar or Microsoft notice since 3 December; the notices of 4 and 7 December concern unrelated projects."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-07T13:15:42Z",
-      "lastOK": "2026-12-07T13:15:42Z",
-      "note": "Read Beebom on larp, also called the CNF build, with players posting 30 to 50 fps on an RTX 5080, and Notebookcheck on a VIctory-xmem build running on a Lenovo Legion Go S at 17 to 22 fps."
+      "checked": "2026-12-08T13:14:05Z",
+      "lastOK": "2026-12-08T13:14:05Z",
+      "note": "Read Notebookcheck on larp-amd leading PortWatch VI at 29.2 fps on its reference PC, VGTimes on a larp and Darner comparison, and BleepingComputer’s Flare report. Coverage of handhelds repeats the Legion Go S figures."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-07T13:15:42Z",
-      "lastOK": "2026-12-07T13:15:42Z",
-      "note": "Read AnyPS5’s GTA VI discussion through 7 December: a second tester, on an RTX 4090, walked the character out of the cell on two runs at about 1.9 seconds per frame and ran 110 minutes without a crash. KytyPS5 and shadPS4 have nothing new for GTA VI."
+      "checked": "2026-12-08T13:14:05Z",
+      "lastOK": "2026-12-08T13:14:05Z",
+      "note": "Read AnyPS5’s GTA VI discussion through 8 December. The best run stays at 1.88 seconds per frame on an RTX 4090; a third tester reports 2.75 seconds per frame on an RTX 3090. No mission or open-world result. KytyPS5 and shadPS4 have nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-07T13:15:42Z",
-      "lastOK": "2026-12-07T13:15:42Z",
-      "note": "No new vendor findings. Coverage on 6 and 7 December repeats Flare’s Cobalt Strike report and older reports already recorded."
+      "checked": "2026-12-08T13:14:05Z",
+      "lastOK": "2026-12-08T13:14:05Z",
+      "note": "Flare published a second report on 7 December covering fake cloud gaming sites that take card details, fake installers that deliver stealers and remote access tools, and stealer infections found on gamers’ PCs."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-07T13:15:42Z",
-      "lastOK": "2026-12-07T13:15:42Z",
+      "checked": "2026-12-08T13:14:05Z",
+      "lastOK": "2026-12-08T13:14:05Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },

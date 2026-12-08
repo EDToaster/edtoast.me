@@ -6,7 +6,7 @@
     "platform": "Xbox Series",
     "method": "Translation",
     "how": "The Xbox Series CPU is x86-64, so the game’s code runs on a PC processor as it is. A layer loads the Xbox executable, answers its console system calls, turns the console’s Direct3D 12 into the PC’s and recompiles its GPU programs. Wine and Proton work the same way for Windows games.",
-    "standing": "The only route that plays the game. Take-Two had VIctory and most of its leading forks removed from GitHub on 1 December, and on 3 December XCL, Leonida Continued, VIctory-RDNA, Kelvaroq, VIctory-macOS and TuxBox followed. Forks outside those networks carry on, and larp, the community fork of the CNF build, has become the largest. On a Radeon RX 9070 XT under Linux, SlaktarnVI reports a 66.8 fps median uncapped with ray tracing on since moving to larp, and ReVIctory 47 in Windows benchmark spots with ray tracing off, both their own measurements. Builds on NVIDIA cards report about 16 to 34 fps."
+    "standing": "The only route that plays the game. Take-Two had VIctory and most of its leading forks removed from GitHub on 1 December, and on 3 December XCL, Leonida Continued, VIctory-RDNA, Kelvaroq, VIctory-macOS and TuxBox followed. Forks outside those networks carry on, and larp, the community fork of the CNF build, has become the largest. On a Radeon RX 9070 XT, SlaktarnVI reports a 66.8 fps median uncapped with ray tracing on under Linux, ReVIctory 45 with hardware ray tracing on at 5120x2160, and VictoryX a 38 fps average at 4K with ray tracing, all their own measurements. Builds on NVIDIA cards report about 16 to 34 fps."
   },
   {
     "id": "xbox-recomp",

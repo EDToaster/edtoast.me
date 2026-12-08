@@ -967,5 +967,47 @@
     "sources": [
       "repo-slaktarnvi"
     ]
+  },
+  {
+    "id": "flare-ecosystem",
+    "date": "2026-12-07",
+    "firstSeen": "2026-12-08T13:14:05Z",
+    "kind": "safety",
+    "title": "Flare finds fake GTA VI cloud gaming sites and stealer infections",
+    "summary": "In a second report, Flare counted 36 malicious or suspicious GTA VI websites found in a ten-minute search, including fake cloud gaming services that charge a monthly fee, one of which ships an Android app that steals card numbers. Fake PC installers delivered password stealers and remote access tools, and stealer logs from three infected gamers held more than 9,000 browser cookies and 152 saved passwords.",
+    "projects": [],
+    "sources": [
+      "bleeping-flare-ecosystem"
+    ]
+  },
+  {
+    "id": "victoryx-tracked",
+    "date": "2026-12-08",
+    "firstSeen": "2026-12-08T13:14:05Z",
+    "kind": "port",
+    "title": "VictoryX added: 38 fps at 4K with ray tracing",
+    "summary": "VictoryX, a Rust runtime for the Xbox build, reports a 38.4 fps average across seven fixed scenes at 3840x2160 with FSR 4 Quality and ray tracing on, on a Radeon RX 9070 XT. Its new core, in use since 6 December, roughly doubled its frame rate from 7 to 19 fps.",
+    "projects": [
+      "victoryx"
+    ],
+    "sources": [
+      "repo-victoryx"
+    ]
+  },
+  {
+    "id": "sandbar-mandy-tracked",
+    "date": "2026-12-08",
+    "firstSeen": "2026-12-08T13:14:05Z",
+    "kind": "port",
+    "title": "VIctory-SandBar and Mandy-MacOS added",
+    "summary": "VIctory-SandBar continues VIctory with the game’s memory placed in the card’s memory over resizable BAR and reports about 21 fps on an RTX 3080. Mandy-MacOS draws the game through Metal on an M4 Pro MacBook Pro and reaches gameplay at about 2 fps, with runs ending after 1 to 3 minutes.",
+    "projects": [
+      "victory-sandbar",
+      "mandy-macos"
+    ],
+    "sources": [
+      "repo-victory-sandbar",
+      "repo-mandy-macos"
+    ]
   }
 ]
