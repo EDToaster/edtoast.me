@@ -820,5 +820,11 @@
     "publisher": "TransLink on X",
     "label": "December 7 Production Way elevator repair notice",
     "authority": false
+  },
+  "sls-highway15-dec8": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS-20261208-Traffic-Update-at-Fraser-Highway-and-Highway-15.pdf",
+    "publisher": "Surrey Langley SkyTrain",
+    "label": "December 8 revised Highway 15 notice",
+    "authority": true
   }
 }

@@ -3725,5 +3725,117 @@
     "sources": [
       "sls-winter-2027-advisory"
     ]
+  },
+  {
+    "id": "fraser-highway15-right-turn-extended-dec8",
+    "published": "2026-12-08",
+    "effective": "2026-12-08",
+    "firstSeen": "2026-12-09T12:13:37.978Z",
+    "title": "Right-turn restriction at Highway 15 extended through December 10",
+    "summary": "The December 1 notice put the last overnight restriction on December 7. Crews now need the right turn from eastbound Fraser Highway onto southbound Highway 15 closed from 9 p.m. to 6 a.m. through December 10 for guideway work.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:bakerview-166-street~hillcrest-184-street"
+    ],
+    "sources": [
+      "sls-highway15-dec8",
+      "sls-fraser-highway15-dec1",
+      "slsgeo"
+    ],
+    "corrects": "fraser-highway15-revised-turns-dec1"
+  },
+  {
+    "id": "stadium-chinatown-beatty-elevator-out-dec8",
+    "published": "2026-12-08",
+    "effective": "2026-12-08",
+    "firstSeen": "2026-12-09T12:10:37.685Z",
+    "title": "Beatty Street elevator out at Stadium–Chinatown",
+    "summary": "TransLink reported that the elevator linking the Beatty Street entrance, concourse and platform closed for repairs at 10:50 p.m. December 8. The notice gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "stadium-chinatown"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "commercial-broadway-platform-five-down-escalator-dec9",
+    "published": "2026-12-08",
+    "effective": "2026-12-09",
+    "firstSeen": "2026-12-09T12:10:37.685Z",
+    "title": "Platform 5 down escalator to close at Commercial–Broadway",
+    "summary": "TransLink scheduled maintenance on the escalator down to the Commercial ticket hall from 8 a.m. December 9 until 4 p.m. December 11.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "commercial-broadway"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "granville-mall-westbound-down-escalator-dec9",
+    "published": "2026-12-08",
+    "effective": "2026-12-09",
+    "firstSeen": "2026-12-09T12:10:37.685Z",
+    "title": "Escalator work at Granville’s westbound platform",
+    "summary": "The down escalator from the Compass machines by Granville Mall to the westbound platform was due to close from 8 a.m. December 9 until 4 p.m. December 10.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "granville"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "sperling-burnaby-lake-westbound-up-escalator-dec9",
+    "published": "2026-12-08",
+    "effective": "2026-12-09",
+    "firstSeen": "2026-12-09T12:10:37.447Z",
+    "title": "Up escalator to the VCC–Clark platform to close at Sperling–Burnaby Lake",
+    "summary": "Crews were scheduled to work on the escalator from the Compass machines to the platform from 8 a.m. December 9 until 4 p.m. December 10.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "sperling-burnaby-lake"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
   }
 ]

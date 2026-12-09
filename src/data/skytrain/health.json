@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-08T12:18:14.055Z",
+  "lastAttempt": "2026-12-09T12:19:14.233Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": true,
-      "checked": "2026-12-08T12:18:14.055Z",
-      "lastOK": "2026-12-08T12:18:14.055Z",
-      "note": "The current ZIP and the December 4 archive match byte for byte. Feed 26SEP_20261204 is valid through January 3 and reproduces all 54 stations, 58 line connections and 55 track sections."
+      "checked": "2026-12-09T12:19:14.233Z",
+      "lastOK": "2026-12-09T12:19:14.233Z",
+      "note": "The current ZIP matches the December 4 archive. Feed 26SEP_20261204 runs through January 3 and reproduces all 54 stations, 58 line connections and 55 track sections."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-08T12:18:14.055Z",
-      "lastOK": "2026-12-08T12:18:14.055Z",
-      "note": "Checked the newsroom, Buzzer, December 2 board package, station alerts and three line feeds. Seven December 8 maintenance notices match the official alerts. CBC and CityNews reported the December 7 shutdown and reopening."
+      "checked": "2026-12-09T12:19:14.233Z",
+      "lastOK": "2026-12-09T12:19:14.233Z",
+      "note": "Read the newsroom in a browser, the December 2 board report, the revised December 10 Mayors’ Council agenda and all three line feeds. Four station notices match the official alerts. The downtown Expo weekend bulletin repeats the existing rail project."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-08T12:18:14.055Z",
-      "lastOK": "2026-12-08T12:18:14.055Z",
-      "note": "Read the current-work and traffic pages and the project office’s original December 4 PDF. It confirms the previously unverified curb and gutter pour at Yukon on December 6, separate from the catch basins at Cambie."
+      "checked": "2026-12-09T12:19:14.233Z",
+      "lastOK": "2026-12-09T12:19:14.233Z",
+      "note": "Checked the station work pages, construction and traffic archives, and the project office’s dated PDFs. The December 4 notices at Yukon, Hemlock and Cypress–Arbutus are already in the timeline."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-08T12:18:14.055Z",
-      "lastOK": "2026-12-08T12:18:14.055Z",
-      "note": "Read the project archive, December 4 weekly traffic tables and December 7 winter advisory against the fall schedule and existing events. The 162 Street notice dated December 9 is outside this review."
+      "checked": "2026-12-09T12:19:14.233Z",
+      "lastOK": "2026-12-09T12:19:14.233Z",
+      "note": "Read the current and archived notices, December 4 weekly tables, winter advisory and December 8 Highway 15 revision. The December 9 PDF for 162 Street gives the same December 16–18 closure already recorded from the weekly table."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-08T12:18:14.055Z",
-      "lastOK": "2026-12-08T12:18:14.055Z",
-      "note": "Checked provincial and ministry releases for the extensions and compared the Newton mandate with Surrey’s December 7 council reporting. No new construction authorization or passenger opening surfaced."
+      "checked": "2026-12-09T12:19:14.233Z",
+      "lastOK": "2026-12-09T12:19:14.233Z",
+      "note": "Checked the B.C. news and ministry listings, the Broadway track milestone and the Newton mandate against December 8 local reporting. No new passenger opening or construction funding decision surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-08T12:18:14.055Z",
-      "lastOK": "2026-12-08T12:18:14.055Z",
-      "note": "Read the December 7 land-use package and addendum, council priorities and coverage of the proposed Newton hospital. The hospital zoning readings did not authorize SkyTrain construction."
+      "checked": "2026-12-09T12:19:14.233Z",
+      "lastOK": "2026-12-09T12:19:14.233Z",
+      "note": "Checked council priorities and the December 7 land-use addendum. CBC’s December 8 report concerned rezoning for a Newton hospital and changes that may be needed to the town centre plan."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-08T12:18:14.055Z",
-      "lastOK": "2026-12-08T12:18:14.055Z",
-      "note": "Checked the city’s annual report and media centre, December 1 committee agenda, December 8 meeting notice and published council agenda. The December 8 council business covered utilities and E-Comm appointments."
+      "checked": "2026-12-09T12:19:14.233Z",
+      "lastOK": "2026-12-09T12:19:14.233Z",
+      "note": "Read the city’s annual report, media centre, public notices and December 8 council agenda. The agenda covers utility bylaws and E-Comm board nominations; no new SkyTrain spur decision surfaced."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-08T12:18:14.055Z",
-      "lastOK": "2026-12-08T12:18:14.055Z",
-      "note": "Checked UBC’s project status, Vancouver’s council materials and the UBC extension and Cambie plans. No change to funding, route or station selection surfaced."
+      "checked": "2026-12-09T12:19:14.233Z",
+      "lastOK": "2026-12-09T12:19:14.233Z",
+      "note": "Checked UBC’s project status, TransLink’s extension page and Vancouver’s council materials and Cambie plan. No new funding, alignment or station decision surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-08T12:18:14.055Z",
-      "lastOK": "2026-12-08T12:18:14.055Z",
+      "checked": "2026-12-09T12:19:14.233Z",
+      "lastOK": "2026-12-09T12:19:14.233Z",
       "note": "Reviewed the Burrard Inlet study, North Shore Connects, local reporting and North Vancouver’s December 7 council agenda. No decision selecting SkyTrain for the crossing surfaced."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-08T12:18:14.055Z",
+      "checked": "2026-12-09T12:19:14.233Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index still returns 404. Its transportation section remained readable; CBC, CityNews, Global News and other local reports were checked separately."
+      "note": "Daily Hive’s Mapped index still returns 404. Its transportation section, CityNews, Global News and CBC were readable. Follow-up coverage of the December 7 shutdown describes the same incident already in the timeline."
     }
   },
   "gaps": [
