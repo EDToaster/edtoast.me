@@ -1009,5 +1009,19 @@
       "repo-victory-sandbar",
       "repo-mandy-macos"
     ]
+  },
+  {
+    "id": "vodka-tracked",
+    "date": "2026-12-09",
+    "firstSeen": "2026-12-09T13:12:50Z",
+    "kind": "port",
+    "title": "VODKA added: a larp fork at 30 fps on an RTX 3070",
+    "summary": "VODKA, a standalone fork of larp, reports a 30.4 fps median over two minutes in the open world city on an RTX 3070 with DLSS Quality and hardware ray tracing on, against 25.4 for LarpCity in the same run.",
+    "projects": [
+      "vodka"
+    ],
+    "sources": [
+      "repo-vodka"
+    ]
   }
 ]

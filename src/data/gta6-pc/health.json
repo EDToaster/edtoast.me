@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-08T13:14:05Z",
-  "lastSuccessful": "2026-12-08T13:14:05Z",
+  "lastAttempt": "2026-12-09T13:12:50Z",
+  "lastSuccessful": "2026-12-09T13:12:50Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-08T13:14:05Z",
-      "lastOK": "2026-12-08T13:14:05Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 8 December repeats the commercial release line from the takedown notices; Notebookcheck’s report of a leaker’s guess about an earlier PC release is speculation."
+      "checked": "2026-12-09T13:12:50Z",
+      "lastOK": "2026-12-09T13:12:50Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 9 December reports new Rockstar test entries on Steam ahead of The Game Awards; GamesRadar checked them and found nothing tied to GTA VI, and Rockstar has said nothing."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-08T13:14:05Z",
-      "lastOK": "2026-12-08T13:14:05Z",
-      "note": "The connected GitHub credential works again, so the tracker’s own probe read every tracked repository. ReVIctory now reports 45.4 fps with hardware ray tracing on, VIctory-xmem a 34.2 fps average on a fixed route, and VIctory-Hydra 3.0 25 fps or more. SlaktarnVI, larp and VIctory-Neo report the same figures as on 7 December."
+      "checked": "2026-12-09T13:12:50Z",
+      "lastOK": "2026-12-09T13:12:50Z",
+      "note": "The probe read every tracked repository, and no availability changed. Ten projects pushed new commits; their README figures are unchanged. VictoryX reports steadier frame generation in development builds without a new base figure."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-08T13:14:05Z",
-      "lastOK": "2026-12-08T13:14:05Z",
-      "note": "Searched GitHub by stars and recent activity and compared trackers. Added VIctory-SandBar, Mandy-MacOS and VictoryX, each with its own code and measurements. larp-amd, which trackers and Notebookcheck now rank first, has no repository that could be found on GitHub, so it is not tracked. Skipped launchers, mod menus, save tools and small forks."
+      "checked": "2026-12-09T13:12:50Z",
+      "lastOK": "2026-12-09T13:12:50Z",
+      "note": "Searched GitHub by stars and recent activity and compared trackers. Added VODKA, a larp fork with its own measurements. Skipped Delusion, a patch set and launcher for larp, LarpCity Neo, an experimental edition inside the LarpCity project, launchers, mod menus and lookalike “Vice City PC Port” repositories."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-08T13:14:05Z",
-      "lastOK": "2026-12-08T13:14:05Z",
-      "note": "GitHub has published no Take-Two, Rockstar or Microsoft notice since 3 December; the notices of 4 and 7 December concern unrelated projects."
+      "checked": "2026-12-09T13:12:50Z",
+      "lastOK": "2026-12-09T13:12:50Z",
+      "note": "GitHub has published no Take-Two, Rockstar or Microsoft notice since 3 December; the notices of 7 and 8 December concern unrelated projects."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-08T13:14:05Z",
-      "lastOK": "2026-12-08T13:14:05Z",
-      "note": "Read Notebookcheck on larp-amd leading PortWatch VI at 29.2 fps on its reference PC, VGTimes on a larp and Darner comparison, and BleepingComputer’s Flare report. Coverage of handhelds repeats the Legion Go S figures."
+      "checked": "2026-12-09T13:12:50Z",
+      "lastOK": "2026-12-09T13:12:50Z",
+      "note": "Coverage on 8 and 9 December repeats the larp, larp-amd and handheld figures and speculates about a PC announcement at The Game Awards."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-08T13:14:05Z",
-      "lastOK": "2026-12-08T13:14:05Z",
-      "note": "Read AnyPS5’s GTA VI discussion through 8 December. The best run stays at 1.88 seconds per frame on an RTX 4090; a third tester reports 2.75 seconds per frame on an RTX 3090. No mission or open-world result. KytyPS5 and shadPS4 have nothing new for GTA VI."
+      "checked": "2026-12-09T13:12:50Z",
+      "lastOK": "2026-12-09T13:12:50Z",
+      "note": "Read AnyPS5’s GTA VI discussion through 9 December. Two testers report 2.6 to 2.9 seconds per frame on RTX 3090 cards in the cell, with fewer stalls and compile pauses. The best run stays at 1.88 seconds per frame. KytyPS5 and shadPS4 have nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-08T13:14:05Z",
-      "lastOK": "2026-12-08T13:14:05Z",
-      "note": "Flare published a second report on 7 December covering fake cloud gaming sites that take card details, fake installers that deliver stealers and remote access tools, and stealer infections found on gamers’ PCs."
+      "checked": "2026-12-09T13:12:50Z",
+      "lastOK": "2026-12-09T13:12:50Z",
+      "note": "No new vendor findings. Coverage on 8 and 9 December repeats the Flare, Netcraft and Bitdefender reports already recorded."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-08T13:14:05Z",
-      "lastOK": "2026-12-08T13:14:05Z",
+      "checked": "2026-12-09T13:12:50Z",
+      "lastOK": "2026-12-09T13:12:50Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },

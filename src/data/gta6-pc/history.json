@@ -212,5 +212,17 @@
     "offline": 29,
     "sources": [],
     "note": "Added VictoryX, VIctory-SandBar and Mandy-MacOS. ReVIctory, VIctory-xmem and VIctory-Hydra published new figures. Recorded Flare’s second report on GTA VI scams. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-09",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 64,
+    "active": 35,
+    "offline": 29,
+    "sources": [],
+    "note": "Added VODKA. No tracked project changed stage, state or figures. Headline unchanged at 67 fps and stage 5."
   }
 ]

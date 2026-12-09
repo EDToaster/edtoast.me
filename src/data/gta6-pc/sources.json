@@ -891,5 +891,11 @@
     "label": "Flare on GTA VI as a cybercrime lure",
     "kind": "press",
     "published": "2026-12-07"
+  },
+  "repo-vodka": {
+    "url": "https://github.com/skuza-oss/vodka",
+    "publisher": "GitHub",
+    "label": "VODKA repository",
+    "kind": "repo"
   }
 }
