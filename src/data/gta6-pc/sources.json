@@ -897,5 +897,38 @@
     "publisher": "GitHub",
     "label": "VODKA repository",
     "kind": "repo"
+  },
+  "repo-larp-amd": {
+    "url": "https://github.com/iceboerg00/larp-amd",
+    "publisher": "GitHub",
+    "label": "larp-amd repository",
+    "kind": "repo"
+  },
+  "repo-revictory-rdna3": {
+    "url": "https://github.com/VGLALALA/ReVictory-RDNA3",
+    "publisher": "GitHub",
+    "label": "ReVictory-RDNA3 repository",
+    "kind": "repo"
+  },
+  "notebookcheck-larp-amd": {
+    "url": "https://www.notebookcheck.net/Finally-playable-GTA-6-PC-port-makes-unexpected-progress-hits-nearly-30-FPS.1470589.0.html",
+    "publisher": "Notebookcheck",
+    "label": "Notebookcheck on larp-amd at nearly 30 fps",
+    "kind": "press",
+    "published": "2026-12-07"
+  },
+  "vgtimes-portwatch": {
+    "url": "https://es.vgtimes.com/news/177360-take-two-reportedly-targets-portwatch-vi-a-tracker-for-unofficial-gta-6-pc-ports.html",
+    "publisher": "VGTimes",
+    "label": "VGTimes on the notice against PortWatch VI",
+    "kind": "press",
+    "published": "2026-12-09"
+  },
+  "3dm-portwatch": {
+    "url": "https://en.3dmgame.com/news/13158",
+    "publisher": "3DM",
+    "label": "3DM on PortWatch VI going briefly offline",
+    "kind": "press",
+    "published": "2026-12-09"
   }
 }

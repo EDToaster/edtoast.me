@@ -1023,5 +1023,35 @@
     "sources": [
       "repo-vodka"
     ]
+  },
+  {
+    "id": "portwatch-notice",
+    "date": "2026-12-09",
+    "firstSeen": "2026-12-10T13:18:25Z",
+    "kind": "takedown",
+    "title": "PortWatch VI briefly offline after a reported Take-Two notice",
+    "summary": "PortWatch VI, a community tracker of the PC projects, returned a 451 error for a short time on 9 December after users reported a Take-Two copyright notice sent to Cloudflare. 3DM and VGTimes say it was working again soon after. Neither Take-Two nor Cloudflare has commented.",
+    "projects": [],
+    "sources": [
+      "3dm-portwatch",
+      "vgtimes-portwatch"
+    ]
+  },
+  {
+    "id": "larp-amd-rdna3-tracked",
+    "date": "2026-12-10",
+    "firstSeen": "2026-12-10T13:18:25Z",
+    "kind": "port",
+    "title": "larp-amd and ReVictory-RDNA3 added",
+    "summary": "larp-amd, an AMD fork of larp, ran at 29.2 fps with ray tracing off on PortWatch VI’s reference PC with an RTX 4070, Notebookcheck reported. ReVictory-RDNA3, built on larp for Radeon RX 7000 cards, reports a 40.3 fps average on an RX 7900 XTX, against 37.7 for larp v1.3.0 in the same test.",
+    "projects": [
+      "larp-amd",
+      "revictory-rdna3"
+    ],
+    "sources": [
+      "repo-larp-amd",
+      "notebookcheck-larp-amd",
+      "repo-revictory-rdna3"
+    ]
   }
 ]

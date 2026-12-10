@@ -224,5 +224,17 @@
     "offline": 29,
     "sources": [],
     "note": "Added VODKA. No tracked project changed stage, state or figures. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-10",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 66,
+    "active": 37,
+    "offline": 29,
+    "sources": [],
+    "note": "Added larp-amd and ReVictory-RDNA3, recorded the brief PortWatch VI outage, and renamed VictoryX to ReVIve. Headline unchanged at 67 fps and stage 5."
   }
 ]
