@@ -216,5 +216,53 @@
     ],
     "firstSeen": "2026-12-08T12:12:25.831Z",
     "reason": "TransLink reported another repair to the concourse-to-platform elevator at Production Way–University on December 7, after reporting it back in service December 3. No archived station bulletin or subsequent return notice surfaced for this outage. The long-term escalator replacement is separate."
+  },
+  {
+    "id": "stadium-chinatown-beatty-elevator-return-dec9",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-expo-alert-mirror",
+      "tl-current-alerts"
+    ],
+    "firstSeen": "2026-12-10T12:06:06.415Z",
+    "reason": "An indexed December 9 update reports the Beatty Street elevator back at 7:45 a.m. after the December 8 repair. The full return notice has dropped off the feed. A dated copy would confirm the reopening."
+  },
+  {
+    "id": "bridgeport-platform-elevator-out-dec9",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "vantransit-alerts",
+      "tl-canada-alert-mirror"
+    ],
+    "firstSeen": "2026-12-10T12:07:14.335Z",
+    "reason": "An indexed VanTransit bulletin reports a 7:15 a.m. outage on December 9 between the platform and concourse. The full bulletin was unavailable. Earlier Bridgeport notices cover a different elevator, between the street and concourse."
+  },
+  {
+    "id": "vcc-clark-platform-two-elevator-return-dec8",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-vcc-clark-platform-two-return-dec8",
+      "tl-millennium-alert-mirror"
+    ],
+    "firstSeen": "2026-12-10T12:07:09.457Z",
+    "reason": "TransLink’s December 8 post reports the street-to-platform 2 elevator back in service at VCC–Clark. No dated station bulletin confirming the return surfaced."
+  },
+  {
+    "id": "langara-inbound-platform-elevator-dec9",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-langara-inbound-lift-dec9",
+      "tl-canada-alert-mirror"
+    ],
+    "firstSeen": "2026-12-10T12:09:56.079Z",
+    "reason": "TransLink’s December 9 post reports maintenance on the inbound platform-to-concourse elevator at Langara–49th Avenue from 12:30 p.m. The station notice was no longer in the Canada Line feed."
   }
 ]

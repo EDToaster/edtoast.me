@@ -826,5 +826,35 @@
     "publisher": "Surrey Langley SkyTrain",
     "label": "December 8 revised Highway 15 notice",
     "authority": true
+  },
+  "sls-162-detour-dec9": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/traffic-update-no-access-to-162-street-from-fraser-highway/",
+    "publisher": "Surrey Langley SkyTrain",
+    "label": "162 Street detour notice",
+    "authority": true
+  },
+  "sls-162-detour-map-dec9": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS-20261209-Traffic-Update_No-Access-to-162-St_Dec2026.pdf",
+    "publisher": "Surrey Langley SkyTrain",
+    "label": "Map of the 162 Street detour",
+    "authority": true
+  },
+  "tl-vcc-clark-platform-two-return-dec8": {
+    "url": "https://x.com/TransLink/status/2130401879985176724",
+    "publisher": "TransLink on X",
+    "label": "December 8 VCC–Clark elevator update",
+    "authority": false
+  },
+  "tl-langara-inbound-lift-dec9": {
+    "url": "https://x.com/TransLink/status/2130747417523851315",
+    "publisher": "TransLink on X",
+    "label": "December 9 Langara–49th Avenue elevator notice",
+    "authority": false
+  },
+  "vantransit-alerts": {
+    "url": "https://www.vantransit.ca/alerts/",
+    "publisher": "VanTransit",
+    "label": "TransLink alert feed on VanTransit",
+    "authority": false
   }
 }

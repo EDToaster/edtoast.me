@@ -3837,5 +3837,95 @@
       "tl-current-alerts",
       "tl-millennium-alert-mirror"
     ]
+  },
+  {
+    "id": "brentwood-platform-one-elevator-dec9",
+    "published": "2026-12-09",
+    "effective": "2026-12-09",
+    "firstSeen": "2026-12-10T12:05:22.260Z",
+    "title": "Westbound platform elevator closed for repairs at Brentwood Town Centre",
+    "summary": "The elevator from the concourse to platform 1, for trains toward VCC–Clark, went out of service at 3:58 p.m. December 9. TransLink gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "brentwood-town-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "coquitlam-central-platform-one-up-escalator-dec10",
+    "published": "2026-12-09",
+    "effective": "2026-12-10",
+    "firstSeen": "2026-12-10T12:05:22.260Z",
+    "title": "Two days of work scheduled on Coquitlam Central’s westbound up escalator",
+    "summary": "TransLink scheduled maintenance on the up escalator from street level to platform 1, for trains toward VCC–Clark. The closure runs from 8 a.m. December 10 to 4 p.m. December 11.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "coquitlam-central"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "162-street-guideway-detour-dec9",
+    "published": "2026-12-09",
+    "effective": "2026-12-16",
+    "firstSeen": "2026-12-10T12:07:17.761Z",
+    "title": "Detour posted for the December 16–18 closure at 162 Street",
+    "summary": "The detour uses 164 Street, 84 Avenue, 160 Street and 86 Avenue. Crews need the space below the guideway for overhead work; the previously announced 9 a.m. to 3 p.m. closure at Fraser Highway is unchanged.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:fleetwood~bakerview-166-street"
+    ],
+    "sources": [
+      "sls-162-detour-dec9",
+      "sls-162-detour-map-dec9",
+      "sls-week-dec7",
+      "slsgeo"
+    ]
+  },
+  {
+    "id": "gateway-university-drive-elevator-dec10",
+    "published": "2026-12-10",
+    "effective": "2026-12-10",
+    "firstSeen": "2026-12-10T12:05:22.283Z",
+    "title": "University Drive elevator closed for repairs at Gateway",
+    "summary": "The elevator serving the University Drive entrance, the Station Tower concourse and the Expo Line platform went out of service at 12:02 a.m. December 10. TransLink gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "gateway"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
   }
 ]
