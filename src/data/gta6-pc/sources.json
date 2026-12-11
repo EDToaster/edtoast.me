@@ -930,5 +930,12 @@
     "label": "3DM on PortWatch VI going briefly offline",
     "kind": "press",
     "published": "2026-12-09"
+  },
+  "huntress-gtavi": {
+    "url": "https://www.huntress.com/blog/gta-vi-malware",
+    "publisher": "Huntress",
+    "label": "Huntress on GTA VI malware on GitHub",
+    "kind": "press",
+    "published": "2026-12-10"
   }
 }

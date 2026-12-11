@@ -1053,5 +1053,45 @@
       "notebookcheck-larp-amd",
       "repo-revictory-rdna3"
     ]
+  },
+  {
+    "id": "huntress-github-malware",
+    "date": "2026-12-10",
+    "firstSeen": "2026-12-11T13:18:22Z",
+    "kind": "safety",
+    "title": "Huntress traces malware in fake GTA VI installers on GitHub",
+    "summary": "Huntress analysed three unrelated cases in which GitHub repositories offering a GTA VI PC installer, a PC emulator or a KytyPS5 build sent visitors to password-protected archives. They installed an infostealer, a backdoor that waits for further modules, and the REVSTEALER infostealer. All four repositories were gone by publication, and new ones keep appearing.",
+    "projects": [],
+    "sources": [
+      "huntress-gtavi"
+    ]
+  },
+  {
+    "id": "xmem-hwrt-44",
+    "date": "2026-12-11",
+    "firstSeen": "2026-12-11T13:18:22Z",
+    "kind": "port",
+    "title": "VIctory-xmem reaches 44 fps with hardware ray tracing",
+    "summary": "VIctory-xmem made hardware ray tracing its default and now reports a 44.4 fps average on its six-minute downtown route on an RX 7900 XT at 2560x1440 with FSR 4 Quality, up from 34.2. Its unstable branch reports about 49 fps on the same route.",
+    "projects": [
+      "victory-xmem"
+    ],
+    "sources": [
+      "repo-victory-xmem"
+    ]
+  },
+  {
+    "id": "xbox-emulator-quiet",
+    "date": "2026-12-11",
+    "firstSeen": "2026-12-11T13:18:22Z",
+    "kind": "port",
+    "title": "Xbox Emulator goes quiet",
+    "summary": "Xbox Emulator has had no public commits since 25 November. Its developer’s GTA VI work was shown privately on streams.",
+    "projects": [
+      "xbox-emulator"
+    ],
+    "sources": [
+      "repo-xbox-emulator"
+    ]
   }
 ]

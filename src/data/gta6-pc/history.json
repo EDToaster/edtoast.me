@@ -236,5 +236,17 @@
     "offline": 29,
     "sources": [],
     "note": "Added larp-amd and ReVictory-RDNA3, recorded the brief PortWatch VI outage, and renamed VictoryX to ReVIve. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-11",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 66,
+    "active": 37,
+    "offline": 29,
+    "sources": [],
+    "note": "VIctory-xmem raised its benchmark to 44 fps, Darner began moving to LarpCity’s code, Xbox Emulator went quiet, and Huntress’s malware report was recorded. No PC announcement at The Game Awards. Headline unchanged at 67 fps and stage 5."
   }
 ]
