@@ -3927,5 +3927,213 @@
       "tl-current-alerts",
       "tl-expo-alert-mirror"
     ]
+  },
+  {
+    "id": "mount-pleasant-broadway-tree-planting-dec7",
+    "published": "2026-12-03",
+    "effective": "2026-12-07",
+    "firstSeen": "2026-12-11T12:05:34.990Z",
+    "title": "Five days of tree planting scheduled outside Mount Pleasant Station",
+    "summary": "Crews planned to plant trees on East Broadway between Main and Quebec streets starting December 7. The curb lane was to close on one side at a time, with access to homes and businesses maintained.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "mount-pleasant"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-mount-pleasant-trees-dec3"
+    ]
+  },
+  {
+    "id": "hillcrest-concourse-construction-winter-2026",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-11T12:11:02.234Z",
+    "title": "Concourse work underway at Hillcrest–184 Street",
+    "summary": "Crews are building the concourse and the station’s power substation. Mechanical, electrical and plumbing work is also underway.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "hillcrest-184-street"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "langley-city-centre-beam-work-winter-2026",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-11T12:11:02.234Z",
+    "title": "Beam installation at Langley City Centre to continue into the new year",
+    "summary": "The fall schedule put foundation work and beam installation at the station through October. The winter advisory says both will continue into 2027, alongside mechanical, electrical and plumbing work.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "langley-city-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory",
+      "slsfall"
+    ]
+  },
+  {
+    "id": "pacific-highway-substation-roof-winter-2026",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-11T12:11:02.234Z",
+    "title": "Roof and ventilation work underway at the Pacific Highway power substation",
+    "summary": "Crews are working on the roof and installing heating and ventilation at the substation near Highway 15 and Fraser Highway. The project lists the equipment that will supply power to trains as a later installation.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory",
+      "slsfall"
+    ]
+  },
+  {
+    "id": "mount-pleasant-station-fit-out-dec10",
+    "published": "2026-12-10",
+    "effective": null,
+    "firstSeen": "2026-12-11T12:07:11.544Z",
+    "title": "Crews fit out Mount Pleasant Station ahead of winter glass installation",
+    "summary": "Crews are activating station systems, finishing the ventilation shafts and emergency exit, and installing tile and ceiling panels. The first entrance glass is due this winter, with plaza work continuing through spring.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "mount-pleasant"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-mount-pleasant-fall-dec10"
+    ]
+  },
+  {
+    "id": "arbutus-water-main-night-connections-dec14",
+    "published": "2026-12-10",
+    "effective": "2026-12-14",
+    "firstSeen": "2026-12-11T12:05:34.990Z",
+    "title": "Overnight water connections scheduled near Arbutus Station",
+    "summary": "Starting December 14, crews plan about a week of work from 10 p.m. to 6 a.m. on the south side of Broadway between Arbutus and Cypress. Properties being switched to the permanent main will get advance notice of their overnight water shutoff.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "arbutus"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-arbutus-water-main-dec10"
+    ]
+  },
+  {
+    "id": "downtown-expo-lim-rail-work-dec12",
+    "published": "2026-12-10",
+    "effective": "2026-12-12",
+    "firstSeen": "2026-12-11T12:05:47.676Z",
+    "title": "Weekend rail work shifts downtown Expo trains to platform 1",
+    "summary": "Use platform 1 at Waterfront, Burrard and Granville until 10:15 a.m. on December 12 and 13, and again from 9:30 p.m. Sunday until the last train. Allow 20 extra minutes for trips through downtown.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront",
+      "burrard",
+      "granville",
+      "stadium-chinatown",
+      "main-street-science-world",
+      "commercial-broadway"
+    ],
+    "segments": [
+      "expo:waterfront~burrard",
+      "expo:burrard~granville",
+      "expo:granville~stadium-chinatown"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror",
+      "tl-lim-rail-project"
+    ]
+  },
+  {
+    "id": "richmond-branch-track-maintenance-dec13",
+    "published": "2026-12-10",
+    "effective": "2026-12-13",
+    "firstSeen": "2026-12-11T12:05:47.677Z",
+    "title": "Late trains to Richmond and YVR run every 20 minutes on December 13",
+    "summary": "After 11 p.m., trains will share one track between Bridgeport and Richmond–Brighouse. Waterfront to Bridgeport service will run every 10 minutes, with the last trains leaving about five minutes later than usual.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "bridgeport",
+      "richmond-brighouse"
+    ],
+    "segments": [
+      "canada:bridgeport~capstan",
+      "canada:capstan~aberdeen",
+      "canada:aberdeen~lansdowne",
+      "canada:lansdowne~richmond-brighouse"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
+  },
+  {
+    "id": "brentwood-platform-one-elevator-dec10",
+    "published": "2026-12-10",
+    "effective": "2026-12-10",
+    "firstSeen": "2026-12-11T12:05:47.676Z",
+    "title": "New repair notice for Brentwood Town Centre’s westbound elevator",
+    "summary": "TransLink’s December 10 notice gives 10:02 p.m. as the start of repairs to the elevator between the concourse and platform 1. It does not say whether service resumed after the December 9 outage.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "brentwood-town-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
   }
 ]

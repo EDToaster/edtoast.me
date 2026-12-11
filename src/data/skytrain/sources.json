@@ -856,5 +856,35 @@
     "publisher": "VanTransit",
     "label": "TransLink alert feed on VanTransit",
     "authority": false
+  },
+  "bsp-mount-pleasant-fall-dec10": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Mount-Pleasant-Station-%E2%80%93-Fall-Construction-Update-2026.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "Mount Pleasant construction update",
+    "authority": true
+  },
+  "bsp-mount-pleasant-trees-dec3": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Tree-planting-starts-December-7-in-Mount-Pleasant-1.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "Tree planting on East Broadway",
+    "authority": true
+  },
+  "bsp-arbutus-water-main-dec10": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Arbutus-Station-%E2%80%93-Night-work-to-install-permanent-water-main.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "Arbutus water main notice",
+    "authority": true
+  },
+  "tl-bridgeport-platform-out-dec9-post": {
+    "url": "https://x.com/TransLink/status/2130668643247689944",
+    "publisher": "TransLink on X",
+    "label": "December 9 Bridgeport platform elevator outage",
+    "authority": false
+  },
+  "tl-bridgeport-platform-return-dec9-post": {
+    "url": "https://x.com/TransLink/status/2130681301137019211",
+    "publisher": "TransLink on X",
+    "label": "December 9 Bridgeport platform elevator return",
+    "authority": false
   }
 }

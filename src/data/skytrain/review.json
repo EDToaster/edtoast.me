@@ -264,5 +264,18 @@
     ],
     "firstSeen": "2026-12-10T12:09:56.079Z",
     "reason": "TransLink’s December 9 post reports maintenance on the inbound platform-to-concourse elevator at Langara–49th Avenue from 12:30 p.m. The station notice was no longer in the Canada Line feed."
+  },
+  {
+    "id": "bridgeport-platform-elevator-return-dec9",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-bridgeport-platform-return-dec9-post",
+      "tl-bridgeport-platform-out-dec9-post",
+      "vantransit-alerts"
+    ],
+    "firstSeen": "2026-12-11T12:09:23.550Z",
+    "reason": "TransLink posted a return to service after its December 9 notice for the platform-to-concourse elevator at Bridgeport. The outage is already under review. No archived station bulletin for the return surfaced; the December 2 notice concerns the street elevator."
   }
 ]
