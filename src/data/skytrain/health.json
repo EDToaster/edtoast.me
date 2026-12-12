@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-11T12:11:56.557Z",
+  "lastAttempt": "2026-12-12T12:11:08.671Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": true,
-      "checked": "2026-12-11T12:11:56.557Z",
-      "lastOK": "2026-12-11T12:11:56.557Z",
-      "note": "The current ZIP matches the December 4 archive and covers service through January 3. Reimporting it reproduced all 54 stations, 58 line connections and 55 track sections."
+      "checked": "2026-12-12T12:11:08.671Z",
+      "lastOK": "2026-12-12T12:11:08.671Z",
+      "note": "The December 11 feed runs through January 3. Reimporting it reproduced all 54 stations, 58 line connections and 55 track sections without a geometry change."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-11T12:11:56.557Z",
-      "lastOK": "2026-12-11T12:11:56.557Z",
-      "note": "Read the newsroom, board report, December 10 Mayors’ Council agenda and all three line feeds. The feeds confirm weekend track work and a new Brentwood repair notice. The meeting page lists an agenda; it gives no new SkyTrain decision."
+      "checked": "2026-12-12T12:11:08.671Z",
+      "lastOK": "2026-12-12T12:11:08.671Z",
+      "note": "Checked the newsroom, The Buzzer, the board report, the December 10 Mayors’ Council agenda and all three line feeds. TransLink lists Richmond work through December 17. The original posting dates for the last three nights remain unclear."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-11T12:11:56.557Z",
-      "lastOK": "2026-12-11T12:11:56.557Z",
-      "note": "Read the December 10 Mount Pleasant and Arbutus PDFs, December 3 tree-planting notice, station pages and traffic archive. Mount Pleasant’s update describes ongoing work and forecasts; it gives no passenger opening date."
+      "checked": "2026-12-12T12:11:08.671Z",
+      "lastOK": "2026-12-12T12:11:08.671Z",
+      "note": "Read the Mount Pleasant construction and tree notices, the Arbutus water main notice and the traffic and construction archives. The December 10 updates match the work already recorded."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-11T12:11:56.557Z",
-      "lastOK": "2026-12-11T12:11:56.557Z",
-      "note": "Compared the fall and winter construction advisories and checked the current and archived notices. The winter report adds details on Hillcrest’s concourse, Langley City Centre’s beams and the Pacific Highway power substation."
+      "checked": "2026-12-12T12:11:08.671Z",
+      "lastOK": "2026-12-12T12:11:08.671Z",
+      "note": "Compared the December 11 and December 4 traffic advisories with the winter report and local notices. The 150 Street turn restriction and the laneway closure east of Highway 10 now run into spring 2027."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-11T12:11:56.557Z",
-      "lastOK": "2026-12-11T12:11:56.557Z",
-      "note": "Reviewed the B.C. news and ministry listings and the original Broadway track and Langley Launcher announcements. No new project approval, funding decision or opening surfaced."
+      "checked": "2026-12-12T12:11:08.671Z",
+      "lastOK": "2026-12-12T12:11:08.671Z",
+      "note": "Checked B.C. news and the ministry listings against the Broadway track and Langley Launcher releases. No new funding decision or passenger opening surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-11T12:11:56.557Z",
-      "lastOK": "2026-12-11T12:11:56.557Z",
-      "note": "Read the council priorities, December 7 land-use addendum and reporting on the proposed Newton hospital site. No new rail authorization or construction funding surfaced."
+      "checked": "2026-12-12T12:11:08.671Z",
+      "lastOK": "2026-12-12T12:11:08.671Z",
+      "note": "Reviewed council priorities, the December 7 land-use addendum and CBC’s reporting on Newton. Council wants an extension along King George Boulevard. No construction funding decision surfaced."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-11T12:11:56.557Z",
-      "lastOK": "2026-12-11T12:11:56.557Z",
-      "note": "Reviewed the annual report, December 8 council agenda and accompanying public notice. The agenda covers utility bylaws and E-Comm board nominations; no new decision on the spur surfaced."
+      "checked": "2026-12-12T12:11:08.671Z",
+      "lastOK": "2026-12-12T12:11:08.671Z",
+      "note": "Checked the annual report, December 8 council agenda and rescheduling notice. Council listed utility bylaws and E-Comm nominations, with no decision on a passenger spur."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-11T12:11:56.557Z",
-      "lastOK": "2026-12-11T12:11:56.557Z",
-      "note": "Checked the UBC, TransLink and Vancouver extension pages, Vancouver council agenda and UBC minutes. The minutes describe advocacy for the extension, with no change to its funding or route."
+      "checked": "2026-12-12T12:11:08.671Z",
+      "lastOK": "2026-12-12T12:11:08.671Z",
+      "note": "Read UBC’s project update and board minutes, the TransLink and Vancouver project pages, the Cambie Corridor Plan page and Vancouver council records. No new route, infill station or funding decision surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-11T12:11:56.557Z",
-      "lastOK": "2026-12-11T12:11:56.557Z",
-      "note": "Checked the Burrard Inlet study, North Shore Connects, local coverage and North Vancouver’s December 7 council agenda. No decision selecting rail for the corridor surfaced."
+      "checked": "2026-12-12T12:11:08.671Z",
+      "lastOK": "2026-12-12T12:11:08.671Z",
+      "note": "Reviewed the Burrard Inlet study, North Shore Connects, the December 7 North Vancouver agenda and local reporting. The crossing’s technology remains undecided."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-11T12:11:56.557Z",
+      "checked": "2026-12-12T12:11:08.671Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index returned 404. Its transportation section and Broadway reporting were readable, along with CBC, Global News and the Surrey Now-Leader. The local winter advisory story repeats the project office’s notice."
+      "note": "Daily Hive’s Mapped index returned HTTP 404. Its transportation section and Broadway and North Shore articles were readable. Also checked CBC, Global News and the Surrey Now-Leader against official notices."
     }
   },
   "gaps": [

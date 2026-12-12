@@ -886,5 +886,29 @@
     "publisher": "TransLink on X",
     "label": "December 9 Bridgeport platform elevator return",
     "authority": false
+  },
+  "tl-parcel-lockers-dec11": {
+    "url": "https://buzzer.translink.ca/2026/12/pick-up-parcels-on-the-go-at-select-skytrain-station-lockers/",
+    "publisher": "TransLink",
+    "label": "Parcel locker trial at four SkyTrain stations",
+    "authority": true
+  },
+  "sls-week-dec14": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS-20261211-Weekly_Traffic_Advisory.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "December 14 to 20 traffic advisory",
+    "authority": true
+  },
+  "tl-brentwood-platform-one-return-dec10-post": {
+    "url": "https://x.com/TransLink/status/2131043195236589651",
+    "publisher": "TransLink on X",
+    "label": "December 10 Brentwood elevator update",
+    "authority": false
+  },
+  "yourmetro-transit": {
+    "url": "https://yourmetro.ca/transit/",
+    "publisher": "Your Metro",
+    "label": "Metro Vancouver service alerts",
+    "authority": false
   }
 }

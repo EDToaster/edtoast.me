@@ -277,5 +277,30 @@
     ],
     "firstSeen": "2026-12-11T12:09:23.550Z",
     "reason": "TransLink posted a return to service after its December 9 notice for the platform-to-concourse elevator at Bridgeport. The outage is already under review. No archived station bulletin for the return surfaced; the December 2 notice concerns the street elevator."
+  },
+  {
+    "id": "brentwood-platform-one-elevator-return-dec10",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-brentwood-platform-one-return-dec10-post",
+      "tl-millennium-alert-mirror"
+    ],
+    "firstSeen": "2026-12-12T12:07:56.806Z",
+    "reason": "TransLink reported the elevator to Brentwood Town Centre’s VCC–Clark platform back in service on December 10, before the 10:02 p.m. repair notice. No dated station bulletin surfaced to confirm the return between outages."
+  },
+  {
+    "id": "richmond-track-work-dec15-17-publication",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror",
+      "yourmetro-transit"
+    ],
+    "firstSeen": "2026-12-12T12:05:39.742Z",
+    "reason": "TransLink lists single tracking between Bridgeport and Richmond–Brighouse from 11 p.m. to the end of service on December 15, 16 and 17. The alerts show only when they were updated. Check the original posting dates for these three nights before adding them to the timeline."
   }
 ]

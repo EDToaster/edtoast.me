@@ -4135,5 +4135,212 @@
       "tl-current-alerts",
       "tl-millennium-alert-mirror"
     ]
+  },
+  {
+    "id": "richmond-branch-track-maintenance-dec14",
+    "published": "2026-12-10",
+    "effective": "2026-12-14",
+    "firstSeen": "2026-12-12T12:05:35.329Z",
+    "title": "Richmond track work continues Monday night",
+    "summary": "From 11 p.m. December 14 until the end of service, trains will share one track between Bridgeport and Richmond–Brighouse. Expect 20 minutes between trains on each branch to Richmond and YVR, and 10 minutes between Waterfront and Bridgeport. Last trains will leave about five minutes later than usual.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "bridgeport",
+      "richmond-brighouse"
+    ],
+    "segments": [
+      "canada:bridgeport~capstan",
+      "canada:capstan~aberdeen",
+      "canada:aberdeen~lansdowne",
+      "canada:lansdowne~richmond-brighouse"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
+  },
+  {
+    "id": "surrey-central-north-elevator-dec11",
+    "published": "2026-12-11",
+    "effective": "2026-12-11",
+    "firstSeen": "2026-12-12T12:05:35.024Z",
+    "title": "North entrance elevator out at Surrey Central",
+    "summary": "The elevator from the north station house to the platform went out of service at 12:10 p.m. on December 11. TransLink gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "surrey-central"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "columbia-westbound-up-escalator-dec14",
+    "published": "2026-12-11",
+    "effective": "2026-12-14",
+    "firstSeen": "2026-12-12T12:05:35.024Z",
+    "title": "Columbia’s westbound escalator closes for maintenance",
+    "summary": "The up escalator from the ticket machines to the westbound platform will close at 8 a.m. December 14. It’s scheduled to reopen at 4 p.m. December 15.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "columbia"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "metrotown-telford-down-escalator-dec14",
+    "published": "2026-12-11",
+    "effective": "2026-12-14",
+    "firstSeen": "2026-12-12T12:05:35.024Z",
+    "title": "Metrotown’s Telford Avenue down escalator closes December 14",
+    "summary": "Maintenance will close the escalator from the platform down to the ticket machines by Telford Avenue from 8 a.m. December 14 to 4 p.m. December 15.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "metrotown"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "main-street-west-down-escalator-dec14",
+    "published": "2026-12-11",
+    "effective": "2026-12-14",
+    "firstSeen": "2026-12-12T12:05:35.024Z",
+    "title": "Down escalator work at Main Street–Science World’s west entrance",
+    "summary": "The escalator from the platform down to the west entrance ticket machines will be out of service from 8 a.m. December 14 to 4 p.m. December 15.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "main-street-science-world"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "stadium-chinatown-beatty-up-escalator-dec14",
+    "published": "2026-12-11",
+    "effective": "2026-12-14",
+    "firstSeen": "2026-12-12T12:05:35.024Z",
+    "title": "Beatty Street escalator to close at Stadium–Chinatown",
+    "summary": "Crews will work on the up escalator from the ticket machines to Beatty Street. The closure runs from 8 a.m. December 14 to 4 p.m. December 15.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "stadium-chinatown"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "parcel-locker-trial-four-stations-dec2026",
+    "published": "2026-12-11",
+    "effective": "2026-12",
+    "firstSeen": "2026-12-12T12:08:03.849Z",
+    "title": "Four SkyTrain stations get parcel lockers in December",
+    "summary": "TransLink plans to open self-service lockers at Nanaimo, Commercial–Broadway, Lake City Way and Lafarge Lake–Douglas over the course of December. The trial runs for 12 months.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium"
+    ],
+    "stations": [
+      "nanaimo",
+      "commercial-broadway",
+      "lake-city-way",
+      "lafarge-lake-douglas"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-parcel-lockers-dec11"
+    ]
+  },
+  {
+    "id": "fraser-150-left-turn-spring-2027",
+    "published": "2026-12-11",
+    "effective": null,
+    "firstSeen": "2026-12-12T12:06:54.571Z",
+    "title": "Left turn onto 150 Street stays closed until spring",
+    "summary": "Drivers heading west on Fraser Highway can’t turn left onto southbound 150 Street at any hour. The project office moved the end of the restriction from December to spring 2027.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:green-timbers~152-street"
+    ],
+    "sources": [
+      "sls-week-dec14",
+      "sls-week-dec7"
+    ]
+  },
+  {
+    "id": "highway-10-east-laneway-closure-spring-2027",
+    "published": "2026-12-11",
+    "effective": null,
+    "firstSeen": "2026-12-12T12:06:54.571Z",
+    "title": "Laneway east of Highway 10 to stay closed through spring",
+    "summary": "The laneway will remain closed around the clock through spring 2027. Last week’s advisory listed the closure through the end of 2026.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:willowbrook~langley-city-centre"
+    ],
+    "sources": [
+      "sls-week-dec14",
+      "sls-week-dec7"
+    ]
   }
 ]
