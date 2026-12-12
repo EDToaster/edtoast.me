@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-11T13:18:22Z",
-  "lastSuccessful": "2026-12-11T13:18:22Z",
+  "lastAttempt": "2026-12-12T13:18:03Z",
+  "lastSuccessful": "2026-12-12T13:18:03Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-11T13:18:22Z",
-      "lastOK": "2026-12-11T13:18:22Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. GTA VI won Game of the Year at The Game Awards on 10 December, and the BBC and other outlets report that no PC version or date was announced at the show. Dexerto reports that the Rockstar test entries on Steam point to GTA V."
+      "checked": "2026-12-12T13:18:03Z",
+      "lastOK": "2026-12-12T13:18:03Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 11 and 12 December, including VGTimes, confirms nothing about a PC version was announced at The Game Awards."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-11T13:18:22Z",
-      "lastOK": "2026-12-11T13:18:22Z",
-      "note": "The probe read every tracked repository, and no availability changed. Seven projects pushed new commits. VIctory-xmem raised its benchmark to 44.4 fps with hardware ray tracing on, and Darner began moving onto LarpCity’s code. Xbox Emulator has had no commits for 14 days and is now quiet."
+      "checked": "2026-12-12T13:18:03Z",
+      "lastOK": "2026-12-12T13:18:03Z",
+      "note": "The probe read every tracked repository, and no availability changed. Six projects pushed new commits. LarpCity’s README dropped its A/B figure and ReVictory-RDNA3 swapped an older larp comparison for one against larp-amd; ReVictory-RDNA3 also renamed its repository, and the old address redirects. XSXEmu and the GTA VI Translation Layer have had no commits for 14 days and are now quiet."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-11T13:18:22Z",
-      "lastOK": "2026-12-11T13:18:22Z",
-      "note": "Searched GitHub by stars and recent activity, including forks. Added nothing: new repositories are small larp forks without their own measurements, launchers, trainers and lookalike repositories. Builds named on trackers without a GitHub repository of their own were left out."
+      "checked": "2026-12-12T13:18:03Z",
+      "lastOK": "2026-12-12T13:18:03Z",
+      "note": "Searched GitHub by stars and recent activity, including forks. Added AURA, a larp build for GTX 16 cards with its own code. Skipped Project GTAC, a closed team whose GitHub repositories are README-only lookalikes, small larp forks, launchers, trainers and lookalike Vice City research repositories."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-11T13:18:22Z",
-      "lastOK": "2026-12-11T13:18:22Z",
-      "note": "GitHub has published no Take-Two, Rockstar or Microsoft notice since 3 December; the notices of 9 and 10 December concern unrelated companies."
+      "checked": "2026-12-12T13:18:03Z",
+      "lastOK": "2026-12-12T13:18:03Z",
+      "note": "GitHub has published no Take-Two, Rockstar or Microsoft notice since 3 December; the notices of 10 December concern unrelated companies. GameGPU reports, citing LarpCity’s owner, a Take-Two notice to Cloudflare over LarpCity’s self-hosted code server on 11 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-11T13:18:22Z",
-      "lastOK": "2026-12-11T13:18:22Z",
-      "note": "Coverage on 10 and 11 December covers The Game Awards, the PortWatch VI outage and the Huntress malware report, and repeats earlier frame rates."
+      "checked": "2026-12-12T13:18:03Z",
+      "lastOK": "2026-12-12T13:18:03Z",
+      "note": "Read GameGPU on Take-Two’s Cloudflare notice against LarpCity and on player benchmarks of larp builds, including a modified larp 1.3.0 build on a GTX 1660."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-11T13:18:22Z",
-      "lastOK": "2026-12-11T13:18:22Z",
-      "note": "Read AnyPS5’s GTA VI discussion through 11 December. Testers on RTX 3090 cards report about 2.4 to 2.9 seconds per frame. The best run stays at 1.88 seconds per frame."
+      "checked": "2026-12-12T13:18:03Z",
+      "lastOK": "2026-12-12T13:18:03Z",
+      "note": "Read AnyPS5’s GTA VI discussion through 12 December. A tester on an RTX 3090 reports about 2.0 to 2.2 seconds per frame. The best run stays at 1.88 seconds per frame."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-11T13:18:22Z",
-      "lastOK": "2026-12-11T13:18:22Z",
-      "note": "Huntress published three cases of fake GTA VI PC installers and emulators on GitHub that deliver infostealers and a backdoor. Other coverage repeats findings already recorded."
+      "checked": "2026-12-12T13:18:03Z",
+      "lastOK": "2026-12-12T13:18:03Z",
+      "note": "No new vendor findings beyond the Huntress report already recorded."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-11T13:18:22Z",
-      "lastOK": "2026-12-11T13:18:22Z",
+      "checked": "2026-12-12T13:18:03Z",
+      "lastOK": "2026-12-12T13:18:03Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },

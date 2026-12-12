@@ -1093,5 +1093,61 @@
     "sources": [
       "repo-xbox-emulator"
     ]
+  },
+  {
+    "id": "larpcity-cloudflare-notice",
+    "date": "2026-12-11",
+    "firstSeen": "2026-12-12T13:18:03Z",
+    "kind": "takedown",
+    "title": "Take-Two reportedly sends Cloudflare a notice over LarpCity",
+    "summary": "LarpCity’s owner says Take-Two sent Cloudflare a copyright notice naming the project’s self-hosted code server, citing decompiled and recompiled leaked console files and section 2.3 of Rockstar’s user agreement. It is the first reported Take-Two notice against a port outside GitHub. The notice has not been published, and the project’s GitHub repository stayed up.",
+    "projects": [
+      "larp"
+    ],
+    "sources": [
+      "gamegpu-larpcity-cloudflare"
+    ]
+  },
+  {
+    "id": "aura-tracked",
+    "date": "2026-12-12",
+    "firstSeen": "2026-12-12T13:18:03Z",
+    "kind": "port",
+    "title": "AURA brings larp to GTX 16 cards",
+    "summary": "AURA, a build of larp for NVIDIA GTX 16 cards that lack hardware ray tracing, is now tracked. It swaps ray tracing for a software path and paces frames at an even 20 fps; its developer built and tested it on one PC with a GTX 1660.",
+    "projects": [
+      "aura"
+    ],
+    "sources": [
+      "repo-aura"
+    ]
+  },
+  {
+    "id": "xsxemu-quiet",
+    "date": "2026-12-11",
+    "firstSeen": "2026-12-12T13:18:03Z",
+    "kind": "port",
+    "title": "XSXEmu goes quiet",
+    "summary": "XSXEmu has had no public commits since 27 November.",
+    "projects": [
+      "xsxemu"
+    ],
+    "sources": [
+      "repo-xsxemu"
+    ]
+  },
+  {
+    "id": "gtavi-recomp-quiet",
+    "date": "2026-12-11",
+    "firstSeen": "2026-12-12T13:18:03Z",
+    "kind": "port",
+    "title": "GTA VI Translation Layer goes quiet",
+    "summary": "The GTA VI Translation Layer has had no public commits since 27 November.",
+    "projects": [
+      "gtavi-recomp"
+    ],
+    "sources": [
+      "repo-gtavi-recomp"
+    ]
   }
 ]

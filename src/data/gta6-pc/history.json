@@ -248,5 +248,17 @@
     "offline": 29,
     "sources": [],
     "note": "VIctory-xmem raised its benchmark to 44 fps, Darner began moving to LarpCity’s code, Xbox Emulator went quiet, and Huntress’s malware report was recorded. No PC announcement at The Game Awards. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-12",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 67,
+    "active": 38,
+    "offline": 29,
+    "sources": [],
+    "note": "Recorded Take-Two’s reported Cloudflare notice against LarpCity and added AURA, a larp build for GTX 16 cards. LarpCity and ReVictory-RDNA3 revised their README figures, and XSXEmu and the GTA VI Translation Layer went quiet. Headline unchanged at 67 fps and stage 5."
   }
 ]

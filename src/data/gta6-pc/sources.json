@@ -937,5 +937,18 @@
     "label": "Huntress on GTA VI malware on GitHub",
     "kind": "press",
     "published": "2026-12-10"
+  },
+  "repo-aura": {
+    "url": "https://github.com/nogueiraaaabb/aura",
+    "publisher": "GitHub",
+    "label": "AURA repository",
+    "kind": "repo"
+  },
+  "gamegpu-larpcity-cloudflare": {
+    "url": "https://en.gamegpu.com/news/igry/izdatel-gta-vi-dobralsya-do-glavnogo-fanatskogo-porta-igry-na-pk-cherez-cloudflare",
+    "publisher": "GameGPU",
+    "label": "GameGPU on Take-Two’s Cloudflare notice against LarpCity",
+    "kind": "press",
+    "published": "2026-12-11"
   }
 }
