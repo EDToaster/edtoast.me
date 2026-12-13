@@ -910,5 +910,59 @@
     "publisher": "Your Metro",
     "label": "Metro Vancouver service alerts",
     "authority": false
+  },
+  "surrey-nov9-minutes-r2329": {
+    "url": "https://www.surrey.ca/sites/default/files/minutes/MIN-RCPH-2026-11-09.pdf",
+    "publisher": "City of Surrey",
+    "label": "November 9 council vote, resolution R26-2329",
+    "authority": true
+  },
+  "surrey-r207-electrical": {
+    "url": "https://www.surrey.ca/sites/default/files/corporate-reports/CR_2026-R207.pdf",
+    "publisher": "City of Surrey",
+    "label": "Electrical permits by station and substation",
+    "authority": true
+  },
+  "surrey-reports-r207": {
+    "url": "https://www.surrey.ca/city-government/council-meetings/corporate-reports",
+    "publisher": "City of Surrey",
+    "label": "November 9 listing for report R207",
+    "authority": true
+  },
+  "bsp-cityhall-night-dec12": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Overnight-work-at-Broadway-City-Hall-December-12-to-14.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "December 12 to 14 overnight work notice",
+    "authority": true
+  },
+  "ctv-expo-medical-dec12": {
+    "url": "https://www.ctvnews.ca/vancouver/article/skytrain-service-resumes-after-medical-emergency-shut-down-vancouver-stations/",
+    "publisher": "CTV News Vancouver",
+    "label": "December 12 Expo Line shutdown and reopening",
+    "authority": false
+  },
+  "tl-commercial-broadway-bypass-dec12": {
+    "url": "https://x.com/TransLink/status/2131779011676114960",
+    "publisher": "TransLink on X",
+    "label": "Expo trains bypass Commercial–Broadway",
+    "authority": false
+  },
+  "tl-commercial-broadway-reopens-dec12": {
+    "url": "https://x.com/TransLink/status/2131787687761793493",
+    "publisher": "TransLink on X",
+    "label": "Commercial–Broadway reopens",
+    "authority": false
+  },
+  "tl-brentwood-platform-one-return-dec11-post": {
+    "url": "https://x.com/TransLink/status/2131425909760557445",
+    "publisher": "TransLink on X",
+    "label": "December 11 Brentwood platform elevator return",
+    "authority": false
+  },
+  "tl-richmond-track-nov17-post": {
+    "url": "https://x.com/TransLink/status/2122843522915061851",
+    "publisher": "TransLink on X",
+    "label": "November 17 Richmond track work",
+    "authority": false
   }
 }

@@ -4342,5 +4342,201 @@
       "sls-week-dec14",
       "sls-week-dec7"
     ]
+  },
+  {
+    "id": "surrey-electrical-permits-r26-2329",
+    "published": "2026-11-09",
+    "effective": "2026-11-09",
+    "firstSeen": "2026-12-13T12:08:19.911Z",
+    "title": "Surrey council approves an inspection agreement for six SkyTrain stations",
+    "summary": "Council authorized an agreement with B.C. for Surrey to issue 26 electrical permits and carry out limited inspections. The permits cover the six new stations in Surrey and seven power substations.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "green-timbers",
+      "152-street",
+      "fleetwood",
+      "bakerview-166-street",
+      "hillcrest-184-street",
+      "clayton"
+    ],
+    "segments": [],
+    "sources": [
+      "surrey-nov9-minutes-r2329",
+      "surrey-r207-electrical",
+      "surrey-reports-r207"
+    ]
+  },
+  {
+    "id": "richmond-branch-track-maintenance-dec15",
+    "published": "2026-12-10",
+    "effective": "2026-12-15",
+    "firstSeen": "2026-12-13T12:05:51.358Z",
+    "title": "Richmond and YVR trains run every 20 minutes late Tuesday",
+    "summary": "From 11 p.m. December 15 until the last train, both directions will share one track between Bridgeport and Richmond–Brighouse. Trains between Waterfront and Bridgeport will run every 10 minutes. Last trains will leave about five minutes later than usual.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "bridgeport",
+      "richmond-brighouse"
+    ],
+    "segments": [
+      "canada:bridgeport~capstan",
+      "canada:capstan~aberdeen",
+      "canada:aberdeen~lansdowne",
+      "canada:lansdowne~richmond-brighouse"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
+  },
+  {
+    "id": "broadway-city-hall-road-restoration-dec12",
+    "published": "2026-12-11",
+    "effective": "2026-12-12",
+    "firstSeen": "2026-12-13T12:07:41.145Z",
+    "title": "Overnight traffic signal work near Broadway–City Hall",
+    "summary": "Crews planned to remove road markings, install traffic signals and move barriers from 10 p.m. to 6 a.m. December 12 to 14. Drivers can expect temporary lane changes on West 8th Avenue and on Alberta and Ash streets.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-cityhall-night-dec12"
+    ]
+  },
+  {
+    "id": "expo-waterfront-commercial-broadway-suspension-dec12",
+    "published": "2026-12-12",
+    "effective": "2026-12-12",
+    "firstSeen": "2026-12-13T12:07:47.484Z",
+    "title": "Medical emergency halted Expo trains between Commercial–Broadway and Waterfront",
+    "summary": "Trains turned back at Joyce–Collingwood on Saturday morning. A shuttle train ran between Joyce and Nanaimo. When service to Waterfront resumed about two hours later, Expo trains still passed through Commercial–Broadway without stopping.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront",
+      "commercial-broadway",
+      "joyce-collingwood",
+      "nanaimo"
+    ],
+    "segments": [
+      "expo:waterfront~burrard",
+      "expo:burrard~granville",
+      "expo:granville~stadium-chinatown",
+      "expo:stadium-chinatown~main-street-science-world",
+      "expo:main-street-science-world~commercial-broadway"
+    ],
+    "sources": [
+      "ctv-expo-medical-dec12",
+      "tl-commercial-broadway-bypass-dec12"
+    ]
+  },
+  {
+    "id": "commercial-broadway-expo-reopens-dec12",
+    "published": "2026-12-12",
+    "effective": "2026-12-12",
+    "firstSeen": "2026-12-13T12:07:47.794Z",
+    "title": "Expo trains resumed stops at Commercial–Broadway",
+    "summary": "Commercial–Broadway reopened to Expo Line riders around 9:20 a.m. Saturday. TransLink warned that gaps between trains could last a little longer. Millennium Line service continued throughout.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "commercial-broadway"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-commercial-broadway-reopens-dec12",
+      "ctv-expo-medical-dec12"
+    ]
+  },
+  {
+    "id": "surrey-central-north-elevator-return-dec12",
+    "published": "2026-12-12",
+    "effective": null,
+    "firstSeen": "2026-12-13T12:05:50.378Z",
+    "title": "Surrey Central’s north elevator returned to service",
+    "summary": "TransLink reported Saturday afternoon that the elevator from the north station house to the platform was working again after Friday’s outage.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "surrey-central"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "surrey-central-north-elevator-evening-dec12",
+    "published": "2026-12-12",
+    "effective": "2026-12-12",
+    "firstSeen": "2026-12-13T12:05:50.378Z",
+    "title": "Surrey Central’s north elevator stopped again Saturday night",
+    "summary": "A mechanical problem took the elevator at the Central Avenue entrance out of service again at 9:34 p.m. It connects the north station house to the platform.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "surrey-central"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "22nd-street-platform-two-elevator-dec12",
+    "published": "2026-12-12",
+    "effective": "2026-12-12",
+    "firstSeen": "2026-12-13T12:05:50.378Z",
+    "title": "Platform 2 elevator out at 22nd Street",
+    "summary": "A mechanical problem shut down the elevator to platform 2 at 11:25 p.m. Saturday. That platform serves trains toward King George and Production Way–University.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "22nd-street"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
   }
 ]
