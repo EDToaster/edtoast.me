@@ -950,5 +950,11 @@
     "label": "GameGPU on Take-Two’s Cloudflare notice against LarpCity",
     "kind": "press",
     "published": "2026-12-11"
+  },
+  "repo-vodka-rdna": {
+    "url": "https://github.com/VGLALALA/vodka-rdna",
+    "publisher": "GitHub",
+    "label": "vodka-rdna repository",
+    "kind": "repo"
   }
 }

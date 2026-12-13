@@ -1149,5 +1149,47 @@
     "sources": [
       "repo-gtavi-recomp"
     ]
+  },
+  {
+    "id": "vodka-rdna-tracked",
+    "date": "2026-12-13",
+    "firstSeen": "2026-12-13T13:17:33Z",
+    "kind": "port",
+    "title": "vodka-rdna brings VODKA to Radeon cards",
+    "summary": "vodka-rdna, a fork of VODKA from the developer of ReVictory-RDNA3, is now tracked. It reports a 41.6 fps average with ray tracing on in the opening scene on an RX 7900 XTX at 1080p, and has been tested on that one card.",
+    "projects": [
+      "vodka-rdna"
+    ],
+    "sources": [
+      "repo-vodka-rdna"
+    ]
+  },
+  {
+    "id": "palmetto-quiet",
+    "date": "2026-12-12",
+    "firstSeen": "2026-12-13T13:17:33Z",
+    "kind": "port",
+    "title": "Palmetto goes quiet",
+    "summary": "Palmetto has had no public commits since 28 November, when its owner archived the repository.",
+    "projects": [
+      "palmetto"
+    ],
+    "sources": [
+      "repo-palmetto"
+    ]
+  },
+  {
+    "id": "victory-tapin-quiet",
+    "date": "2026-12-13",
+    "firstSeen": "2026-12-13T13:17:33Z",
+    "kind": "port",
+    "title": "VIctory TapIn goes quiet",
+    "summary": "VIctory TapIn has had no public commits since 29 November.",
+    "projects": [
+      "victory-tapin"
+    ],
+    "sources": [
+      "repo-victory-tapin"
+    ]
   }
 ]

@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-12T13:18:03Z",
-  "lastSuccessful": "2026-12-12T13:18:03Z",
+  "lastAttempt": "2026-12-13T13:17:33Z",
+  "lastSuccessful": "2026-12-13T13:17:33Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-12T13:18:03Z",
-      "lastOK": "2026-12-12T13:18:03Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 11 and 12 December, including VGTimes, confirms nothing about a PC version was announced at The Game Awards."
+      "checked": "2026-12-13T13:17:33Z",
+      "lastOK": "2026-12-13T13:17:33Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 12 and 13 December repeats that nothing about a PC version was said at The Game Awards."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-12T13:18:03Z",
-      "lastOK": "2026-12-12T13:18:03Z",
-      "note": "The probe read every tracked repository, and no availability changed. Six projects pushed new commits. LarpCity’s README dropped its A/B figure and ReVictory-RDNA3 swapped an older larp comparison for one against larp-amd; ReVictory-RDNA3 also renamed its repository, and the old address redirects. XSXEmu and the GTA VI Translation Layer have had no commits for 14 days and are now quiet."
+      "checked": "2026-12-13T13:17:33Z",
+      "lastOK": "2026-12-13T13:17:33Z",
+      "note": "The probe read every tracked repository, and no availability changed. Ten projects pushed new commits; their own README figures are unchanged. VODKA added experimental Radeon support in v0.7.0. Palmetto and VIctory TapIn have had no commits for 14 days and are now quiet."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-12T13:18:03Z",
-      "lastOK": "2026-12-12T13:18:03Z",
-      "note": "Searched GitHub by stars and recent activity, including forks. Added AURA, a larp build for GTX 16 cards with its own code. Skipped Project GTAC, a closed team whose GitHub repositories are README-only lookalikes, small larp forks, launchers, trainers and lookalike Vice City research repositories."
+      "checked": "2026-12-13T13:17:33Z",
+      "lastOK": "2026-12-13T13:17:33Z",
+      "note": "Searched GitHub by stars and recent activity, including forks, and read the PortWatch VI news page. Added vodka-rdna, a Radeon fork of VODKA with its own measurements. Skipped LARP-no-rtx, whose developer’s shutdown was reported by PC Central while its README says it is supported again, along with launchers, trainers, save editors and lookalike Vice City research repositories."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-12T13:18:03Z",
-      "lastOK": "2026-12-12T13:18:03Z",
-      "note": "GitHub has published no Take-Two, Rockstar or Microsoft notice since 3 December; the notices of 10 December concern unrelated companies. GameGPU reports, citing LarpCity’s owner, a Take-Two notice to Cloudflare over LarpCity’s self-hosted code server on 11 December."
+      "checked": "2026-12-13T13:17:33Z",
+      "lastOK": "2026-12-13T13:17:33Z",
+      "note": "GitHub has published no notice of any kind since 10 December, and none from Take-Two, Rockstar or Microsoft since 3 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-12T13:18:03Z",
-      "lastOK": "2026-12-12T13:18:03Z",
-      "note": "Read GameGPU on Take-Two’s Cloudflare notice against LarpCity and on player benchmarks of larp builds, including a modified larp 1.3.0 build on a GTX 1660."
+      "checked": "2026-12-13T13:17:33Z",
+      "lastOK": "2026-12-13T13:17:33Z",
+      "note": "Coverage on 12 and 13 December reports player benchmarks of VODKA, including about 60 fps at 4K on an RTX 5090 with DLSS, and player claims of finishing the story on VODKA that name no player who did so. TechRadar repeats the Huntress malware findings."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-12T13:18:03Z",
-      "lastOK": "2026-12-12T13:18:03Z",
-      "note": "Read AnyPS5’s GTA VI discussion through 12 December. A tester on an RTX 3090 reports about 2.0 to 2.2 seconds per frame. The best run stays at 1.88 seconds per frame."
+      "checked": "2026-12-13T13:17:33Z",
+      "lastOK": "2026-12-13T13:17:33Z",
+      "note": "Read AnyPS5’s GTA VI discussion through 13 December. A tester on an RTX 3090 reports about 2.1 to 2.2 seconds per frame. The best run stays at 1.88 seconds per frame. KytyPS5 and shadPS4 report nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-12T13:18:03Z",
-      "lastOK": "2026-12-12T13:18:03Z",
-      "note": "No new vendor findings beyond the Huntress report already recorded."
+      "checked": "2026-12-13T13:17:33Z",
+      "lastOK": "2026-12-13T13:17:33Z",
+      "note": "No new vendor findings; TechRadar and others repeat the Huntress report already recorded."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-12T13:18:03Z",
-      "lastOK": "2026-12-12T13:18:03Z",
+      "checked": "2026-12-13T13:17:33Z",
+      "lastOK": "2026-12-13T13:17:33Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },

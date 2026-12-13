@@ -260,5 +260,17 @@
     "offline": 29,
     "sources": [],
     "note": "Recorded Take-Two’s reported Cloudflare notice against LarpCity and added AURA, a larp build for GTX 16 cards. LarpCity and ReVictory-RDNA3 revised their README figures, and XSXEmu and the GTA VI Translation Layer went quiet. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-13",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 68,
+    "active": 39,
+    "offline": 29,
+    "sources": [],
+    "note": "Added vodka-rdna, a Radeon fork of VODKA at 41.6 fps on its own test, noted VODKA’s experimental Radeon support, and marked Palmetto and VIctory TapIn quiet. Headline unchanged at 67 fps and stage 5."
   }
 ]
