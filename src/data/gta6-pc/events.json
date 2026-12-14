@@ -1191,5 +1191,76 @@
     "sources": [
       "repo-victory-tapin"
     ]
+  },
+  {
+    "id": "story-finished-larp-vodka",
+    "date": "2026-12-13",
+    "firstSeen": "2026-12-14T13:19:33Z",
+    "kind": "port",
+    "title": "A player reports finishing the story on LarpCity and VODKA",
+    "summary": "Notebookcheck reports a Reddit player who completed the whole GTA VI story on PC with an RTX 5060, a Ryzen 5 8400F and 32 GB of RAM, at 25 to 40 fps with frame generation on. They used LarpCity for most of the campaign and switched to VODKA at 84 percent. The run was not independently verified, and stutters and shadow artifacts remain, so it does not meet console parity.",
+    "projects": [
+      "larp",
+      "vodka"
+    ],
+    "sources": [
+      "notebookcheck-story"
+    ]
+  },
+  {
+    "id": "anyps5-2-5fps",
+    "date": "2026-12-13",
+    "firstSeen": "2026-12-14T13:19:33Z",
+    "kind": "port",
+    "title": "AnyPS5 tester reaches 2.5 fps in GTA VI",
+    "summary": "A tester on an RTX 3090 reports 0.4 seconds per frame, about 2.5 fps, standing in the prologue cell with experimental switches on, and 0.55 to 1 second a frame walking through the prison. The best earlier run was 1.88 seconds per frame.",
+    "projects": [
+      "anyps5"
+    ],
+    "sources": [
+      "anyps5-gta-thread"
+    ]
+  },
+  {
+    "id": "percyscarlett-quiet",
+    "date": "2026-12-13",
+    "firstSeen": "2026-12-14T13:19:33Z",
+    "kind": "port",
+    "title": "PercyScarlett goes quiet",
+    "summary": "PercyScarlett has had no public commits since 29 November.",
+    "projects": [
+      "percyscarlett"
+    ],
+    "sources": [
+      "repo-percyscarlett"
+    ]
+  },
+  {
+    "id": "keylime-quiet",
+    "date": "2026-12-14",
+    "firstSeen": "2026-12-14T13:19:33Z",
+    "kind": "port",
+    "title": "Keylime goes quiet",
+    "summary": "Keylime has had no public commits since 30 November.",
+    "projects": [
+      "keylime"
+    ],
+    "sources": [
+      "repo-keylime"
+    ]
+  },
+  {
+    "id": "victory-polaris-quiet",
+    "date": "2026-12-14",
+    "firstSeen": "2026-12-14T13:19:33Z",
+    "kind": "port",
+    "title": "VIctory Polaris goes quiet",
+    "summary": "VIctory Polaris has had no public commits since 30 November.",
+    "projects": [
+      "victory-polaris"
+    ],
+    "sources": [
+      "repo-victory-polaris"
+    ]
   }
 ]

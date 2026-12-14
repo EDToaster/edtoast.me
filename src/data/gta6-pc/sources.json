@@ -956,5 +956,12 @@
     "publisher": "GitHub",
     "label": "vodka-rdna repository",
     "kind": "repo"
+  },
+  "notebookcheck-story": {
+    "url": "https://www.notebookcheck.net/Fans-finish-GTA-6-on-PC-using-a-leaked-Xbox-build.1477038.0.html",
+    "publisher": "Notebookcheck",
+    "label": "Notebookcheck on a player finishing the story on PC",
+    "kind": "press",
+    "published": "2026-12-13"
   }
 }

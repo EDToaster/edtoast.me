@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-13T13:17:33Z",
-  "lastSuccessful": "2026-12-13T13:17:33Z",
+  "lastAttempt": "2026-12-14T13:19:33Z",
+  "lastSuccessful": "2026-12-14T13:19:33Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-13T13:17:33Z",
-      "lastOK": "2026-12-13T13:17:33Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 12 and 13 December repeats that nothing about a PC version was said at The Game Awards."
+      "checked": "2026-12-14T13:19:33Z",
+      "lastOK": "2026-12-14T13:19:33Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 13 and 14 December repeats that no PC version, date or requirements exist."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-13T13:17:33Z",
-      "lastOK": "2026-12-13T13:17:33Z",
-      "note": "The probe read every tracked repository, and no availability changed. Ten projects pushed new commits; their own README figures are unchanged. VODKA added experimental Radeon support in v0.7.0. Palmetto and VIctory TapIn have had no commits for 14 days and are now quiet."
+      "checked": "2026-12-14T13:19:33Z",
+      "lastOK": "2026-12-14T13:19:33Z",
+      "note": "The probe read every tracked repository, and no availability changed. Ten projects pushed new commits; their own README figures are unchanged. PercyScarlett, Keylime and VIctory Polaris have had no commits for 14 days and are now quiet."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-13T13:17:33Z",
-      "lastOK": "2026-12-13T13:17:33Z",
-      "note": "Searched GitHub by stars and recent activity, including forks, and read the PortWatch VI news page. Added vodka-rdna, a Radeon fork of VODKA with its own measurements. Skipped LARP-no-rtx, whose developer’s shutdown was reported by PC Central while its README says it is supported again, along with launchers, trainers, save editors and lookalike Vice City research repositories."
+      "checked": "2026-12-14T13:19:33Z",
+      "lastOK": "2026-12-14T13:19:33Z",
+      "note": "Searched GitHub by stars and recent activity, including forks, and read the PortWatch VI news page. Added nothing: new repositories are small VODKA and larp forks without press coverage, launchers, map tools and lookalike Vice City research repositories. GameGPU covered PengVIn, which has no public repository of its own."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-13T13:17:33Z",
-      "lastOK": "2026-12-13T13:17:33Z",
-      "note": "GitHub has published no notice of any kind since 10 December, and none from Take-Two, Rockstar or Microsoft since 3 December."
+      "checked": "2026-12-14T13:19:33Z",
+      "lastOK": "2026-12-14T13:19:33Z",
+      "note": "GitHub has published no notice of any kind since 10 December, and none from Take-Two, Rockstar or Microsoft since 3 December. Reports of notices against compatibility layers refer to the XCL notice of 3 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-13T13:17:33Z",
-      "lastOK": "2026-12-13T13:17:33Z",
-      "note": "Coverage on 12 and 13 December reports player benchmarks of VODKA, including about 60 fps at 4K on an RTX 5090 with DLSS, and player claims of finishing the story on VODKA that name no player who did so. TechRadar repeats the Huntress malware findings."
+      "checked": "2026-12-14T13:19:33Z",
+      "lastOK": "2026-12-14T13:19:33Z",
+      "note": "Notebookcheck and WindowsForum report a Reddit player who finished the story on LarpCity and VODKA with frame generation on. Other coverage repeats the LarpCity Cloudflare notice and VODKA benchmarks."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-13T13:17:33Z",
-      "lastOK": "2026-12-13T13:17:33Z",
-      "note": "Read AnyPS5’s GTA VI discussion through 13 December. A tester on an RTX 3090 reports about 2.1 to 2.2 seconds per frame. The best run stays at 1.88 seconds per frame. KytyPS5 and shadPS4 report nothing new for GTA VI."
+      "checked": "2026-12-14T13:19:33Z",
+      "lastOK": "2026-12-14T13:19:33Z",
+      "note": "Read AnyPS5’s GTA VI discussion through 14 December. A tester on an RTX 3090 reports 0.4 seconds per frame, 2.5 fps, standing in the prologue cell with experimental switches on, and 0.55 to 1 second a frame walking through the prison. A mod-menu fork reports the game playing on KytyPS5-Native, which runs PS5 games on the PS5’s own chip under Linux; it is not a PC route. KytyPS5 and shadPS4 report nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-13T13:17:33Z",
-      "lastOK": "2026-12-13T13:17:33Z",
-      "note": "No new vendor findings; TechRadar and others repeat the Huntress report already recorded."
+      "checked": "2026-12-14T13:19:33Z",
+      "lastOK": "2026-12-14T13:19:33Z",
+      "note": "No new vendor findings; coverage on 13 and 14 December repeats the Huntress, Flare and Netcraft reports already recorded."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-13T13:17:33Z",
-      "lastOK": "2026-12-13T13:17:33Z",
+      "checked": "2026-12-14T13:19:33Z",
+      "lastOK": "2026-12-14T13:19:33Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },
