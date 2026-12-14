@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-13T12:12:01.149Z",
+  "lastAttempt": "2026-12-14T12:12:44.648Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": true,
-      "checked": "2026-12-13T12:12:01.149Z",
-      "lastOK": "2026-12-13T12:12:01.149Z",
-      "note": "The current feed matches the December 11 archive and covers service through January 3. Reimporting the archive reproduced all 54 stations, 58 line connections and 55 track sections."
+      "checked": "2026-12-14T12:12:44.648Z",
+      "lastOK": "2026-12-14T12:12:44.648Z",
+      "note": "The latest ZIP matches the December 11 archive and covers service through January 3. Reimporting it reproduced all 54 stations, 58 line connections and 55 track sections."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-13T12:12:01.149Z",
-      "lastOK": "2026-12-13T12:12:01.149Z",
-      "note": "Checked all three line feeds, the newsroom, The Buzzer, the board report and the December 10 Mayors’ Council agenda. The Canada Line feed now dates the December 15 notice. The original posting dates for December 16 and 17 remain unclear."
+      "checked": "2026-12-14T12:12:44.648Z",
+      "lastOK": "2026-12-14T12:12:44.648Z",
+      "note": "Read the newsroom, The Buzzer, board and Mayors’ Council documents and all three line feeds. The feeds date the December 16 Richmond track work notice and the Sapperton outage. The original posting date for December 17 remains unclear."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-13T12:12:01.149Z",
-      "lastOK": "2026-12-13T12:12:01.149Z",
-      "note": "Read the December 11 Broadway–City Hall overnight notice alongside the current works list, traffic archive and Mount Pleasant and Arbutus PDFs. The new notice covers road restoration and traffic signals."
+      "checked": "2026-12-14T12:12:44.648Z",
+      "lastOK": "2026-12-14T12:12:44.648Z",
+      "note": "Checked current work and both archives against the Mount Pleasant, Arbutus and Broadway–City Hall notices. The December 11 PDF covers the overnight work already recorded for December 12 to 14."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-13T12:12:01.149Z",
-      "lastOK": "2026-12-13T12:12:01.149Z",
-      "note": "Compared the December 11 and 4 weekly advisories, the winter report, alignment maps and construction archives. The two spring extensions are already recorded. Surrey’s electrical agreement covers all six stations in the city."
+      "checked": "2026-12-14T12:12:44.648Z",
+      "lastOK": "2026-12-14T12:12:44.648Z",
+      "note": "Read the December 11 weekly advisory, winter report, guideway notes, maps and construction archives. A December 12 video claims all piles are in place. The project office’s notices did not confirm that milestone."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-13T12:12:01.149Z",
-      "lastOK": "2026-12-13T12:12:01.149Z",
-      "note": "Reviewed B.C. releases and ministry listings, including the original Broadway track and Langley Launcher announcements. No new passenger opening or construction funding decision surfaced."
+      "checked": "2026-12-14T12:12:44.648Z",
+      "lastOK": "2026-12-14T12:12:44.648Z",
+      "note": "Checked B.C. news, the ministry listings and the original Broadway and Langley releases. B.C. reported over 95% completion for guideway piles and columns combined. That figure gives no separate completion date for piling."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-13T12:12:01.149Z",
-      "lastOK": "2026-12-13T12:12:01.149Z",
-      "note": "Checked council minutes, report R207 and its permit schedule, the December 7 land-use addendum and local reporting. Council approved an electrical agreement for Surrey Langley. Newton remains a council priority without confirmed construction funding."
+      "checked": "2026-12-14T12:12:44.648Z",
+      "lastOK": "2026-12-14T12:12:44.648Z",
+      "note": "Reviewed the November 9 votes and report R207, the December 7 land-use addendum and local coverage. The electrical inspection agreement covers Surrey Langley. No construction funding decision for Newton surfaced."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-13T12:12:01.149Z",
-      "lastOK": "2026-12-13T12:12:01.149Z",
-      "note": "Read the annual report, council priorities and December 8 and 15 agendas. The December 15 committee lists a verbal capital plan report. The posted agendas give no decision on the SkyTrain spur."
+      "checked": "2026-12-14T12:12:44.648Z",
+      "lastOK": "2026-12-14T12:12:44.648Z",
+      "note": "Read the annual report, council priorities and December 8 and 15 agendas. The December 15 committee lists a verbal capital plan report. No decision on a passenger branch surfaced."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-13T12:12:01.149Z",
-      "lastOK": "2026-12-13T12:12:01.149Z",
-      "note": "Read UBC’s planning page and board minutes, TransLink’s extension page, Vancouver council records and the Cambie Corridor Plan page. No new funding, alignment or infill station decision surfaced."
+      "checked": "2026-12-14T12:12:44.648Z",
+      "lastOK": "2026-12-14T12:12:44.648Z",
+      "note": "Checked UBC’s planning page and board minutes, the TransLink and Vancouver extension pages, council records and the Cambie Corridor Plan. No new funding or infill station decision surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-13T12:12:01.149Z",
-      "lastOK": "2026-12-13T12:12:01.149Z",
-      "note": "Reviewed the Burrard Inlet study, North Shore Connects, the December 7 North Vancouver agenda and local coverage. No decision selecting SkyTrain for the crossing surfaced."
+      "checked": "2026-12-14T12:12:44.648Z",
+      "lastOK": "2026-12-14T12:12:44.648Z",
+      "note": "Reviewed the Burrard Inlet study, North Shore Connects, North Vancouver’s December 7 agenda and local reporting. The region has yet to select a technology for the crossing."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-13T12:12:01.149Z",
+      "checked": "2026-12-14T12:12:44.648Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index returned HTTP 404. Its transportation section and individual articles loaded. CTV News and TransLink confirmed the December 12 Expo Line disruption and reopening. Also checked CBC, Global News and the Surrey Now-Leader."
+      "note": "Daily Hive’s Mapped index returned HTTP 404. Its transportation section and individual articles loaded. Checked CTV, CBC, the Surrey Now-Leader and the December 13 Weekly Alternative Buzzer against project notices and transit alerts."
     }
   },
   "gaps": [

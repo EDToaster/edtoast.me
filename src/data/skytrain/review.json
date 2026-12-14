@@ -327,5 +327,18 @@
     ],
     "firstSeen": "2026-12-13T12:07:47.796Z",
     "reason": "TransLink’s November 17 post lists single tracking from 11 p.m. between Bridgeport and Richmond–Brighouse. The archived November 15 bulletin covers Sunday only. A dated notice for Tuesday has yet to surface outside the social feed."
+  },
+  {
+    "id": "langley-guideway-piling-completion-dec12",
+    "projects": [
+      "langley"
+    ],
+    "sources": [
+      "rain-city-piling-dec12",
+      "launcher",
+      "sls-winter-2027-advisory"
+    ],
+    "firstSeen": "2026-12-14T12:11:38.172Z",
+    "reason": "Rain City Infrastructure reports that crews installed all 1,000-plus guideway piles. B.C.’s earlier figure of over 95% combines piles and columns. The winter advisory gives a separate figure for precast sections. Check for project-wide confirmation of the final pile."
   }
 ]

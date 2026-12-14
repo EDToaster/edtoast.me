@@ -4538,5 +4538,54 @@
       "tl-current-alerts",
       "tl-expo-alert-mirror"
     ]
+  },
+  {
+    "id": "richmond-branch-track-maintenance-dec16",
+    "published": "2026-12-10",
+    "effective": "2026-12-16",
+    "firstSeen": "2026-12-14T12:05:49.084Z",
+    "title": "Richmond trains share one track Wednesday night",
+    "summary": "From 11 p.m. December 16 until the end of service, trains will share one track between Bridgeport and Richmond–Brighouse. Expect trains every 20 minutes on each branch to Richmond and YVR and every 10 minutes between Waterfront and Bridgeport. Last trains will leave about five minutes later than usual.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "bridgeport",
+      "richmond-brighouse"
+    ],
+    "segments": [
+      "canada:bridgeport~capstan",
+      "canada:capstan~aberdeen",
+      "canada:aberdeen~lansdowne",
+      "canada:lansdowne~richmond-brighouse"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
+  },
+  {
+    "id": "sapperton-braid-platform-elevator-dec13",
+    "published": "2026-12-13",
+    "effective": "2026-12-13",
+    "firstSeen": "2026-12-14T12:05:47.541Z",
+    "title": "Sapperton’s elevator to the Braid-bound platform closed for repairs",
+    "summary": "The elevator from the main entrance to the platform for trains toward Braid went out of service at 3:16 p.m. Sunday. The maintenance notice gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "sapperton"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-expo-alert-mirror"
+    ]
   }
 ]
