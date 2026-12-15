@@ -1262,5 +1262,47 @@
     "sources": [
       "repo-victory-polaris"
     ]
+  },
+  {
+    "id": "vodka-legacy-tracked",
+    "date": "2026-12-15",
+    "firstSeen": "2026-12-15T13:17:56Z",
+    "kind": "port",
+    "title": "Vodka Legacy brings VODKA to older cards",
+    "summary": "Vodka Legacy, a fork of VODKA and larp that emulates mesh shaders for GTX 10 and RX 5000 cards, is now tracked. Its testers report it playable on several such systems, with GPU hangs, flicker and slowdowns over long sessions still open.",
+    "projects": [
+      "vodka-legacy"
+    ],
+    "sources": [
+      "repo-vodka-legacy"
+    ]
+  },
+  {
+    "id": "anyps5-3-7fps",
+    "date": "2026-12-15",
+    "firstSeen": "2026-12-15T13:17:56Z",
+    "kind": "port",
+    "title": "AnyPS5 tester reaches 3.7 fps in GTA VI",
+    "summary": "The same RTX 3090 tester now reports 0.27 seconds per frame, about 3.7 fps, at 1080p standing in the prologue cell, up from 2.5 fps two days earlier, and two 30-minute walks without a crash.",
+    "projects": [
+      "anyps5"
+    ],
+    "sources": [
+      "anyps5-gta-thread"
+    ]
+  },
+  {
+    "id": "el1xr-quiet",
+    "date": "2026-12-15",
+    "firstSeen": "2026-12-15T13:17:56Z",
+    "kind": "port",
+    "title": "El1xr goes quiet",
+    "summary": "El1xr has had no public commits since 1 December.",
+    "projects": [
+      "el1xr"
+    ],
+    "sources": [
+      "repo-el1xr"
+    ]
   }
 ]

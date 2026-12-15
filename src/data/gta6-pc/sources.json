@@ -963,5 +963,11 @@
     "label": "Notebookcheck on a player finishing the story on PC",
     "kind": "press",
     "published": "2026-12-13"
+  },
+  "repo-vodka-legacy": {
+    "url": "https://github.com/cgz12345/vodka-legacy",
+    "publisher": "GitHub",
+    "label": "Vodka Legacy repository",
+    "kind": "repo"
   }
 }

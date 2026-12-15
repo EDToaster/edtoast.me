@@ -284,5 +284,17 @@
     "offline": 29,
     "sources": [],
     "note": "LarpCity and VODKA move to stage 5 after Notebookcheck’s report of a player finishing the story with frame generation on. An AnyPS5 tester reached 2.5 fps. PercyScarlett, Keylime and VIctory Polaris went quiet. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-15",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 69,
+    "active": 40,
+    "offline": 29,
+    "sources": [],
+    "note": "Added Vodka Legacy, a VODKA fork for GTX 10 and RX 5000 cards, recorded an AnyPS5 tester at 3.7 fps, and marked El1xr quiet. Headline unchanged at 67 fps and stage 5."
   }
 ]
