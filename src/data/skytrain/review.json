@@ -340,5 +340,17 @@
     ],
     "firstSeen": "2026-12-14T12:11:38.172Z",
     "reason": "Rain City Infrastructure reports that crews installed all 1,000-plus guideway piles. B.C.’s earlier figure of over 95% combines piles and columns. The winter advisory gives a separate figure for precast sections. Check for project-wide confirmation of the final pile."
+  },
+  {
+    "id": "langley-piling-threads-source-review-dec11",
+    "projects": [
+      "langley"
+    ],
+    "sources": [
+      "sls-piles-threads-dec11",
+      "rain-city-piling-dec12"
+    ],
+    "firstSeen": "2026-12-15T12:10:46.353Z",
+    "reason": "The project’s December 11 Threads post confirms crews installed more than 1,000 foundation piles across the project. The project website links to this account, but Threads falls outside the authority list. Review this source for the existing December 12 piling claim. The post gives no date for the last pile."
   }
 ]

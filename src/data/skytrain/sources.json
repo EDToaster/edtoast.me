@@ -970,5 +970,23 @@
     "publisher": "Rain City Infrastructure",
     "label": "December 12 guideway construction update",
     "authority": false
+  },
+  "bc-broadway-road-restoration-dec14": {
+    "url": "https://news.gov.bc.ca/releases/2026MOTI0113-001185",
+    "publisher": "B.C. Ministry of Transportation and Infrastructure",
+    "label": "December 14 Broadway road and sidewalk update",
+    "authority": true
+  },
+  "cbc-cambie-reopening-dec14": {
+    "url": "https://www.cbc.ca/9.7461496",
+    "publisher": "CBC News",
+    "label": "Broadway reopening between Cambie and Alberta",
+    "authority": false
+  },
+  "sls-piles-threads-dec11": {
+    "url": "https://www.threads.com/@surreylangleyskytrain/post/Dg0l2ztoLSD",
+    "publisher": "Surrey Langley SkyTrain on Threads",
+    "label": "December 11 foundation pile announcement",
+    "authority": false
   }
 }

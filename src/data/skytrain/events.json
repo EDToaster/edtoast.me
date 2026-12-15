@@ -4587,5 +4587,101 @@
     "sources": [
       "tl-expo-alert-mirror"
     ]
+  },
+  {
+    "id": "richmond-branch-track-maintenance-dec17",
+    "published": "2026-12-10",
+    "effective": "2026-12-17",
+    "firstSeen": "2026-12-15T12:05:36.502Z",
+    "title": "Richmond trains share one track again on Thursday night",
+    "summary": "From 11 p.m. December 17 until service ends, trains will share one track between Bridgeport and Richmond–Brighouse. Trains will run every 20 minutes on each branch to Richmond and YVR and every 10 minutes from Waterfront to Bridgeport. Last trains will leave about five minutes later than usual.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "bridgeport",
+      "richmond-brighouse"
+    ],
+    "segments": [
+      "canada:bridgeport~capstan",
+      "canada:capstan~aberdeen",
+      "canada:aberdeen~lansdowne",
+      "canada:lansdowne~richmond-brighouse"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
+  },
+  {
+    "id": "broadway-city-hall-four-lanes-dec14",
+    "published": "2026-12-14",
+    "effective": null,
+    "firstSeen": "2026-12-15T12:09:06.740Z",
+    "title": "Broadway to reopen a month early between Cambie and Alberta",
+    "summary": "B.C. expects all four lanes to reopen the week of December 14, ending the subway project’s last full closure of Broadway. Crews will keep widening the sidewalks at Broadway–City Hall into early 2027.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bc-broadway-road-restoration-dec14",
+      "bspwork",
+      "cbc-cambie-reopening-dec14"
+    ]
+  },
+  {
+    "id": "mount-pleasant-road-and-sidewalks-open-dec14",
+    "published": "2026-12-14",
+    "effective": null,
+    "firstSeen": "2026-12-15T12:09:06.740Z",
+    "title": "Wider sidewalks open at Mount Pleasant Station",
+    "summary": "The roadway and wider sidewalks on East Broadway are fully open at Mount Pleasant. Crews still have landscaping and plaza work to finish in front of the station this spring.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "mount-pleasant"
+    ],
+    "segments": [],
+    "sources": [
+      "bc-broadway-road-restoration-dec14",
+      "bsp-mount-pleasant-fall-dec10"
+    ]
+  },
+  {
+    "id": "broadway-west-three-stations-winter-lanes-dec14",
+    "published": "2026-12-14",
+    "effective": null,
+    "firstSeen": "2026-12-15T12:09:06.740Z",
+    "title": "Four lanes due back this winter at three West Broadway stations",
+    "summary": "B.C. expects to restore all four lanes of Broadway at Oak–VGH, South Granville and Arbutus this winter. Crews will keep at least one lane open in each direction while they work. The wider sidewalks are due in spring 2027.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "oak-vgh",
+      "south-granville",
+      "arbutus"
+    ],
+    "segments": [],
+    "sources": [
+      "bc-broadway-road-restoration-dec14"
+    ]
   }
 ]
