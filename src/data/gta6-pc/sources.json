@@ -969,5 +969,31 @@
     "publisher": "GitHub",
     "label": "Vodka Legacy repository",
     "kind": "repo"
+  },
+  "dmca-dec15": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against LarpCity and eight other repositories, 15 December",
+    "kind": "primary",
+    "published": "2026-12-15"
+  },
+  "vgtimes-dec15": {
+    "url": "https://vgtimes.com/gaming-news/177966-take-two-seeks-to-disable-12-github-repositories-tied-to-gta-6-pc-port.html",
+    "publisher": "VGTimes",
+    "label": "VGTimes on Take-Two’s 15 December notice",
+    "kind": "press",
+    "published": "2026-12-16"
+  },
+  "repo-tequila": {
+    "url": "https://github.com/recompdev/tequila",
+    "publisher": "GitHub",
+    "label": "Tequila repository",
+    "kind": "repo"
+  },
+  "repo-rockstche": {
+    "url": "https://github.com/rockstche/rockstche",
+    "publisher": "GitHub",
+    "label": "ROCKSTCHE repository",
+    "kind": "repo"
   }
 }

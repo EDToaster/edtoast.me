@@ -296,5 +296,17 @@
     "offline": 29,
     "sources": [],
     "note": "Added Vodka Legacy, a VODKA fork for GTX 10 and RX 5000 cards, recorded an AnyPS5 tester at 3.7 fps, and marked El1xr quiet. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-16",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 71,
+    "active": 35,
+    "offline": 36,
+    "sources": [],
+    "note": "Take-Two’s 15 December notice had GitHub block seven tracked projects, LarpCity among them, now marked shut down. Added Tequila and ROCKSTCHE and marked gta6-macos-metal quiet. Headline unchanged at 67 fps; VODKA keeps the furthest stage at 5."
   }
 ]

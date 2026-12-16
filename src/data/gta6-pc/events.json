@@ -1304,5 +1304,68 @@
     "sources": [
       "repo-el1xr"
     ]
+  },
+  {
+    "id": "takedown-wave-dec15",
+    "date": "2026-12-15",
+    "firstSeen": "2026-12-16T13:19:06Z",
+    "kind": "takedown",
+    "title": "Take-Two’s fourth wave blocks LarpCity and six other tracked projects",
+    "summary": "GitHub published a Take-Two notice dated 15 December naming nine repositories and fork networks of more than 3,100 repositories, and blocked them on 16 December. Seven tracked projects went dark: LarpCity, its AMD fork larp-amd, foxhound, Darner, ReVIctory, VIctory-xmem and ReVictory-RDNA3. The notice cites each project’s credits to VIctory and to forks removed earlier, and GitHub processed it as secondary infringement. VODKA, the most-starred port, was not named and stays up.",
+    "projects": [
+      "larp",
+      "larp-amd",
+      "foxhound",
+      "darner",
+      "revictory",
+      "victory-xmem",
+      "revictory-rdna3"
+    ],
+    "sources": [
+      "dmca-dec15",
+      "vgtimes-dec15"
+    ]
+  },
+  {
+    "id": "tequila-tracked",
+    "date": "2026-12-16",
+    "firstSeen": "2026-12-16T13:19:06Z",
+    "kind": "port",
+    "title": "Tequila, a VODKA fork for RTX cards, is now tracked",
+    "summary": "Tequila reports a 33.4 fps steady world median, 66.8 with frame generation, on an RTX 4080 SUPER at 3440x1440 with DLSS and Ray Reconstruction, measured on its 0.2.0 build.",
+    "projects": [
+      "tequila"
+    ],
+    "sources": [
+      "repo-tequila"
+    ]
+  },
+  {
+    "id": "rockstche-tracked",
+    "date": "2026-12-16",
+    "firstSeen": "2026-12-16T13:19:06Z",
+    "kind": "port",
+    "title": "ROCKSTCHE, a VIctory-based layer for Radeon cards, is now tracked",
+    "summary": "ROCKSTCHE reports about 21 to 22 fps steady at 4K Quality on an RX 7800 XT, with support for RTX cards still experimental.",
+    "projects": [
+      "rockstche"
+    ],
+    "sources": [
+      "repo-rockstche"
+    ]
+  },
+  {
+    "id": "gta6-macos-metal-quiet",
+    "date": "2026-12-16",
+    "firstSeen": "2026-12-16T13:19:06Z",
+    "kind": "port",
+    "title": "gta6-macos-metal goes quiet",
+    "summary": "gta6-macos-metal has had no public commits since 2 December.",
+    "projects": [
+      "gta6-macos-metal"
+    ],
+    "sources": [
+      "repo-gta6-macos-metal"
+    ]
   }
 ]

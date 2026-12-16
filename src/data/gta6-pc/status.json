@@ -1,7 +1,7 @@
 {
   "verdict": "no",
   "answer": "Not yet",
-  "summary": "Rockstar has not announced a PC version of GTA VI, though Take-Two’s takedown notices refer to its coming commercial release. Unofficial builds made from a leaked Xbox copy report frame rates above the console’s 30 fps on a Radeon RX 9070 XT, all with ray tracing on and by their own measurement: SlaktarnVI 67 fps uncapped under Linux, ReVIctory 45 and VictoryX 38 at 4K. Builds on NVIDIA cards report about 16 to 34. Take-Two has had about 13,800 repositories blocked on GitHub, and on the PS5 side testers draw the world at about 0.3 to 0.5 fps.",
+  "summary": "Rockstar has not announced a PC version of GTA VI, though Take-Two’s takedown notices refer to its coming commercial release. Unofficial builds made from a leaked Xbox copy report frame rates above the console’s 30 fps on a Radeon RX 9070 XT, all with ray tracing on and by their own measurement: SlaktarnVI 67 fps uncapped under Linux and VictoryX 38 at 4K. Builds on NVIDIA cards report about 16 to 34. Take-Two had about 13,800 repositories blocked on GitHub by 3 December, and a 15 December notice took down LarpCity and more than 3,100 others. On the PS5 side testers draw the world at up to about 3.7 fps.",
   "official": {
     "announced": false,
     "released": false,
@@ -15,8 +15,8 @@
     ]
   },
   "unofficial": {
-    "eta": "No project gives a date. On 6 December SlaktarnVI reported a 66.8 fps median uncapped with ray tracing on in the open world on one Radeon RX 9070 XT PC under Linux, with the slowest tenth at 53.4. On NVIDIA cards VIctory-Neo reports 33 to 34 fps rendered at 1440p on an RTX 3090 Ti and Darner mostly 26 to 30 in its opening rooms. Nobody outside the projects has confirmed a build that matches the console.",
-    "caveat": "Every unofficial build needs the game’s Xbox files, which so far exist outside a console only as the leaked copy. Take-Two treats the projects as copyright infringement. It had Leonida removed on 24 November; on 1 December ten more notices had GitHub block about 7,800 repositories, including VIctory and most of its leading forks, and on 3 December ten more blocked about 3,000, including XCL. GitHub upheld the copyright claims and found the anti-circumvention claim insufficient. Several other repositories have gone offline without a published notice.",
+    "eta": "No project gives a date. On 6 December SlaktarnVI reported a 66.8 fps median uncapped with ray tracing on in the open world on one Radeon RX 9070 XT PC under Linux, with the slowest tenth at 53.4. On NVIDIA cards VIctory-Neo reports 33 to 34 fps rendered at 1440p on an RTX 3090 Ti. Nobody outside the projects has confirmed a build that matches the console.",
+    "caveat": "Every unofficial build needs the game’s Xbox files, which so far exist outside a console only as the leaked copy. Take-Two treats the projects as copyright infringement. It had Leonida removed on 24 November; on 1 December ten more notices had GitHub block about 7,800 repositories, including VIctory and most of its leading forks, and on 3 December ten more blocked about 3,000, including XCL. GitHub upheld the copyright claims and found the anti-circumvention claim insufficient. On 15 December another notice had GitHub block LarpCity, foxhound, Darner, ReVIctory and VIctory-xmem with more than 3,100 forks; VODKA was not named. Several other repositories have gone offline without a published notice.",
     "sources": [
       "pcgamer-leak",
       "techradar-chapter1",
@@ -32,7 +32,8 @@
       "repo-darner",
       "repo-victory-neo",
       "repo-larp",
-      "repo-victoryx"
+      "repo-victoryx",
+      "dmca-dec15"
     ]
   },
   "safety": {
@@ -58,5 +59,5 @@
       "Xbox Series X|S"
     ]
   },
-  "updated": "2026-12-11"
+  "updated": "2026-12-16"
 }
