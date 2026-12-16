@@ -352,5 +352,68 @@
     ],
     "firstSeen": "2026-12-15T12:10:46.353Z",
     "reason": "The project’s December 11 Threads post confirms crews installed more than 1,000 foundation piles across the project. The project website links to this account, but Threads falls outside the authority list. Review this source for the existing December 12 piling claim. The post gives no date for the last pile."
+  },
+  {
+    "id": "broadway-cambie-alberta-dec16-notice-date",
+    "projects": [
+      "broadway"
+    ],
+    "sources": [
+      "bspwork",
+      "bc-broadway-road-restoration-dec14",
+      "cbc-cambie-reopening-dec14"
+    ],
+    "firstSeen": "2026-12-16T12:08:42.449Z",
+    "reason": "The project page now gives Wednesday, December 16 for reopening Broadway to vehicles between Cambie and Alberta. The dated December 14 release gives only the week. Check for a dated notice or confirmation that the lanes actually reopened."
+  },
+  {
+    "id": "king-george-platform-one-detour-time",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-elevator-program",
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ],
+    "firstSeen": "2026-12-16T12:06:52.029Z",
+    "reason": "TransLink’s King George project page allows 10 extra minutes for the platform 1 elevator detour. The active alert says 20 minutes, and the project page also says up to 20 minutes for riders starting on platform 2. Check the guidance before revising the November 27 entry."
+  },
+  {
+    "id": "yaletown-street-elevator-return-dec3",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-yaletown-street-return-dec3-post",
+      "tl-canada-alert-mirror"
+    ],
+    "firstSeen": "2026-12-16T12:08:37.624Z",
+    "reason": "TransLink reported the Yaletown–Roundhouse street-to-concourse elevator back in service on December 3. Check a dated station bulletin to distinguish this update from the December 1 return already under review."
+  },
+  {
+    "id": "vancouver-city-centre-platform-elevator-return-dec3",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-city-centre-platform-return-dec3-post",
+      "tl-canada-alert-mirror"
+    ],
+    "firstSeen": "2026-12-16T12:08:37.618Z",
+    "reason": "TransLink’s December 3 post reports a return to service for the platform elevator, a day before the December 4 repair notice. Check an archived bulletin for that sequence. The Pacific Centre detour applies to the separate street elevator."
+  },
+  {
+    "id": "fleetwood-flyer-segment-count-dec1",
+    "projects": [
+      "langley"
+    ],
+    "sources": [
+      "sls-fleetwood-flyer-dec1-post",
+      "fleetwood-flyer-removal-report",
+      "langley-bypass-field-report-dec4"
+    ],
+    "firstSeen": "2026-12-16T12:09:55.579Z",
+    "reason": "The project’s December 1 post says the Fleetwood Flyer installed 1,000 or more guideway sections. Peace Arch News reported close to 1,000. Verify the final count before revising the December 4 entry. Threads falls outside the approved source domains."
   }
 ]

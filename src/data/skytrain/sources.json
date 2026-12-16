@@ -988,5 +988,23 @@
     "publisher": "Surrey Langley SkyTrain on Threads",
     "label": "December 11 foundation pile announcement",
     "authority": false
+  },
+  "tl-yaletown-street-return-dec3-post": {
+    "url": "https://x.com/TransLink/status/2128556954809254136",
+    "publisher": "TransLink on X",
+    "label": "December 3 Yaletown street elevator update",
+    "authority": false
+  },
+  "tl-city-centre-platform-return-dec3-post": {
+    "url": "https://x.com/TransLink/status/2128557324373537218",
+    "publisher": "TransLink on X",
+    "label": "December 3 Vancouver City Centre platform elevator update",
+    "authority": false
+  },
+  "sls-fleetwood-flyer-dec1-post": {
+    "url": "https://www.threads.com/@surreylangleyskytrain/post/DgahTnNIMf_",
+    "publisher": "Surrey Langley SkyTrain on Threads",
+    "label": "December 1 Fleetwood Flyer lifting record",
+    "authority": false
   }
 }

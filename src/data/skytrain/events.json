@@ -4683,5 +4683,47 @@
     "sources": [
       "bc-broadway-road-restoration-dec14"
     ]
+  },
+  {
+    "id": "langley-launcher-removal-early-2027-plan",
+    "published": "2026-12-04",
+    "effective": null,
+    "firstSeen": "2026-12-16T12:10:31.948Z",
+    "title": "Langley Launcher due to come down in early 2027",
+    "summary": "The Langley Advance Times reports that crews expect to dismantle the gantry in early 2027. Its last stretch of guideway crosses the railway tracks and Production Way, then follows Industrial Avenue to 203 Street.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:willowbrook~langley-city-centre"
+    ],
+    "sources": [
+      "langley-bypass-field-report-dec4",
+      "sls-industrial-laneway-hours-dec4"
+    ]
+  },
+  {
+    "id": "langley-city-centre-substation-train-power-winter-2026",
+    "published": "2026-12-07",
+    "effective": null,
+    "firstSeen": "2026-12-16T12:08:58.088Z",
+    "title": "Train power equipment goes in at the Langley City Centre substation",
+    "summary": "Crews are installing the equipment that will distribute electricity to trains, along with its controls. The fall work at this substation focused on wiring for the cooling system.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-winter-2027-advisory",
+      "slsfall"
+    ]
   }
 ]
