@@ -308,5 +308,17 @@
     "offline": 36,
     "sources": [],
     "note": "Take-Two’s 15 December notice had GitHub block seven tracked projects, LarpCity among them, now marked shut down. Added Tequila and ROCKSTCHE and marked gta6-macos-metal quiet. Headline unchanged at 67 fps; VODKA keeps the furthest stage at 5."
+  },
+  {
+    "date": "2026-12-17",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 71,
+    "active": 35,
+    "offline": 36,
+    "sources": [],
+    "note": "Scarlight moved onto VODKA, an AnyPS5 tester reached 4.5 fps, and a new Bitdefender report on a fake port repository and Take-Two’s Google requests were recorded. Headline unchanged at 67 fps and stage 5."
   }
 ]

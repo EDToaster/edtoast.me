@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-16T13:19:06Z",
-  "lastSuccessful": "2026-12-16T13:19:06Z",
+  "lastAttempt": "2026-12-17T13:18:20Z",
+  "lastSuccessful": "2026-12-17T13:18:20Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-16T13:19:06Z",
-      "lastOK": "2026-12-16T13:19:06Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. The 15 December takedown notice again describes the ports as aiming at a PC build ahead of Take-Two’s own release."
+      "checked": "2026-12-17T13:18:20Z",
+      "lastOK": "2026-12-17T13:18:20Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. PCMag and others repeat that the takedown notices refer to a coming commercial release, with no date or requirements."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-16T13:19:06Z",
-      "lastOK": "2026-12-16T13:19:06Z",
-      "note": "Seven tracked repositories now return 451, all tied by GitHub to Take-Two’s 15 December notice: LarpCity, larp-amd, foxhound, Darner, ReVIctory, VIctory-xmem and ReVictory-RDNA3. Six other projects pushed new commits; their own README figures are unchanged. gta6-macos-metal has had no commits for 14 days and is now quiet."
+      "checked": "2026-12-17T13:18:20Z",
+      "lastOK": "2026-12-17T13:18:20Z",
+      "note": "The probe read every tracked repository, and no availability changed; the seven projects blocked on 16 December still return 451. Nine projects pushed new commits. Scarlight now runs VODKA under Proton instead of its own layer; the other README figures are unchanged."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-16T13:19:06Z",
-      "lastOK": "2026-12-16T13:19:06Z",
-      "note": "Searched GitHub by stars and recent activity, including forks. Added Tequila, a VODKA fork for RTX cards, and ROCKSTCHE, a VIctory-based layer for Radeon cards, both with their own code and measurements. Skipped small VODKA and larp forks, launchers, trainers, save editors, curated lists and lookalike repositories."
+      "checked": "2026-12-17T13:18:20Z",
+      "lastOK": "2026-12-17T13:18:20Z",
+      "note": "Searched GitHub by stars and recent activity, including forks. Nothing new met the bar. Skipped larp-more-better and other larp and VODKA forks with no measurements of their own, launchers, trainers, mod frameworks, save editors and lookalike repositories."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-16T13:19:06Z",
-      "lastOK": "2026-12-16T13:19:06Z",
-      "note": "GitHub published a Take-Two notice dated 15 December naming nine repositories, LarpCity among them, with their fork networks, and blocked them on 16 December. Two other notices that day concern unrelated companies. VODKA is not named."
+      "checked": "2026-12-17T13:18:20Z",
+      "lastOK": "2026-12-17T13:18:20Z",
+      "note": "GitHub published five notices on 16 December, all about unrelated companies. Take-Two, Rockstar and Microsoft have filed none since 15 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-16T13:19:06Z",
-      "lastOK": "2026-12-16T13:19:06Z",
-      "note": "VGTimes and tracker sites cover the new notice. TweakTown reports VODKA in the 40s fps at 4K on an RTX 5080, a press figure. Dexerto interviewed a former Rockstar developer on whether the ports could speed up an official release."
+      "checked": "2026-12-17T13:18:20Z",
+      "lastOK": "2026-12-17T13:18:20Z",
+      "note": "PCMag reports that a firm acting for Take-Two has asked Google, at least in India, to drop search links to sites handing out the leaked build with a port. Other coverage repeats the 15 December notice and VODKA’s 0.7.6 release."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-16T13:19:06Z",
-      "lastOK": "2026-12-16T13:19:06Z",
-      "note": "Read AnyPS5’s GTA VI discussion through 16 December. The 15 December update repeats 3.7 fps at 1080p and 3.1 to 3.2 at 4K in the prologue cell on an RTX 3090, with no new loading or mission milestone. KytyPS5 and shadPS4 report nothing new for GTA VI."
+      "checked": "2026-12-17T13:18:20Z",
+      "lastOK": "2026-12-17T13:18:20Z",
+      "note": "Read AnyPS5’s GTA VI discussion through 17 December. The RTX 3090 tester reports 4 to 4.5 fps at 1080p on 16 December, now walking from the cell block to the shop in a later part of the prologue. KytyPS5 and shadPS4 report nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-16T13:19:06Z",
-      "lastOK": "2026-12-16T13:19:06Z",
-      "note": "No new security research on fake ports since Huntress’s write-ups, already recorded."
+      "checked": "2026-12-17T13:18:20Z",
+      "lastOK": "2026-12-17T13:18:20Z",
+      "note": "Bitdefender found a GitHub page posing as GTA VI port research whose download button leads to an archive that installs a backdoor. Other coverage repeats the Huntress report, already recorded."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-16T13:19:06Z",
-      "lastOK": "2026-12-16T13:19:06Z",
+      "checked": "2026-12-17T13:18:20Z",
+      "lastOK": "2026-12-17T13:18:20Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },

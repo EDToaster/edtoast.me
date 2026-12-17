@@ -37,7 +37,7 @@
     ]
   },
   "safety": {
-    "note": "Nothing here is a download, and no installer for a PC version exists. Security researchers have traced more than 355 websites offering fake GTA VI launchers and found a ready-made malware kit sold to scammers. Fake “KytyPS5 GTA 6” installers and cloned repositories with a zip file in place of code use the real projects’ names. Bitdefender found two GitHub pages that told visitors to paste a command into an administrator terminal. AIR Security found a fake GTA VI PC port on GitHub, copied into 50 bot-made forks, that installs a password stealer. A 209 GB repack of the leaked files is also circulating, and nobody has checked that it is safe. After the takedowns, a Reddit user warned that an unofficial website using VIctory-NVIDIA’s name gives out a modified archive that may steal passwords. Flare found 124 GitHub repositories posing as KytyPS5 builds for GTA VI that install Cobalt Strike, a remote control tool used by attackers. Netcraft found social media ads for a free GTA VI “browser edition” that lead to a fake Cloudflare check and a password-stealing implant. In a second report Flare found fake cloud gaming sites that take a monthly fee and card details, and stealer infections on gamers’ PCs that exposed work logins. Huntress traced three unrelated cases in which GitHub repositories offering a GTA VI PC installer, a PC port or a KytyPS5 build handed out password-protected archives that install infostealers or a backdoor. Never run a command that a download page gives you.",
+    "note": "Nothing here is a download, and no installer for a PC version exists. Security researchers have traced more than 355 websites offering fake GTA VI launchers and found a ready-made malware kit sold to scammers. Fake “KytyPS5 GTA 6” installers and cloned repositories with a zip file in place of code use the real projects’ names. Bitdefender found two GitHub pages that told visitors to paste a command into an administrator terminal. AIR Security found a fake GTA VI PC port on GitHub, copied into 50 bot-made forks, that installs a password stealer. A 209 GB repack of the leaked files is also circulating, and nobody has checked that it is safe. After the takedowns, a Reddit user warned that an unofficial website using VIctory-NVIDIA’s name gives out a modified archive that may steal passwords. Flare found 124 GitHub repositories posing as KytyPS5 builds for GTA VI that install Cobalt Strike, a remote control tool used by attackers. Netcraft found social media ads for a free GTA VI “browser edition” that lead to a fake Cloudflare check and a password-stealing implant. In a second report Flare found fake cloud gaming sites that take a monthly fee and card details, and stealer infections on gamers’ PCs that exposed work logins. Huntress traced three unrelated cases in which GitHub repositories offering a GTA VI PC installer, a PC port or a KytyPS5 build handed out password-protected archives that install infostealers or a backdoor. Bitdefender found a GitHub page posing as port research, with no code, whose download button leads to an archive that installs a backdoor. Never run a command that a download page gives you.",
     "sources": [
       "techradar-malware",
       "csn-fakes",
@@ -48,7 +48,8 @@
       "flare-cobalt",
       "netcraft-hijackloader",
       "bleeping-flare-ecosystem",
-      "huntress-gtavi"
+      "huntress-gtavi",
+      "bitdefender-research-repo"
     ]
   },
   "console": {
@@ -59,5 +60,5 @@
       "Xbox Series X|S"
     ]
   },
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }

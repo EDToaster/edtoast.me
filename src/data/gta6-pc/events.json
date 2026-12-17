@@ -1367,5 +1367,57 @@
     "sources": [
       "repo-gta6-macos-metal"
     ]
+  },
+  {
+    "id": "scarlight-vodka",
+    "date": "2026-12-16",
+    "firstSeen": "2026-12-17T13:18:20Z",
+    "kind": "port",
+    "title": "Scarlight moves onto VODKA",
+    "summary": "Scarlight replaced its own Proton layer with a Linux and Steam front end for VODKA, play-tested at 4K on an RX 9070 XT with a 60 fps cap and no frame generation. It publishes no measured frame rate for the new setup.",
+    "projects": [
+      "scarlight"
+    ],
+    "sources": [
+      "repo-scarlight"
+    ]
+  },
+  {
+    "id": "anyps5-4-5fps",
+    "date": "2026-12-16",
+    "firstSeen": "2026-12-17T13:18:20Z",
+    "kind": "port",
+    "title": "AnyPS5 tester reaches 4.5 fps in a later part of the prologue",
+    "summary": "The RTX 3090 tester reports 0.22 to 0.25 seconds per frame, 4 to 4.5 fps, at 1080p while walking from the cell block through the day room to the shop, and an intermittent early crash in about 6 percent of runs that is being traced.",
+    "projects": [
+      "anyps5"
+    ],
+    "sources": [
+      "anyps5-gta-thread"
+    ]
+  },
+  {
+    "id": "take-two-google",
+    "date": "2026-12-16",
+    "firstSeen": "2026-12-17T13:18:20Z",
+    "kind": "takedown",
+    "title": "Take-Two asks Google to delist sites handing out ports",
+    "summary": "PCMag reports that a firm acting for Take-Two has filed notices, at least in India, asking Google to remove search links to sites that distribute the leaked build bundled with a port. The Lumen database that records them notes that a notice does not show whether Google acted.",
+    "projects": [],
+    "sources": [
+      "pcmag-google"
+    ]
+  },
+  {
+    "id": "bitdefender-research-repo",
+    "date": "2026-12-15",
+    "firstSeen": "2026-12-17T13:18:20Z",
+    "kind": "safety",
+    "title": "Fake port research repository installs a backdoor",
+    "summary": "Bitdefender found a GitHub repository posing as research into a GTA VI PC port. It held no code, and its download button led to a password-protected archive on another site that installs a backdoor giving attackers remote control.",
+    "projects": [],
+    "sources": [
+      "bitdefender-research-repo"
+    ]
   }
 ]

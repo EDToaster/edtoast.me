@@ -995,5 +995,19 @@
     "publisher": "GitHub",
     "label": "ROCKSTCHE repository",
     "kind": "repo"
+  },
+  "bitdefender-research-repo": {
+    "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/gta-vi-pc-port-github-malware",
+    "publisher": "Bitdefender",
+    "label": "Bitdefender on a fake GTA VI port research repository",
+    "kind": "press",
+    "published": "2026-12-15"
+  },
+  "pcmag-google": {
+    "url": "https://www.pcmag.com/news/unofficial-gta-6-pc-ports-wont-die-despite-take-twos-widening-crackdown",
+    "publisher": "PCMag",
+    "label": "PCMag on Take-Two’s requests to Google",
+    "kind": "press",
+    "published": "2026-12-16"
   }
 }
