@@ -1006,5 +1006,47 @@
     "publisher": "Surrey Langley SkyTrain on Threads",
     "label": "December 1 Fleetwood Flyer lifting record",
     "authority": false
+  },
+  "sls-whalley-sprinter-jan5": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/20261216-SLS-Whalley-Blvd-140-St-Notice.pdf",
+    "publisher": "Surrey Langley SkyTrain",
+    "label": "January traffic changes at Whalley Boulevard",
+    "authority": true
+  },
+  "langley-guideway-report-dec16": {
+    "url": "https://langleyadvancetimes.com/2026/12/16/skytrain-extension-approaches-construction-milestones/",
+    "publisher": "Langley Advance Times",
+    "label": "Guideway progress and the Langley Launcher’s last spans",
+    "authority": false
+  },
+  "bsp-cityhall-paving-dec14": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Broadway-opens-to-vehicles-this-week-includes-night-work.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "December 14 paving and night work notice",
+    "authority": true
+  },
+  "hydro-industrial-203-dec11": {
+    "url": "https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/projects/surrey-langley-skytrain/SLS-construction-notice-industrial-ave-203-st-2026dec11.pdf",
+    "publisher": "BC Hydro",
+    "label": "Industrial Avenue power work near 203 Street",
+    "authority": false
+  },
+  "tl-mcneely-out-dec6-post": {
+    "url": "https://x.com/TransLink/status/2129586818525880495",
+    "publisher": "TransLink on X",
+    "label": "December 6 McNeely Street elevator notice",
+    "authority": false
+  },
+  "tl-city-centre-platform-out-dec3-post": {
+    "url": "https://x.com/TransLink/status/2128533575112736899",
+    "publisher": "TransLink on X",
+    "label": "December 3 Vancouver City Centre platform elevator notice",
+    "authority": false
+  },
+  "tl-city-centre-street-out-dec1-post": {
+    "url": "https://x.com/TransLink/status/2127797657024250114",
+    "publisher": "TransLink on X",
+    "label": "December 1 Vancouver City Centre street elevator notice",
+    "authority": false
   }
 }

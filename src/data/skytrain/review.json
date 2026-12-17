@@ -415,5 +415,66 @@
     ],
     "firstSeen": "2026-12-16T12:09:55.579Z",
     "reason": "The project’s December 1 post says the Fleetwood Flyer installed 1,000 or more guideway sections. Peace Arch News reported close to 1,000. Verify the final count before revising the December 4 entry. Threads falls outside the approved source domains."
+  },
+  {
+    "id": "capstan-richmond-elevator-dec16",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "vantransit-alerts",
+      "tl-canada-alert-mirror"
+    ],
+    "firstSeen": "2026-12-17T12:06:01.038Z",
+    "reason": "An indexed VanTransit alert lists a December 16 noon outage between the Richmond-bound platform and concourse at Capstan. The full notice has dropped off the feed. Check the original bulletin for the posting date and duration."
+  },
+  {
+    "id": "new-westminster-mcneely-out-dec6",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-mcneely-out-dec6-post",
+      "tl-expo-alert-mirror"
+    ],
+    "firstSeen": "2026-12-17T12:07:39.246Z",
+    "reason": "TransLink’s December 6 post reports the McNeely Street elevator to the eastbound platform already out of service. The scheduled closure was for December 7. Check a dated station alert to see whether the outage started early or was separate."
+  },
+  {
+    "id": "vancouver-city-centre-street-out-dec1",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-city-centre-street-out-dec1-post",
+      "tl-canada-alert-mirror"
+    ],
+    "firstSeen": "2026-12-17T12:07:22.778Z",
+    "reason": "TransLink reported maintenance on the street-to-concourse elevator on December 1. Check whether it stayed out through the December 2 repair notice before dating the outage a day earlier."
+  },
+  {
+    "id": "vancouver-city-centre-platform-out-dec3",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-city-centre-platform-out-dec3-post",
+      "tl-city-centre-platform-return-dec3-post",
+      "tl-canada-alert-mirror"
+    ],
+    "firstSeen": "2026-12-17T12:07:22.778Z",
+    "reason": "TransLink’s December 3 post puts the platform elevator outage at 9:50 a.m. A later post reports it working again. Check both against a dated station bulletin before adding an outage separate from the December 4 repair."
+  },
+  {
+    "id": "hydro-industrial-203-power-work-dec28",
+    "projects": [
+      "langley"
+    ],
+    "sources": [
+      "hydro-industrial-203-dec11",
+      "sls-winter-2027-advisory"
+    ],
+    "firstSeen": "2026-12-17T12:11:04.221Z",
+    "reason": "BC Hydro scheduled power work and a daytime closure to through traffic on Industrial Avenue near 203 Street for December 28 to 30, with local access maintained. The project office directs readers to BC Hydro, whose domain needs approval before using the notice as primary evidence."
   }
 ]

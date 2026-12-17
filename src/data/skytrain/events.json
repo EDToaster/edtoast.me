@@ -4725,5 +4725,90 @@
       "sls-winter-2027-advisory",
       "slsfall"
     ]
+  },
+  {
+    "id": "broadway-city-hall-night-paving-dec14",
+    "published": "2026-12-14",
+    "effective": "2026-12-14",
+    "firstSeen": "2026-12-17T12:06:30.127Z",
+    "title": "Overnight paving at Broadway–City Hall extends through December 17",
+    "summary": "Crews scheduled milling and paving between Cambie and Alberta from 10 p.m. to 6 a.m. The project office now lists this stretch of Broadway as open to traffic, with occasional lane closures for sidewalk work into 2027.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-cityhall-paving-dec14",
+      "bspwork",
+      "bsp-cityhall-night-dec12"
+    ]
+  },
+  {
+    "id": "surrey-sprinter-fraser-westbound-jan5",
+    "published": "2026-12-16",
+    "effective": "2027-01-05",
+    "firstSeen": "2026-12-17T12:05:50.710Z",
+    "title": "Fraser Highway goes westbound only for Surrey Sprinter removal",
+    "summary": "From January 5 to 30, crews plan to restrict traffic to one direction around the clock between Whalley Boulevard and 140 Street. Eastbound drivers can use 96 Avenue. The north side stays open for walking and cycling.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:king-george~green-timbers"
+    ],
+    "sources": [
+      "sls-whalley-sprinter-jan5"
+    ]
+  },
+  {
+    "id": "langley-guideway-installation-three-quarters-dec16",
+    "published": "2026-12-16",
+    "effective": null,
+    "firstSeen": "2026-12-17T12:06:44.942Z",
+    "title": "More than three quarters of the Surrey–Langley guideway is in place",
+    "summary": "B.C.’s transportation ministry puts guideway installation at just over 75%. The Surrey plant has already cast more than 95% of the concrete sections.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "langley-guideway-report-dec16",
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "langley-launcher-spring-finish-industrial-avenue",
+    "published": "2026-12-16",
+    "effective": null,
+    "firstSeen": "2026-12-17T12:06:44.942Z",
+    "title": "Langley Launcher due to finish on Industrial Avenue in spring 2027",
+    "summary": "Several spans are already in place where the guideway squeezes between buildings just west of Langley City Centre Station. The contractor is still choosing where to take the gantry apart.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:willowbrook~langley-city-centre"
+    ],
+    "sources": [
+      "langley-guideway-report-dec16"
+    ]
   }
 ]
