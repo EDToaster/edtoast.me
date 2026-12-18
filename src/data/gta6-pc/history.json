@@ -320,5 +320,17 @@
     "offline": 36,
     "sources": [],
     "note": "Scarlight moved onto VODKA, an AnyPS5 tester reached 4.5 fps, and a new Bitdefender report on a fake port repository and Take-Two’s Google requests were recorded. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-18",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 72,
+    "active": 36,
+    "offline": 36,
+    "sources": [],
+    "note": "Added ReCity, marked XValkyrie and KytyPS5 quiet and noted ROCKSTCHE’s new changelog figure. Headline unchanged at 67 fps and stage 5."
   }
 ]

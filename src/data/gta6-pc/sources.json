@@ -1009,5 +1009,11 @@
     "label": "PCMag on Take-Two’s requests to Google",
     "kind": "press",
     "published": "2026-12-16"
+  },
+  "repo-recity-larp": {
+    "url": "https://github.com/pixl27/recity",
+    "publisher": "GitHub",
+    "label": "ReCity repository",
+    "kind": "repo"
   }
 }

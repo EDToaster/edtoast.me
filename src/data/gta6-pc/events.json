@@ -1419,5 +1419,47 @@
     "sources": [
       "bitdefender-research-repo"
     ]
+  },
+  {
+    "id": "recity-larp-tracked",
+    "date": "2026-12-18",
+    "firstSeen": "2026-12-18T13:18:13Z",
+    "kind": "port",
+    "title": "ReCity added",
+    "summary": "ReCity, a LarpCity fork from the developer of Project ReCity, reports roughly 20 to 25 fps in the city on an RTX 3060 Ti at 1080p with DLSS Quality, shown at about 60 to 85 frames per second with 3x or 4x frame generation.",
+    "projects": [
+      "recity-larp"
+    ],
+    "sources": [
+      "repo-recity-larp"
+    ]
+  },
+  {
+    "id": "xvalkyrie-quiet",
+    "date": "2026-12-18",
+    "firstSeen": "2026-12-18T13:18:13Z",
+    "kind": "port",
+    "title": "XValkyrie goes quiet",
+    "summary": "XValkyrie has had no public commits since 4 December.",
+    "projects": [
+      "xvalkyrie"
+    ],
+    "sources": [
+      "repo-xvalkyrie"
+    ]
+  },
+  {
+    "id": "kytyps5-quiet",
+    "date": "2026-12-18",
+    "firstSeen": "2026-12-18T13:18:13Z",
+    "kind": "port",
+    "title": "KytyPS5 goes quiet",
+    "summary": "KytyPS5 has had no public commits since 4 December.",
+    "projects": [
+      "kytyps5"
+    ],
+    "sources": [
+      "repo-kytyps5"
+    ]
   }
 ]

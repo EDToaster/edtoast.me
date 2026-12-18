@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-17T13:18:20Z",
-  "lastSuccessful": "2026-12-17T13:18:20Z",
+  "lastAttempt": "2026-12-18T13:18:13Z",
+  "lastSuccessful": "2026-12-18T13:18:13Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-17T13:18:20Z",
-      "lastOK": "2026-12-17T13:18:20Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. PCMag and others repeat that the takedown notices refer to a coming commercial release, with no date or requirements."
+      "checked": "2026-12-18T13:18:13Z",
+      "lastOK": "2026-12-18T13:18:13Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. IGN reports Nexus Mods telling users to wait for the official PC release and to avoid unofficial ports built on leaked console files."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-17T13:18:20Z",
-      "lastOK": "2026-12-17T13:18:20Z",
-      "note": "The probe read every tracked repository, and no availability changed; the seven projects blocked on 16 December still return 451. Nine projects pushed new commits. Scarlight now runs VODKA under Proton instead of its own layer; the other README figures are unchanged."
+      "checked": "2026-12-18T13:18:13Z",
+      "lastOK": "2026-12-18T13:18:13Z",
+      "note": "The probe read every tracked repository, and no availability changed; the seven projects blocked on 16 December still return 451. XValkyrie and KytyPS5 have had no commits for 14 days and are now quiet. ROCKSTCHE’s changelog reports a higher average at unstated settings; other README figures are unchanged."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-17T13:18:20Z",
-      "lastOK": "2026-12-17T13:18:20Z",
-      "note": "Searched GitHub by stars and recent activity, including forks. Nothing new met the bar. Skipped larp-more-better and other larp and VODKA forks with no measurements of their own, launchers, trainers, mod frameworks, save editors and lookalike repositories."
+      "checked": "2026-12-18T13:18:13Z",
+      "lastOK": "2026-12-18T13:18:13Z",
+      "note": "Searched GitHub by stars and recent activity, including forks. Added ReCity, a LarpCity fork with its own measurements. Skipped other larp and VODKA forks with no measurements of their own, launchers, mod menus, map and animation mods, save editors and lookalike repositories."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-17T13:18:20Z",
-      "lastOK": "2026-12-17T13:18:20Z",
-      "note": "GitHub published five notices on 16 December, all about unrelated companies. Take-Two, Rockstar and Microsoft have filed none since 15 December."
+      "checked": "2026-12-18T13:18:13Z",
+      "lastOK": "2026-12-18T13:18:13Z",
+      "note": "GitHub’s notices from 16 and 17 December are all about unrelated companies. Take-Two, Rockstar and Microsoft have filed none since 15 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-17T13:18:20Z",
-      "lastOK": "2026-12-17T13:18:20Z",
-      "note": "PCMag reports that a firm acting for Take-Two has asked Google, at least in India, to drop search links to sites handing out the leaked build with a port. Other coverage repeats the 15 December notice and VODKA’s 0.7.6 release."
+      "checked": "2026-12-18T13:18:13Z",
+      "lastOK": "2026-12-18T13:18:13Z",
+      "note": "PC Guide reports VODKA 0.7.7, which its developer says brings up to 13% higher frame rates in fast driving and up to 92% fewer stutters, with no frame rates or hardware given. IGN covers Nexus Mods urging patience."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-17T13:18:20Z",
-      "lastOK": "2026-12-17T13:18:20Z",
-      "note": "Read AnyPS5’s GTA VI discussion through 17 December. The RTX 3090 tester reports 4 to 4.5 fps at 1080p on 16 December, now walking from the cell block to the shop in a later part of the prologue. KytyPS5 and shadPS4 report nothing new for GTA VI."
+      "checked": "2026-12-18T13:18:13Z",
+      "lastOK": "2026-12-18T13:18:13Z",
+      "note": "Read AnyPS5’s GTA VI discussion through 18 December with no new results after the 4 to 4.5 fps report. KytyPS5 and shadPS4 report nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-17T13:18:20Z",
-      "lastOK": "2026-12-17T13:18:20Z",
-      "note": "Bitdefender found a GitHub page posing as GTA VI port research whose download button leads to an archive that installs a backdoor. Other coverage repeats the Huntress report, already recorded."
+      "checked": "2026-12-18T13:18:13Z",
+      "lastOK": "2026-12-18T13:18:13Z",
+      "note": "No new security reports beyond Huntress, Bitdefender and Netcraft, all already recorded. Search results still show repositories advertising ready-made ports and boost packs, which were skipped."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-17T13:18:20Z",
-      "lastOK": "2026-12-17T13:18:20Z",
+      "checked": "2026-12-18T13:18:13Z",
+      "lastOK": "2026-12-18T13:18:13Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },
