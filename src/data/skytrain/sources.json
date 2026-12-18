@@ -1048,5 +1048,71 @@
     "publisher": "TransLink on X",
     "label": "December 1 Vancouver City Centre street elevator notice",
     "authority": false
+  },
+  "tl-nye-2026": {
+    "url": "https://www.translink.ca/news/2026/december/translink%20offers%20free%20transit%20and%20extra%20service%20this%20new%20years%20eve",
+    "publisher": "TransLink",
+    "label": "New Year’s Eve last trains",
+    "authority": true
+  },
+  "buzzer-nye-2026": {
+    "url": "https://buzzer.translink.ca/2026/12/how-to-ride-transit-free-on-new-years-eve/",
+    "publisher": "The Buzzer",
+    "label": "Fare gates and late-night service",
+    "authority": true
+  },
+  "bsp-oak-laurel-night-dec20": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Oak-VGH-Station-–-Scheduled-Night-Work-the-week-of-December-20.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "Oak and Laurel traffic shift",
+    "authority": true
+  },
+  "broadway-cambie-reopened-dec17": {
+    "url": "https://www.shadesofyvr.ca/broadway-reopens-cambie-early-subway-timeline/",
+    "publisher": "Shades of YVR",
+    "label": "December 17 report on the reopening at Cambie",
+    "authority": false
+  },
+  "expo-millennium-cleaners-dec17": {
+    "url": "https://thenorthstar.media/article/2026/12/17/when-workers-stand-together-we-can-win-any-fight/",
+    "publisher": "The North Star",
+    "label": "December 17 cleaning contract handover",
+    "authority": false
+  },
+  "tyee-interim-cleaners-nov20": {
+    "url": "https://thetyee.ca/News/2026/11/20/Dexterra-Loses-SkyTrain-Cleaning-Contract/",
+    "publisher": "The Tyee",
+    "label": "TransLink names its interim cleaning contractor",
+    "authority": false
+  },
+  "tl-capstan-return-dec16": {
+    "url": "https://x.com/TransLink/status/2133337803094118766",
+    "publisher": "TransLink on X",
+    "label": "December 16 Capstan elevator update",
+    "authority": false
+  },
+  "tl-gilmore-return-nov25": {
+    "url": "https://x.com/TransLink/status/2125686393598804159",
+    "publisher": "TransLink on X",
+    "label": "November 25 Gilmore elevator update",
+    "authority": false
+  },
+  "tl-mcneely-return-dec6": {
+    "url": "https://x.com/TransLink/status/2129718039599845517",
+    "publisher": "TransLink on X",
+    "label": "December 6 McNeely Street elevator update",
+    "authority": false
+  },
+  "tl-displays-out-dec17": {
+    "url": "https://x.com/TransLink/status/2133542363435765989",
+    "publisher": "TransLink on X",
+    "label": "Next-train display outage",
+    "authority": false
+  },
+  "tl-displays-return-dec17": {
+    "url": "https://x.com/TransLink/status/2133553795585949945",
+    "publisher": "TransLink on X",
+    "label": "Next-train displays restored",
+    "authority": false
   }
 }

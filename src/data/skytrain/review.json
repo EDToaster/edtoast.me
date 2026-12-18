@@ -476,5 +476,57 @@
     ],
     "firstSeen": "2026-12-17T12:11:04.221Z",
     "reason": "BC Hydro scheduled power work and a daytime closure to through traffic on Industrial Avenue near 203 Street for December 28 to 30, with local access maintained. The project office directs readers to BC Hydro, whose domain needs approval before using the notice as primary evidence."
+  },
+  {
+    "id": "expo-millennium-next-train-displays-dec17",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-displays-out-dec17",
+      "tl-displays-return-dec17",
+      "tl-expo-alert-mirror",
+      "tl-millennium-alert-mirror"
+    ],
+    "firstSeen": "2026-12-18T12:05:44.430Z",
+    "reason": "TransLink reported that next-train displays failed on Expo and Millennium platforms on December 17, then reported them working again. Only the two social posts were available. Check for a dated service bulletin before adding the incident."
+  },
+  {
+    "id": "capstan-richmond-elevator-return-dec16",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-capstan-return-dec16",
+      "vantransit-alerts",
+      "tl-canada-alert-mirror"
+    ],
+    "firstSeen": "2026-12-18T12:05:44.504Z",
+    "reason": "TransLink’s December 16 post reports the Richmond-bound platform elevator at Capstan back in service. The earlier outage is already under review. Check the return against a dated station notice."
+  },
+  {
+    "id": "new-westminster-mcneely-eastbound-return-dec6",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-mcneely-return-dec6",
+      "tl-mcneely-out-dec6-post",
+      "tl-expo-alert-mirror"
+    ],
+    "firstSeen": "2026-12-18T12:07:11.287Z",
+    "reason": "TransLink posted that the eastbound elevator at McNeely Street was working again on December 6, before the planned December 7 closure. Check the return against a station bulletin to confirm the break between outages."
+  },
+  {
+    "id": "gilmore-westbound-elevator-return-nov25",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-gilmore-return-nov25",
+      "tl-millennium-alert-mirror"
+    ],
+    "firstSeen": "2026-12-18T12:07:11.299Z",
+    "reason": "TransLink’s November 25 post reports the elevator to Gilmore’s VCC–Clark platform back in service. A dated bulletin for that earlier return has yet to surface. The December 17 alert covers a later return."
   }
 ]

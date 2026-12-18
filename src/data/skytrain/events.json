@@ -4810,5 +4810,193 @@
     "sources": [
       "langley-guideway-report-dec16"
     ]
+  },
+  {
+    "id": "broadway-cambie-alberta-road-reopened-dec15",
+    "published": "2026-12-17",
+    "effective": "2026-12-15",
+    "firstSeen": "2026-12-18T12:05:44.002Z",
+    "title": "Broadway reopened at Cambie on Tuesday evening",
+    "summary": "The project office confirmed that traffic returned between Cambie and Alberta on the evening of December 15. Crews will keep widening the sidewalks at Broadway–City Hall into 2027.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bspwork",
+      "broadway-cambie-reopened-dec17",
+      "bc-broadway-road-restoration-dec14"
+    ]
+  },
+  {
+    "id": "oak-vgh-north-side-traffic-shift-dec20",
+    "published": "2026-12-17",
+    "effective": "2026-12-20",
+    "firstSeen": "2026-12-18T12:05:44.002Z",
+    "title": "Traffic to shift to the north side of Broadway at Oak–VGH",
+    "summary": "Crews plan to repaint lanes between Oak and Laurel on the night of December 20, weather permitting. The work could move to December 21. Both directions of traffic will then use the north side while crews rebuild sidewalks and connect utilities on the south side through spring 2027.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "oak-vgh"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-oak-laurel-night-dec20",
+      "bspwork"
+    ]
+  },
+  {
+    "id": "skytrain-new-years-eve-2026",
+    "published": "2026-12-17",
+    "effective": "2026-12-31",
+    "firstSeen": "2026-12-18T12:05:52.420Z",
+    "title": "Free SkyTrain rides and later trains on New Year’s Eve",
+    "summary": "Fare gates stay open from 5 p.m. December 31 until the last train. From Waterfront, the last departures are 1:40 a.m. to Production Way–University, 2:05 to YVR, 2:11 to Lougheed, 2:15 to Richmond–Brighouse and 2:16 to King George. The last train from VCC–Clark to Lafarge Lake–Douglas leaves at 2:22 a.m.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium",
+      "canada"
+    ],
+    "stations": [
+      "waterfront",
+      "production-way-university",
+      "yvr-airport",
+      "lougheed-town-centre",
+      "richmond-brighouse",
+      "king-george",
+      "vcc-clark",
+      "lafarge-lake-douglas"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-nye-2026",
+      "buzzer-nye-2026"
+    ]
+  },
+  {
+    "id": "29th-avenue-elevator-spring-2027-forecast",
+    "published": "2026-12-17",
+    "effective": null,
+    "firstSeen": "2026-12-18T12:05:31.726Z",
+    "title": "29th Avenue elevator now due back in spring 2027",
+    "summary": "The elevator from the 29th Avenue entrance to the platform closed September 29. TransLink initially expected the replacement to take about four months. Its December 17 alert now puts the return in spring.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "29th-avenue"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror",
+      "tl-elevator-program",
+      "tl-29th-lift"
+    ]
+  },
+  {
+    "id": "surrey-central-north-elevator-maintenance-dec17",
+    "published": "2026-12-17",
+    "effective": "2026-12-17",
+    "firstSeen": "2026-12-18T12:05:31.726Z",
+    "title": "Surrey Central’s north elevator closed for maintenance",
+    "summary": "TransLink expects the elevator between the north entrance and the platform to be out of service until 4 p.m. Friday, December 18.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "surrey-central"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "gilmore-westbound-elevator-return-dec17",
+    "published": "2026-12-17",
+    "effective": "2026-12-17",
+    "firstSeen": "2026-12-18T12:05:33.264Z",
+    "title": "Gilmore’s westbound elevator is back in service",
+    "summary": "TransLink reported on December 17 that riders could again take the elevator from Gilmore Avenue to the platform for VCC–Clark trains.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "gilmore"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "new-westminster-mcneely-waterfront-elevator-dec17",
+    "published": "2026-12-17",
+    "effective": "2026-12-17",
+    "firstSeen": "2026-12-18T12:05:31.726Z",
+    "title": "Waterfront-bound elevator outage at New Westminster",
+    "summary": "TransLink reported a 9:13 p.m. outage on December 17. The elevator connects the McNeely Street entrance with the concourse and platform 1.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "new-westminster"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-expo-alert-mirror",
+      "tl-current-alerts"
+    ]
+  },
+  {
+    "id": "expo-millennium-interim-cleaner-dec17",
+    "published": "2026-12-17",
+    "effective": "2026-12-17",
+    "firstSeen": "2026-12-18T12:07:28.285Z",
+    "title": "Dexterra’s cleaning contract ends on the Expo and Millennium lines",
+    "summary": "TransLink named Best Service Pros to clean trains, stations and maintenance facilities for a year while it looks for a longer-term contractor.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "expo-millennium-cleaners-dec17",
+      "tyee-interim-cleaners-nov20",
+      "cleaning-contract-operator"
+    ]
   }
 ]
