@@ -4998,5 +4998,409 @@
       "tyee-interim-cleaners-nov20",
       "cleaning-contract-operator"
     ]
+  },
+  {
+    "id": "surrey-sprinter-final-segment-dec2026",
+    "published": "2026-12-18",
+    "effective": "2026-12",
+    "firstSeen": "2026-12-19T12:12:23.396Z",
+    "title": "Surrey Sprinter places its last section in Surrey City Centre",
+    "summary": "The gantry lifted 921 concrete sections into place on its way west from 152 Street through Green Timbers. Crews plan to take it apart near 140 Street in January.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:king-george~green-timbers",
+      "expo:green-timbers~152-street"
+    ],
+    "sources": [
+      "sls-progress-dec18",
+      "sls-gantry-totals",
+      "sls-whalley-sprinter-jan5"
+    ]
+  },
+  {
+    "id": "fleetwood-flyer-final-count-1017",
+    "published": "2026-12-18",
+    "effective": "2026-10",
+    "firstSeen": "2026-12-19T12:12:23.396Z",
+    "title": "Fleetwood Flyer installed 1,017 guideway sections",
+    "summary": "The project office gives a final count of 1,017, above the earlier estimate of nearly 1,000. The gantry finished the stretch from Bakerview–166 Street to 152 Street in mid-October.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:152-street~fleetwood",
+      "expo:fleetwood~bakerview-166-street"
+    ],
+    "sources": [
+      "sls-progress-dec18",
+      "sls-gantry-totals",
+      "sls-october-2026-report",
+      "langley-bypass-field-report-dec4"
+    ],
+    "corrects": "fleetwood-flyer-dismantled-by-dec4"
+  },
+  {
+    "id": "king-george-steel-beams-installed-dec2026",
+    "published": "2026-12-18",
+    "effective": "2026-12",
+    "firstSeen": "2026-12-19T12:12:23.396Z",
+    "title": "Steel beams are in place east of King George",
+    "summary": "Crews installed a set of steel beams between the Expo Line tail track and the concrete spans built by the Surrey Sprinter. The beams will support the deck of the new guideway.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:king-george~green-timbers"
+    ],
+    "sources": [
+      "sls-progress-dec18",
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "langley-final-guideway-pile-oct2026",
+    "published": "2026-12-18",
+    "effective": "2026-10",
+    "firstSeen": "2026-12-19T12:13:48.412Z",
+    "title": "Crews installed the last guideway pile in October",
+    "summary": "More than 1,000 foundation piles support the guideway and stations. In soft ground near the Serpentine River, some reach as deep as 100 metres.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-progress-dec18",
+      "sls-october-2026-report"
+    ]
+  },
+  {
+    "id": "langley-guideway-october-70-percent",
+    "published": "2026-12-18",
+    "effective": "2026-10",
+    "firstSeen": "2026-12-19T12:12:23.396Z",
+    "title": "Guideway construction passed 70% in October",
+    "summary": "Four gantries worked along Fraser Highway that month. By mid-December, the transportation ministry put installation at just over 75%.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-progress-dec18",
+      "sls-october-2026-report",
+      "langley-guideway-report-dec16"
+    ]
+  },
+  {
+    "id": "langley-spending-october-2026",
+    "published": "2026-12-18",
+    "effective": "2026-10",
+    "firstSeen": "2026-12-19T12:12:23.396Z",
+    "title": "Surrey–Langley spending reached $3.108 billion in October",
+    "summary": "The project spent $98.2 million in October, bringing the total to just over half the $5.996 billion budget.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-progress-dec18",
+      "sls-october-2026-report"
+    ]
+  },
+  {
+    "id": "clayton-station-elevator-escalator-forms-fall-2026",
+    "published": "2026-12-18",
+    "effective": null,
+    "firstSeen": "2026-12-19T12:12:23.396Z",
+    "title": "Elevator and escalator supports take shape at Clayton",
+    "summary": "Crews built the forms for the concrete supports this fall. The winter schedule calls for concrete pours on the station concourse in December.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "clayton"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-progress-dec18",
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "langley-test-trains-early-2028-forecast",
+    "published": "2026-12-18",
+    "effective": null,
+    "firstSeen": "2026-12-19T12:12:23.396Z",
+    "title": "Surrey–Langley test trains expected in early 2028",
+    "summary": "Crews have begun testing the power supply at Green Timbers. Daily Hive reports that tests with moving trains will follow in early 2028, ahead of the planned late 2029 opening.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-progress-dec18",
+      "sls-testing-2028",
+      "sls-winter-2027-advisory",
+      "sls-october-2026-report"
+    ]
+  },
+  {
+    "id": "industrial-avenue-hydro-access-dec28",
+    "published": "2026-12-18",
+    "effective": "2026-12-28",
+    "firstSeen": "2026-12-19T12:07:47.775Z",
+    "title": "Power work to block through traffic on Industrial Avenue",
+    "summary": "From 7 a.m. to 9 p.m. December 28 to 30, drivers on Industrial Avenue won’t be able to reach 203 Street from 201A Street. BC Hydro will keep homes and businesses accessible.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:willowbrook~langley-city-centre"
+    ],
+    "sources": [
+      "sls-week-dec21",
+      "hydro-industrial-203-dec11"
+    ]
+  },
+  {
+    "id": "fraser-highway15-southbound-jan6",
+    "published": "2026-12-18",
+    "effective": "2027-01-06",
+    "firstSeen": "2026-12-19T12:07:47.775Z",
+    "title": "Overnight turn restrictions return at Highway 15",
+    "summary": "From January 6 to 30, crews will periodically block turns from Fraser Highway onto southbound Highway 15 between 8 p.m. and 5 a.m.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:bakerview-166-street~hillcrest-184-street"
+    ],
+    "sources": [
+      "sls-week-dec21",
+      "slsgeo"
+    ]
+  },
+  {
+    "id": "fraser-highway15-cycling-through-2027",
+    "published": "2026-12-18",
+    "effective": null,
+    "firstSeen": "2026-12-19T12:07:47.775Z",
+    "title": "Cycling routes east of Highway 15 stay in place through 2027",
+    "summary": "Cyclists should keep using the existing bike lanes and shared paths on both sides of Fraser Highway. The previous advisory gave the end of 2026 as the cutoff.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:bakerview-166-street~hillcrest-184-street"
+    ],
+    "sources": [
+      "sls-week-dec21",
+      "sls-week-dec14",
+      "slsgeo"
+    ]
+  },
+  {
+    "id": "fraser-188-access-jan6",
+    "published": "2026-12-18",
+    "effective": "2027-01-06",
+    "firstSeen": "2026-12-19T12:07:47.775Z",
+    "title": "Daytime closure at 188 Street and Fraser Highway",
+    "summary": "Drivers won’t be able to turn between 188 Street and Fraser Highway in either direction from 9 a.m. to 3 p.m., January 6 to 8.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:hillcrest-184-street~clayton"
+    ],
+    "sources": [
+      "sls-week-dec21",
+      "slsgeo"
+    ]
+  },
+  {
+    "id": "highway10-westbound-lane-jan10",
+    "published": "2026-12-18",
+    "effective": "2027-01-10",
+    "firstSeen": "2026-12-19T12:07:47.775Z",
+    "title": "Fewer westbound lanes overnight on Highway 10",
+    "summary": "Highway 10 will narrow for westbound drivers between Fraser Highway and 200 Street from 10 p.m. to 7 a.m., January 10 to 15.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:willowbrook~langley-city-centre"
+    ],
+    "sources": [
+      "sls-week-dec21",
+      "slsgeo"
+    ]
+  },
+  {
+    "id": "gateway-university-drive-elevator-dec18",
+    "published": "2026-12-18",
+    "effective": "2026-12-18",
+    "firstSeen": "2026-12-19T12:05:38.949Z",
+    "title": "Gateway’s University Drive elevator went out of service Friday night",
+    "summary": "A mechanical problem stopped the elevator between the University Drive entrance and the platform at 10:40 p.m. TransLink gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "gateway"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "gateway-mezzanine-up-escalator-dec21",
+    "published": "2026-12-18",
+    "effective": "2026-12-21",
+    "firstSeen": "2026-12-19T12:05:38.949Z",
+    "title": "Gateway’s up escalator to the mezzanine closes Monday",
+    "summary": "The escalator will be out of service from 8 a.m. December 21 to 4 p.m. December 22 for maintenance.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "gateway"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "granville-mall-up-escalator-dec21",
+    "published": "2026-12-18",
+    "effective": "2026-12-21",
+    "firstSeen": "2026-12-19T12:05:38.949Z",
+    "title": "Escalator work between platforms at Granville",
+    "summary": "The up escalator by Granville Mall connects the eastbound platform to the westbound platform. It will close for maintenance from 8 a.m. December 21 until 4 p.m. December 22.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "granville"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "north-arm-bridge-single-track-dec20",
+    "published": "2026-12-18",
+    "effective": "2026-12-20",
+    "firstSeen": "2026-12-19T12:05:37.831Z",
+    "title": "Canada Line trains share one track on the North Arm Bridge on Sunday",
+    "summary": "From 11 p.m. December 20 until the last train, crews will work between Marine Drive and Bridgeport. Trains will run every 10 minutes from Waterfront to Bridgeport and every 20 minutes on each branch to Richmond and YVR.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "marine-drive",
+      "bridgeport"
+    ],
+    "segments": [
+      "canada:marine-drive~bridgeport"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
+  },
+  {
+    "id": "north-arm-bridge-single-track-dec21",
+    "published": "2026-12-18",
+    "effective": "2026-12-21",
+    "firstSeen": "2026-12-19T12:05:37.831Z",
+    "title": "North Arm Bridge maintenance continues Monday night",
+    "summary": "Trains will share one track between Marine Drive and Bridgeport from 11 p.m. December 21 until service ends. Allow 10 minutes between trains north of Bridgeport and 20 minutes on each branch.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "marine-drive",
+      "bridgeport"
+    ],
+    "segments": [
+      "canada:marine-drive~bridgeport"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror"
+    ]
   }
 ]

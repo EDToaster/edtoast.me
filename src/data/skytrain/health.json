@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-18T12:12:09.643Z",
+  "lastAttempt": "2026-12-19T12:16:40.634Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
-      "ok": true,
-      "checked": "2026-12-18T12:12:09.643Z",
+      "ok": false,
+      "checked": "2026-12-19T12:16:40.634Z",
       "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "TransLink’s December 11 archive still matches the latest feed, valid through January 3. Reimporting reproduced 54 stations, 58 line connections and 55 segments."
+      "note": "The December 18 archive lacks feed_info.txt, so the importer stopped. The latest download still serves December 11. Both timetable periods in the dated file match the five rail routes, stops and paths on the map."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-18T12:12:09.643Z",
-      "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "Read the December 17 New Year’s Eve release, The Buzzer, board and Mayors’ Council material, station alerts and all three line feeds. The dated 29th Avenue alert now says spring 2027. The weekend rail notice repeats the standing schedule."
+      "checked": "2026-12-19T12:16:40.634Z",
+      "lastOK": "2026-12-19T12:16:40.634Z",
+      "note": "Checked the live newsroom, The Buzzer, board and Mayors’ Council material, station notices and all three line feeds. The December 22 bridge alert has an update time but no original posting date."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-18T12:12:09.643Z",
-      "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "The project office confirms traffic returned between Cambie and Alberta on the evening of December 15. Checked the archive, December paving and curb notices, and the December 17 Oak–VGH notice for the next traffic shift."
+      "checked": "2026-12-19T12:16:40.634Z",
+      "lastOK": "2026-12-19T12:16:40.634Z",
+      "note": "Read current work, the notice archive, traffic advisories and the Mount Pleasant and Arbutus notices. The December 17 Oak–VGH traffic shift and the reopening at Cambie are already recorded."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-18T12:12:09.643Z",
-      "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "Checked current work, the archive, maps, winter and weekly advisories and the December 16 Fraser Highway notice. The December 17 guideway coverage repeats the installation figure reported on December 16."
+      "checked": "2026-12-19T12:16:40.634Z",
+      "lastOK": "2026-12-19T12:16:40.634Z",
+      "note": "Compared the December 11 and 18 advisories, the notice archive, maps, gantry records and October report. The report confirms crews installed the final guideway pile in October. The new advisory confirms BC Hydro’s Industrial Avenue dates."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-18T12:12:09.643Z",
-      "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "Read B.C.’s release listings and compared the Broadway road and track announcements and Surrey Langley releases with project notices. The project office now gives a precise date for Broadway’s reopening."
+      "checked": "2026-12-19T12:16:40.634Z",
+      "lastOK": "2026-12-19T12:16:40.634Z",
+      "note": "Checked B.C. news and transportation releases for the Dave Barrett Extension, Broadway, Newton and UBC. The Broadway road restoration and track announcements match earlier entries."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-18T12:12:09.643Z",
-      "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "Checked city news, November 9 council decisions, R207 and the December 7 addendum. The electrical inspection agreement covers Surrey Langley. No new funding decision for Newton surfaced."
+      "checked": "2026-12-19T12:16:40.634Z",
+      "lastOK": "2026-12-19T12:16:40.634Z",
+      "note": "Read Surrey’s council priorities, corporate reports and electrical inspection agreement R207. Council backed the Newton extension as a priority. No construction funding decision surfaced."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-18T12:12:09.643Z",
-      "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "Read the annual report, priorities, notices and December 8 and 15 meeting materials. The committee listed a verbal capital plan report. No new passenger branch decision surfaced."
+      "checked": "2026-12-19T12:16:40.634Z",
+      "lastOK": "2026-12-19T12:16:40.634Z",
+      "note": "Checked the annual report, December 8 council agenda and December 15 council and committee records. The capital plan item was a verbal report. No passenger branch decision surfaced."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-18T12:12:09.643Z",
-      "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "Compared UBC’s project page and board minutes with TransLink’s extension page, Vancouver council records and the Cambie plan. No new capital commitment or infill approval surfaced."
+      "checked": "2026-12-19T12:16:40.634Z",
+      "lastOK": "2026-12-19T12:16:40.634Z",
+      "note": "Read UBC’s project status, Vancouver’s extension and Cambie plans and December council material. No new funding decision or infill station approval surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-18T12:12:09.643Z",
-      "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "Checked the Burrard Inlet studies, North Shore Connects, North Vancouver’s December 7 council agenda and local reporting. No new decision selecting SkyTrain surfaced."
+      "checked": "2026-12-19T12:16:40.634Z",
+      "lastOK": "2026-12-19T12:16:40.634Z",
+      "note": "Compared Vancouver’s Burrard Inlet studies with North Shore Connects and local reporting. No new decision selecting SkyTrain surfaced."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-18T12:12:09.643Z",
+      "checked": "2026-12-19T12:16:40.634Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index still returns HTTP 404. Read its transportation coverage and individual reports from CBC, the Langley Advance Times, The Tyee and other local outlets."
+      "note": "Daily Hive’s Mapped page still returns HTTP 404. Read its transportation coverage and December 18 guideway report directly, alongside CBC, CityNews and Langley Advance Times reporting."
     }
   },
   "gaps": [

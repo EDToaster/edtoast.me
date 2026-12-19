@@ -528,5 +528,53 @@
     ],
     "firstSeen": "2026-12-18T12:07:11.299Z",
     "reason": "TransLink’s November 25 post reports the elevator to Gilmore’s VCC–Clark platform back in service. A dated bulletin for that earlier return has yet to surface. The December 17 alert covers a later return."
+  },
+  {
+    "id": "north-arm-bridge-single-track-dec22-publication",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror",
+      "yourmetro-transit"
+    ],
+    "firstSeen": "2026-12-19T12:05:54.170Z",
+    "reason": "TransLink alert 782317 lists a third night of single tracking between Marine Drive and Bridgeport from 11 p.m. December 22. Only the update time is visible. Check the original posting date separately from the Sunday and Monday notices."
+  },
+  {
+    "id": "langley-october-report-publication-day",
+    "projects": [
+      "langley"
+    ],
+    "sources": [
+      "sls-october-2026-report"
+    ],
+    "firstSeen": "2026-12-19T12:13:48.412Z",
+    "reason": "Pages 10 and 14 confirm that crews finished the connecting structure at Langley City Centre, began preparing for linear induction motor rail and handed the Green Timbers substation to the systems contractor. The report gives a reporting month but no publication day. Check the release date before dating these items."
+  },
+  {
+    "id": "clayton-station-cross-street-october-report",
+    "projects": [
+      "langley"
+    ],
+    "sources": [
+      "sls-october-2026-report",
+      "slsmap"
+    ],
+    "firstSeen": "2026-12-19T12:13:48.412Z",
+    "reason": "The October report lists Clayton Station at 189 Street. The station page places it at the future intersection with 190 Street. Check the project alignment before changing the map. Neither description places the station at the 188 Street closure."
+  },
+  {
+    "id": "surrey-omc5-preload-schedule-dec18",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "sls-progress-dec18",
+      "surrey-omc5-site"
+    ],
+    "firstSeen": "2026-12-19T12:12:23.396Z",
+    "reason": "Surrey confirms the site for Operations and Maintenance Centre 5 at 17916 Fraser Highway. Daily Hive reports that sand and gravel deliveries will continue into summer 2027. Check the works schedule separately from the passenger extension before adding a construction milestone."
   }
 ]

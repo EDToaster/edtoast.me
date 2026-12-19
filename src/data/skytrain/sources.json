@@ -1114,5 +1114,41 @@
     "publisher": "TransLink on X",
     "label": "Next-train displays restored",
     "authority": false
+  },
+  "sls-week-dec21": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS-20261218-Weekly_Traffic_Advisory.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "December 21 to January 10 traffic advisory",
+    "authority": true
+  },
+  "sls-gantry-totals": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/launching-gantries/",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "Gantry routes and final segment counts",
+    "authority": true
+  },
+  "sls-october-2026-report": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS_Monthly-Status-Report_October_2026.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "October construction and spending report",
+    "authority": true
+  },
+  "sls-progress-dec18": {
+    "url": "https://dailyhive.com/vancouver/surrey-langley-skytrain-construction-milestone-december-2026",
+    "publisher": "Daily Hive",
+    "label": "December guideway and station progress",
+    "authority": false
+  },
+  "sls-testing-2028": {
+    "url": "https://surreynowleader.com/2026/01/28/skytrain-line-to-langley-on-track-for-late-2029-opening",
+    "publisher": "Surrey Now-Leader",
+    "label": "Testing and commissioning schedule",
+    "authority": false
+  },
+  "surrey-omc5-site": {
+    "url": "https://www.surrey.ca/about-surrey/capital-projects/72-avenue-improvements-extensions",
+    "publisher": "City of Surrey",
+    "label": "Maintenance centre site at Fraser Highway",
+    "authority": true
   }
 }
