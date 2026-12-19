@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-18T13:18:13Z",
-  "lastSuccessful": "2026-12-18T13:18:13Z",
+  "lastAttempt": "2026-12-19T13:18:08Z",
+  "lastSuccessful": "2026-12-19T13:18:08Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-18T13:18:13Z",
-      "lastOK": "2026-12-18T13:18:13Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. IGN reports Nexus Mods telling users to wait for the official PC release and to avoid unofficial ports built on leaked console files."
+      "checked": "2026-12-19T13:18:08Z",
+      "lastOK": "2026-12-19T13:18:08Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage repeats GamesBeat’s report of a first-quarter 2027 window and a rumour tied to a DualSense listing, neither confirmed."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-18T13:18:13Z",
-      "lastOK": "2026-12-18T13:18:13Z",
-      "note": "The probe read every tracked repository, and no availability changed; the seven projects blocked on 16 December still return 451. XValkyrie and KytyPS5 have had no commits for 14 days and are now quiet. ROCKSTCHE’s changelog reports a higher average at unstated settings; other README figures are unchanged."
+      "checked": "2026-12-19T13:18:08Z",
+      "lastOK": "2026-12-19T13:18:08Z",
+      "note": "The probe read every tracked repository, and no availability changed. Seven projects pushed new commits. VODKA’s release notes for v0.7.7 report about 40 fps on an RTX 3070, and v0.8.0 and v0.8.1 followed. Tequila v0.4.0 now lists Radeon and Intel Arc cards. Other README figures are unchanged."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-18T13:18:13Z",
-      "lastOK": "2026-12-18T13:18:13Z",
-      "note": "Searched GitHub by stars and recent activity, including forks. Added ReCity, a LarpCity fork with its own measurements. Skipped other larp and VODKA forks with no measurements of their own, launchers, mod menus, map and animation mods, save editors and lookalike repositories."
+      "checked": "2026-12-19T13:18:08Z",
+      "lastOK": "2026-12-19T13:18:08Z",
+      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Added Project Whiplash, a private build named by press. Skipped VODKA and larp forks with no measurements of their own, launchers, mods, save editors and lookalike repositories."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-18T13:18:13Z",
-      "lastOK": "2026-12-18T13:18:13Z",
-      "note": "GitHub’s notices from 16 and 17 December are all about unrelated companies. Take-Two, Rockstar and Microsoft have filed none since 15 December."
+      "checked": "2026-12-19T13:18:08Z",
+      "lastOK": "2026-12-19T13:18:08Z",
+      "note": "GitHub has published no notices dated after 17 December. Take-Two, Rockstar and Microsoft have filed none since 15 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-18T13:18:13Z",
-      "lastOK": "2026-12-18T13:18:13Z",
-      "note": "PC Guide reports VODKA 0.7.7, which its developer says brings up to 13% higher frame rates in fast driving and up to 92% fewer stutters, with no frame rates or hardware given. IGN covers Nexus Mods urging patience."
+      "checked": "2026-12-19T13:18:08Z",
+      "lastOK": "2026-12-19T13:18:08Z",
+      "note": "Notebookcheck reports cease-and-desist letters from Take-Two to two Whiplash developers. Other coverage covers VODKA 0.8.0 and mods for the unofficial ports."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-18T13:18:13Z",
-      "lastOK": "2026-12-18T13:18:13Z",
-      "note": "Read AnyPS5’s GTA VI discussion through 18 December with no new results after the 4 to 4.5 fps report. KytyPS5 and shadPS4 report nothing new for GTA VI."
+      "checked": "2026-12-19T13:18:08Z",
+      "lastOK": "2026-12-19T13:18:08Z",
+      "note": "AnyPS5 added diagnostics tooling; its GTA VI discussion has no result newer than 4 to 4.5 fps. KytyPS5 and shadPS4 report nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-18T13:18:13Z",
-      "lastOK": "2026-12-18T13:18:13Z",
-      "note": "No new security reports beyond Huntress, Bitdefender and Netcraft, all already recorded. Search results still show repositories advertising ready-made ports and boost packs, which were skipped."
+      "checked": "2026-12-19T13:18:08Z",
+      "lastOK": "2026-12-19T13:18:08Z",
+      "note": "New coverage repeats the Huntress, Bitdefender and Netcraft reports, all already recorded. Search results still show repositories advertising ready-made ports and boost packs, which were skipped."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-18T13:18:13Z",
-      "lastOK": "2026-12-18T13:18:13Z",
+      "checked": "2026-12-19T13:18:08Z",
+      "lastOK": "2026-12-19T13:18:08Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },

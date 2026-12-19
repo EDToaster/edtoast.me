@@ -1461,5 +1461,47 @@
     "sources": [
       "repo-kytyps5"
     ]
+  },
+  {
+    "id": "whiplash-tracked",
+    "date": "2026-12-19",
+    "firstSeen": "2026-12-19T13:18:08Z",
+    "kind": "port",
+    "title": "Project Whiplash added",
+    "summary": "Project Whiplash, a private team build by developers of VIctory forks, released a test build on 30 November. A tester on an RTX 3090 compared its frame rate to earlier Series S builds and reported frequent crashes and up to 29 GB of memory use.",
+    "projects": [
+      "whiplash"
+    ],
+    "sources": [
+      "vgtimes-whiplash"
+    ]
+  },
+  {
+    "id": "whiplash-cease-and-desist",
+    "date": "2026-12-19",
+    "firstSeen": "2026-12-19T13:18:08Z",
+    "kind": "takedown",
+    "title": "Take-Two sends cease-and-desist letters to Whiplash developers",
+    "summary": "Notebookcheck reports that Take-Two contacted two Project Whiplash developers with cease-and-desist letters and that both left the project, a step beyond the GitHub takedown notices.",
+    "projects": [
+      "whiplash"
+    ],
+    "sources": [
+      "notebookcheck-whiplash-cd"
+    ]
+  },
+  {
+    "id": "vodka-40fps",
+    "date": "2026-12-17",
+    "firstSeen": "2026-12-19T13:18:08Z",
+    "kind": "port",
+    "title": "VODKA reports about 40 fps on an RTX 3070",
+    "summary": "VODKA’s v0.7.7 release notes report 40.3 fps downtown and 41.0 around Jason’s house at 1080p with DLSS Quality and a 60 fps cap on an RTX 3070, up about 6% from v0.7.6, and 36.8 fps in fast driving with far fewer hitches.",
+    "projects": [
+      "vodka"
+    ],
+    "sources": [
+      "repo-vodka"
+    ]
   }
 ]

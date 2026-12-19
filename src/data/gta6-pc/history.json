@@ -332,5 +332,17 @@
     "offline": 36,
     "sources": [],
     "note": "Added ReCity, marked XValkyrie and KytyPS5 quiet and noted ROCKSTCHE’s new changelog figure. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-19",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 25,
+    "tracked": 73,
+    "active": 37,
+    "offline": 36,
+    "sources": [],
+    "note": "Added Project Whiplash and the cease-and-desist letters to its developers, updated VODKA to its v0.7.7 figure of about 40 fps and noted Tequila v0.4.0. Headline unchanged at 67 fps and stage 5."
   }
 ]
