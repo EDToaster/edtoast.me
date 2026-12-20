@@ -5402,5 +5402,98 @@
       "tl-current-alerts",
       "tl-canada-alert-mirror"
     ]
+  },
+  {
+    "id": "north-arm-bridge-single-track-dec22",
+    "published": "2026-12-18",
+    "effective": "2026-12-22",
+    "firstSeen": "2026-12-19T12:05:54.170Z",
+    "title": "A third night of single tracking on the North Arm Bridge",
+    "summary": "From 11 p.m. Tuesday, December 22 until the last train, Canada Line trains will share one track between Marine Drive and Bridgeport. Trains will run every 10 minutes between Waterfront and Bridgeport and every 20 minutes on each branch to Richmond and YVR.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "marine-drive",
+      "bridgeport"
+    ],
+    "segments": [
+      "canada:marine-drive~bridgeport"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror",
+      "yourmetro-transit"
+    ]
+  },
+  {
+    "id": "waterfront-cordova-expo-elevator-dec19",
+    "published": "2026-12-19",
+    "effective": "2026-12-19",
+    "firstSeen": "2026-12-20T12:05:45.801Z",
+    "title": "Cordova Street elevator closed for repairs at Waterfront",
+    "summary": "The elevator from the Cordova Street entrance to the Expo Line platform went out of service at 3:14 p.m. on December 19. TransLink gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror",
+      "vantransit-alerts"
+    ]
+  },
+  {
+    "id": "oakridge-mall-corridor-reaches-transit-doors",
+    "published": "2026-12-19",
+    "effective": null,
+    "firstSeen": "2026-12-20T12:07:22.724Z",
+    "title": "Oakridge Park’s underground walkway now reaches the station doors",
+    "summary": "By December 18, shoppers could walk the full corridor, but the doors to Oakridge–41st Avenue Station were still closed. TransLink expects to open the new entrance in the first quarter of 2027 after final testing and inspections.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "oakridge-41st-avenue"
+    ],
+    "segments": [],
+    "sources": [
+      "oakridge-transit-corridor-dec19",
+      "tl-oakridge-project"
+    ]
+  },
+  {
+    "id": "oakridge-first-ancestors-mosaic-installed",
+    "published": "2026-12-19",
+    "effective": null,
+    "firstSeen": "2026-12-20T12:07:22.724Z",
+    "title": "“First Ancestors” mosaic installed at Oakridge–41st Avenue",
+    "summary": "Diamond Point’s mosaic covers the exterior wall of the expanded station entrance facing the plaza at Cambie and 41st. It honours the Musqueam First Nation with images of ancestors wrapped in clouds.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "oakridge-41st-avenue"
+    ],
+    "segments": [],
+    "sources": [
+      "oakridge-transit-corridor-dec19",
+      "oakridge-first-ancestors-installation"
+    ]
   }
 ]

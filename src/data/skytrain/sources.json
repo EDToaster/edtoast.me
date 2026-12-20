@@ -1150,5 +1150,17 @@
     "publisher": "City of Surrey",
     "label": "Maintenance centre site at Fraser Highway",
     "authority": true
+  },
+  "oakridge-transit-corridor-dec19": {
+    "url": "https://dailyhive.com/vancouver/oakridge-parks-underground-mall-corridor-skytrain-oakridge-41st-avenue-station",
+    "publisher": "Daily Hive",
+    "label": "Oakridge station entrance and mall corridor",
+    "authority": false
+  },
+  "oakridge-first-ancestors-installation": {
+    "url": "https://dailyhive.com/vancouver/bush-capsules-oakridge-park-public-art-giant-mushrooms-vancouver",
+    "publisher": "Daily Hive",
+    "label": "First Ancestors installation at the transit plaza",
+    "authority": false
   }
 }
