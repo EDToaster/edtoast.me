@@ -1029,5 +1029,12 @@
     "label": "Notebookcheck on cease-and-desist letters to Whiplash developers",
     "kind": "press",
     "published": "2026-12-19"
+  },
+  "tomshardware-pengvin": {
+    "url": "https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable",
+    "publisher": "Tom’s Hardware",
+    "label": "Tom’s Hardware on PengVIn’s Linux build",
+    "kind": "press",
+    "published": "2026-12-20"
   }
 }

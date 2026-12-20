@@ -1503,5 +1503,33 @@
     "sources": [
       "repo-vodka"
     ]
+  },
+  {
+    "id": "pengvin-tracked",
+    "date": "2026-12-20",
+    "firstSeen": "2026-12-20T13:17:34Z",
+    "kind": "port",
+    "title": "PengVIn added",
+    "summary": "Tom’s Hardware reports that PengVIn, a Linux-only build for AMD RDNA cards, tops the community tracker PortWatch VI at 97.2% playable, with about half of its testers near 35 fps. NVIDIA support is planned and Windows will not be supported.",
+    "projects": [
+      "pengvin"
+    ],
+    "sources": [
+      "tomshardware-pengvin"
+    ]
+  },
+  {
+    "id": "anyps5-5fps",
+    "date": "2026-12-19",
+    "firstSeen": "2026-12-20T13:17:34Z",
+    "kind": "port",
+    "title": "AnyPS5 testers reach about 5 fps",
+    "summary": "A contributor in AnyPS5’s GTA VI discussion reports a steady world frame time of about 0.19 to 0.20 seconds, about 5 fps, up from 0.22 to 0.25 seconds on 16 December, after fixing an oversized buffer path. Hardware and resolution are not stated.",
+    "projects": [
+      "anyps5"
+    ],
+    "sources": [
+      "anyps5-gta-thread"
+    ]
   }
 ]

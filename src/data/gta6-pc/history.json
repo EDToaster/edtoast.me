@@ -344,5 +344,17 @@
     "offline": 36,
     "sources": [],
     "note": "Added Project Whiplash and the cease-and-desist letters to its developers, updated VODKA to its v0.7.7 figure of about 40 fps and noted Tequila v0.4.0. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-20",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 35,
+    "tracked": 74,
+    "active": 38,
+    "offline": 36,
+    "sources": [],
+    "note": "Added PengVIn, a Linux build named by Tom’s Hardware, noted AnyPS5 testers at about 5 fps and Tequila v0.5.0. Headline unchanged at 67 fps and stage 5."
   }
 ]
