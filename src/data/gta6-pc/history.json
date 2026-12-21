@@ -356,5 +356,17 @@
     "offline": 36,
     "sources": [],
     "note": "Added PengVIn, a Linux build named by Tom’s Hardware, noted AnyPS5 testers at about 5 fps and Tequila v0.5.0. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-21",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 35,
+    "tracked": 75,
+    "active": 39,
+    "offline": 36,
+    "sources": [],
+    "note": "Added PascalVODKA for GTX 10 cards, recorded the GTA VI Translation Layer turning into Cal, a VODKA fork, and marked VIctory-Hydra quiet. Headline unchanged at 67 fps and stage 5."
   }
 ]

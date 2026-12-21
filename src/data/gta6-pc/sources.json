@@ -1036,5 +1036,11 @@
     "label": "Tom’s Hardware on PengVIn’s Linux build",
     "kind": "press",
     "published": "2026-12-20"
+  },
+  "repo-pascalvodka": {
+    "url": "https://github.com/CheatoOfficial/pascalvodka",
+    "publisher": "GitHub",
+    "label": "PascalVODKA repository",
+    "kind": "repo"
   }
 }

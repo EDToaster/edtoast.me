@@ -1531,5 +1531,47 @@
     "sources": [
       "anyps5-gta-thread"
     ]
+  },
+  {
+    "id": "pascalvodka-tracked",
+    "date": "2026-12-21",
+    "firstSeen": "2026-12-21T13:19:46Z",
+    "kind": "port",
+    "title": "PascalVODKA added",
+    "summary": "PascalVODKA, a fork of VODKA for NVIDIA GTX 10 cards, reports 30 fps with half-resolution upscaling and a 30 fps cap over 10-minute runs on a GTX 1080 Ti, and 32.0 fps uncapped at one fixed spot. It replaces ray tracing and mesh shaders with stand-ins.",
+    "projects": [
+      "pascalvodka"
+    ],
+    "sources": [
+      "repo-pascalvodka"
+    ]
+  },
+  {
+    "id": "gtavi-recomp-becomes-cal",
+    "date": "2026-12-21",
+    "firstSeen": "2026-12-21T13:19:46Z",
+    "kind": "port",
+    "title": "GTA VI Translation Layer becomes Cal, a VODKA fork",
+    "summary": "The GTA VI project built on AnyPS5, which refused leaked files, archived its PS5 work and renamed itself Cal. It now forks VODKA to run the Xbox Series version on Windows from a copy the user supplies, and has published no result of its own.",
+    "projects": [
+      "gtavi-recomp"
+    ],
+    "sources": [
+      "repo-gtavi-recomp"
+    ]
+  },
+  {
+    "id": "victory-hydra-quiet",
+    "date": "2026-12-21",
+    "firstSeen": "2026-12-21T13:19:46Z",
+    "kind": "port",
+    "title": "VIctory-Hydra goes quiet",
+    "summary": "VIctory-Hydra has had no public commits since 7 December.",
+    "projects": [
+      "victory-hydra"
+    ],
+    "sources": [
+      "repo-victory-hydra"
+    ]
   }
 ]

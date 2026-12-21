@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-20T13:17:34Z",
-  "lastSuccessful": "2026-12-20T13:17:34Z",
+  "lastAttempt": "2026-12-21T13:19:46Z",
+  "lastSuccessful": "2026-12-21T13:19:46Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-20T13:17:34Z",
-      "lastOK": "2026-12-20T13:17:34Z",
-      "note": "Rockstar and Take-Two have not announced a PC version, and CNBC reports they did not respond to questions about the unofficial builds."
+      "checked": "2026-12-21T13:19:46Z",
+      "lastOK": "2026-12-21T13:19:46Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. New coverage, including TweakTown’s overview, repeats GamesBeat’s report of a first-quarter 2027 window."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-20T13:17:34Z",
-      "lastOK": "2026-12-20T13:17:34Z",
-      "note": "The probe read every tracked repository, and no availability changed. Four projects pushed new commits. Tequila moved to v0.5.0 with hitch, launcher and visual fixes and no new measurements. Other README figures are unchanged."
+      "checked": "2026-12-21T13:19:46Z",
+      "lastOK": "2026-12-21T13:19:46Z",
+      "note": "The probe read every tracked repository, and no availability changed. Eight projects pushed new commits. The GTA VI Translation Layer was renamed Cal and turned from AnyPS5 to a fork of VODKA. VIctory-Hydra has had no commits for 14 days. vodka-legacy moved to v0.8.10; other README figures are unchanged."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-20T13:17:34Z",
-      "lastOK": "2026-12-20T13:17:34Z",
-      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Added PengVIn, a Linux build hosted outside GitHub that Tom’s Hardware names. Skipped small VODKA, larp and larp-more-better forks, multiplayer mods, launchers, fake port packages and lookalike repositories, including GitHub repositories using PengVIn’s name."
+      "checked": "2026-12-21T13:19:46Z",
+      "lastOK": "2026-12-21T13:19:46Z",
+      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Added PascalVODKA, a VODKA fork for GTX 10 cards with its own measurements. Skipped small larp and VODKA forks, launchers, mods, save editors, fake port packages and lookalike repositories."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-20T13:17:34Z",
-      "lastOK": "2026-12-20T13:17:34Z",
-      "note": "GitHub has published no notices dated after 17 December. Take-Two, Rockstar and Microsoft have filed none since 15 December."
+      "checked": "2026-12-21T13:19:46Z",
+      "lastOK": "2026-12-21T13:19:46Z",
+      "note": "GitHub has published no notices dated after 17 December and processed none since 18 December. Take-Two, Rockstar and Microsoft have filed none since 15 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-20T13:17:34Z",
-      "lastOK": "2026-12-20T13:17:34Z",
-      "note": "Tom’s Hardware reports PengVIn at the top of PortWatch VI with about 35 fps for half its testers. CNBC reports an unnamed build running just under 30 fps on an RTX 4070 Super, with analysts expecting little effect on PC sales. Other coverage repeats the Whiplash cease-and-desist letters."
+      "checked": "2026-12-21T13:19:46Z",
+      "lastOK": "2026-12-21T13:19:46Z",
+      "note": "Kotaku covers mods for the unofficial ports, TweakTown sums up the state of play, and other outlets repeat the Whiplash cease-and-desist letters. Nothing changes a project’s stage or frame rate."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-20T13:17:34Z",
-      "lastOK": "2026-12-20T13:17:34Z",
-      "note": "An AnyPS5 contributor reports about 5 fps in the world after fixing a slow buffer path; hardware and resolution are not stated. KytyPS5 and shadPS4 report nothing new for GTA VI."
+      "checked": "2026-12-21T13:19:46Z",
+      "lastOK": "2026-12-21T13:19:46Z",
+      "note": "AnyPS5’s GTA VI discussion has no result newer than about 5 fps. KytyPS5 and shadPS4 report nothing new for GTA VI. The one GTA VI project built on AnyPS5 dropped that route."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-20T13:17:34Z",
-      "lastOK": "2026-12-20T13:17:34Z",
-      "note": "New coverage repeats the Huntress, Bitdefender, Netcraft, Flare and BleepingComputer reports, all already recorded. GitHub repositories using PengVIn’s name offer Windows downloads that do not come from its developer; they were skipped."
+      "checked": "2026-12-21T13:19:46Z",
+      "lastOK": "2026-12-21T13:19:46Z",
+      "note": "McAfee and ZDNet published general warnings that repeat the Cynet, ESET and Malwarebytes findings; the Huntress, Bitdefender, Netcraft, Flare and BleepingComputer reports are already recorded. Search results still show fake port packages, which were skipped."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-20T13:17:34Z",
-      "lastOK": "2026-12-20T13:17:34Z",
+      "checked": "2026-12-21T13:19:46Z",
+      "lastOK": "2026-12-21T13:19:46Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },
