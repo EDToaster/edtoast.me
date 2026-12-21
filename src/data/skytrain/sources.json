@@ -1162,5 +1162,35 @@
     "publisher": "Daily Hive",
     "label": "First Ancestors installation at the transit plaza",
     "authority": false
+  },
+  "tl-production-way-transfer": {
+    "url": "https://buzzer.translink.ca/2016/09/everything-evergreen-new-skytrain-operating-pattern-for-expo-and-millennium-lines/",
+    "publisher": "TransLink",
+    "label": "Shared platform at Production Way–University",
+    "authority": true
+  },
+  "railway-news-mark-v-100": {
+    "url": "https://railway-news.com/alstom-delivers-100th-mark-v-car-for-vancouvers-skytrain/",
+    "publisher": "Railway-News",
+    "label": "Mark V order and five-car trains",
+    "authority": false
+  },
+  "railway-age-mark-v-100": {
+    "url": "https://www.railwayage.com/passenger/transit-briefs-alstom-stadler-mbta/",
+    "publisher": "Railway Age",
+    "label": "December 14 handover to TransLink",
+    "authority": false
+  },
+  "alstom-mark-v-100": {
+    "url": "https://www.alstom.com/press-releases-news/2026/12/alstom-delivers-landmark-100th-mark-v-car-metro-vancouvers-skytrain",
+    "publisher": "Alstom",
+    "label": "Manufacturer’s December 15 delivery announcement",
+    "authority": false
+  },
+  "wab-dec20-station-access": {
+    "url": "https://cityhallwatch.wordpress.com/wp-content/uploads/2026/12/weekly-alternative-buzzer-wab-vol6no51-on-20-dec-2026-davidowicz.pdf",
+    "publisher": "Weekly Alternative Buzzer",
+    "label": "December 20 station access bulletin",
+    "authority": false
   }
 }

@@ -576,5 +576,31 @@
     ],
     "firstSeen": "2026-12-19T12:12:23.396Z",
     "reason": "Surrey confirms the site for Operations and Maintenance Centre 5 at 17916 Fraser Highway. Daily Hive reports that sand and gravel deliveries will continue into summer 2027. Check the works schedule separately from the passenger extension before adding a construction milestone."
+  },
+  {
+    "id": "alstom-manufacturer-source-qualification",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "alstom-mark-v-100",
+      "railway-age-mark-v-100"
+    ],
+    "firstSeen": "2026-12-21T12:12:00.957Z",
+    "reason": "Review alstom.com as a primary source for vehicle deliveries. Rail industry reports confirm the December 14 handover. Use TransLink’s passenger service counts to track trains in operation."
+  },
+  {
+    "id": "king-george-platform-one-up-escalator-bulletins",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "wab-nov15-access",
+      "wab-nov22-station-access",
+      "wab-dec20-station-access",
+      "tl-expo-alert-mirror"
+    ],
+    "firstSeen": "2026-12-21T12:09:35.095Z",
+    "reason": "The November 15 and December 20 bulletins list the up escalator from the ticket machines to platform 1 at King George. The November 22 issue omits it. Check the outage dates with TransLink before counting separate repairs or a continuous closure. The elevator replacement has its own notice."
   }
 ]

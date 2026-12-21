@@ -5495,5 +5495,73 @@
       "oakridge-transit-corridor-dec19",
       "oakridge-first-ancestors-installation"
     ]
+  },
+  {
+    "id": "expo-mark-v-100th-car-delivered",
+    "published": "2026-12-15",
+    "effective": "2026-12-14",
+    "firstSeen": "2026-12-21T12:09:03.957Z",
+    "title": "TransLink takes delivery of its 100th Mark V car",
+    "summary": "Alstom handed over the 100th car on December 14, enough for 20 five-car trains. TransLink ordered 47 trains and tests each one before it carries passengers.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "railway-news-mark-v-100",
+      "railway-age-mark-v-100",
+      "tl-mark-v-fleet"
+    ]
+  },
+  {
+    "id": "waterfront-expo-down-escalator-dec20",
+    "published": "2026-12-20",
+    "effective": "2026-12-20",
+    "firstSeen": "2026-12-21T12:05:48.648Z",
+    "title": "Down escalator closed for repairs at Waterfront",
+    "summary": "The escalator from the concourse and Skywalk down to the Expo Line platform stopped at 8:15 a.m. on December 20. TransLink gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "production-way-platform-elevator-dec20",
+    "published": "2026-12-20",
+    "effective": "2026-12-20",
+    "firstSeen": "2026-12-21T12:05:48.565Z",
+    "title": "Platform elevator closed for repairs at Production Way–University",
+    "summary": "The elevator from the concourse to the shared Expo and Millennium Line platform went out of service at 10:23 a.m. on December 20. Crews were already replacing the escalator.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium"
+    ],
+    "stations": [
+      "production-way-university"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-millennium-alert-mirror",
+      "tl-production-way-transfer",
+      "tl-elevator-program"
+    ]
   }
 ]
