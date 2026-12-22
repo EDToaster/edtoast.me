@@ -31,7 +31,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-11-25",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-victory",
@@ -71,7 +71,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-01",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-04",
     "sources": [
       "repo-victory-rdna",
@@ -109,7 +109,7 @@
     "http": 404,
     "stars": null,
     "pushed": "2026-11-27",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-11-28",
     "sources": [
       "repo-victory-7900xtx",
@@ -150,7 +150,7 @@
     "http": 404,
     "stars": null,
     "pushed": "2026-11-26",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-11-28",
     "sources": [
       "repo-belobug",
@@ -191,7 +191,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-11-30",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-vice-tay",
@@ -230,7 +230,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-01",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-victory-nvidia",
@@ -269,7 +269,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-01",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-anyxboxx",
@@ -309,7 +309,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-01",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-klbf-lab",
@@ -349,7 +349,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-11-30",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-vi-br-port",
@@ -387,7 +387,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-01",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-04",
     "sources": [
       "repo-kelvaroq",
@@ -426,7 +426,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-01",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-victory-fork",
@@ -465,7 +465,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-11-25",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-victory-nvidia-8gb",
@@ -503,7 +503,7 @@
     "http": 404,
     "stars": null,
     "pushed": "2026-11-27",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-01",
     "sources": [
       "repo-vitoriabr",
@@ -540,7 +540,7 @@
     "http": 404,
     "stars": null,
     "pushed": "2026-12-01",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-04",
     "sources": [
       "repo-leonida-legacy",
@@ -580,7 +580,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-11-30",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-scarlettport",
@@ -620,7 +620,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-11-26",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-victory-amd",
@@ -658,7 +658,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-01",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-dexnom",
@@ -696,7 +696,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-03",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-04",
     "sources": [
       "repo-xcl",
@@ -736,7 +736,7 @@
     "http": 404,
     "stars": null,
     "pushed": "2026-12-01",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02",
     "sources": [
       "repo-five-star-recomp"
@@ -772,7 +772,7 @@
     "http": 200,
     "stars": 62,
     "pushed": "2026-11-29",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-14",
     "sources": [
       "repo-percyscarlett"
@@ -806,7 +806,7 @@
     "http": 200,
     "stars": 32,
     "pushed": "2026-12-19",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-17",
     "sources": [
       "repo-scarlight"
@@ -844,7 +844,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-03",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-04",
     "sources": [
       "repo-victory-macos",
@@ -884,7 +884,7 @@
     "http": 404,
     "stars": null,
     "pushed": "2026-11-28",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-01",
     "sources": [
       "repo-native-victory-macos"
@@ -920,7 +920,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-03",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-04",
     "sources": [
       "repo-tuxbox",
@@ -953,7 +953,7 @@
     "http": 200,
     "stars": 254,
     "pushed": "2026-12-04",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-18",
     "sources": [
       "repo-xvalkyrie"
@@ -984,9 +984,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 1808,
+    "stars": 1807,
     "pushed": "2026-11-25",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-11",
     "sources": [
       "repo-xbox-emulator",
@@ -1019,7 +1019,7 @@
     "http": 404,
     "stars": null,
     "pushed": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-11-26",
     "sources": [
       "repo-leonida",
@@ -1058,10 +1058,10 @@
     "eta": null,
     "evidence": "self-reported",
     "note": "GitHub blocked it on 3 December under a Take-Two notice against its new home, ProjectLeonida/mandy, and that repository’s network of about 1.2k repositories. On a Radeon RX 6800 it had measured 14 to 16 fps walking downtown.",
-    "http": 451,
+    "http": 404,
     "stars": null,
     "pushed": "2026-12-03",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-04",
     "sources": [
       "repo-leonida-continued",
@@ -1095,7 +1095,7 @@
     "http": 200,
     "stars": 32,
     "pushed": "2026-12-09",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-11-26",
     "sources": [
       "repo-leonida-ce"
@@ -1128,7 +1128,7 @@
     "http": 200,
     "stars": 20,
     "pushed": "2026-11-28",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-13",
     "sources": [
       "repo-palmetto"
@@ -1159,9 +1159,9 @@
     "evidence": "self-reported",
     "note": null,
     "http": 200,
-    "stars": 328,
+    "stars": 330,
     "pushed": "2026-12-20",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-11-26",
     "sources": [
       "repo-recity"
@@ -1195,7 +1195,7 @@
     "http": 451,
     "stars": null,
     "pushed": "2026-12-03",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-04",
     "sources": [
       "repo-xbox2windows",
@@ -1231,7 +1231,7 @@
     "http": 200,
     "stars": 272,
     "pushed": "2026-11-22",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-11-26",
     "sources": [
       "repo-scarlettx",
@@ -1265,7 +1265,7 @@
     "http": 200,
     "stars": 15,
     "pushed": "2026-11-27",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-12",
     "sources": [
       "repo-xsxemu"
@@ -1299,9 +1299,9 @@
     "evidence": "self-reported",
     "note": "The GTA VI results are users’ reports in the project’s issue tracker. On 28 November a user reached the world-loading shaders on an RTX 3080 after patching out the game’s panic routines, then crashed in the shader recompiler. Its collaborators close GTA VI reports, saying they track only games that can be dumped legally.",
     "http": 200,
-    "stars": 13156,
+    "stars": 13162,
     "pushed": "2026-12-04",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-18",
     "sources": [
       "repo-kytyps5",
@@ -1338,9 +1338,9 @@
     "evidence": "self-reported",
     "note": "The GTA VI results come from testers and contributors in the project’s discussions. The maintainers have not posted one.",
     "http": 200,
-    "stars": 63991,
-    "pushed": "2026-12-21",
-    "checked": "2026-12-21",
+    "stars": 63996,
+    "pushed": "2026-12-22",
+    "checked": "2026-12-22",
     "updated": "2026-12-20",
     "sources": [
       "repo-anyps5",
@@ -1375,8 +1375,8 @@
     "note": "The repository was renamed Cal in December when the project changed direction.",
     "http": 200,
     "stars": 105,
-    "pushed": "2026-12-21",
-    "checked": "2026-12-21",
+    "pushed": "2026-12-22",
+    "checked": "2026-12-22",
     "updated": "2026-12-21",
     "sources": [
       "repo-gtavi-recomp"
@@ -1627,7 +1627,7 @@
     "http": 404,
     "stars": null,
     "pushed": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-11-26",
     "sources": [
       "repo-zettrox",
@@ -1661,7 +1661,7 @@
     "http": 404,
     "stars": null,
     "pushed": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-11-26",
     "sources": [
       "repo-americas-recomp",
@@ -1697,7 +1697,7 @@
     "http": 200,
     "stars": 4,
     "pushed": "2026-11-30",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-14",
     "sources": [
       "repo-keylime"
@@ -1740,7 +1740,7 @@
       "dexerto-foxhound",
       "dmca-dec15"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-16"
   },
   {
@@ -1779,7 +1779,7 @@
       "repo-vilocity",
       "dmca-dec-vilocity"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02"
   },
   {
@@ -1818,12 +1818,12 @@
     "sources": [
       "repo-el1xr"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-15"
   },
   {
     "http": 200,
-    "stars": 201,
+    "stars": 202,
     "pushed": "2026-12-07",
     "id": "victory-hydra",
     "name": "VIctory-Hydra",
@@ -1854,7 +1854,7 @@
     "sources": [
       "repo-victory-hydra"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-21"
   },
   {
@@ -1892,12 +1892,12 @@
     "sources": [
       "repo-victory-tapin"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-13"
   },
   {
     "http": 200,
-    "stars": 52,
+    "stars": 53,
     "pushed": "2026-12-02",
     "id": "gta6-macos-metal",
     "name": "gta6-macos-metal",
@@ -1929,7 +1929,7 @@
     "sources": [
       "repo-gta6-macos-metal"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-16"
   },
   {
@@ -1967,7 +1967,7 @@
     "sources": [
       "repo-victory-polaris"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-14"
   },
   {
@@ -2006,7 +2006,7 @@
       "repo-halfwave",
       "dmca-dec-halfwave"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-02"
   },
   {
@@ -2045,12 +2045,12 @@
       "notebookcheck-legion",
       "dmca-dec15"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-16"
   },
   {
     "http": 200,
-    "stars": 325,
+    "stars": 324,
     "pushed": "2026-12-08",
     "id": "slaktarnvi",
     "name": "SlaktarnVI",
@@ -2062,7 +2062,7 @@
     "route": "xbox-layer",
     "scope": "gta6",
     "visibility": "open",
-    "state": "active",
+    "state": "quiet",
     "stage": 4,
     "eta": null,
     "evidence": "self-reported",
@@ -2083,8 +2083,8 @@
     "sources": [
       "repo-slaktarnvi"
     ],
-    "checked": "2026-12-21",
-    "updated": "2026-12-07"
+    "checked": "2026-12-22",
+    "updated": "2026-12-22"
   },
   {
     "http": 451,
@@ -2123,12 +2123,12 @@
       "twistedvoxel-fake-site",
       "dmca-dec15"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-16"
   },
   {
     "http": 200,
-    "stars": 5,
+    "stars": 6,
     "pushed": "2026-12-10",
     "id": "victory-neo",
     "name": "VIctory-Neo",
@@ -2163,7 +2163,7 @@
     "sources": [
       "repo-victory-neo"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-07"
   },
   {
@@ -2203,7 +2203,7 @@
       "repo-darner",
       "dmca-dec15"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-16"
   },
   {
@@ -2245,12 +2245,12 @@
       "notebookcheck-story",
       "dmca-dec15"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-16"
   },
   {
     "http": 200,
-    "stars": 307,
+    "stars": 308,
     "pushed": "2026-12-09",
     "id": "victory-sandbar",
     "name": "VIctory-SandBar",
@@ -2282,12 +2282,12 @@
     "sources": [
       "repo-victory-sandbar"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-08"
   },
   {
-    "http": 200,
-    "stars": 121,
+    "http": 404,
+    "stars": null,
     "pushed": "2026-12-13",
     "id": "mandy-macos",
     "name": "Mandy-MacOS",
@@ -2299,7 +2299,7 @@
     ],
     "scope": "gta6",
     "visibility": "open",
-    "state": "active",
+    "state": "offline",
     "stage": 4,
     "approach": "A native macOS host built on VIctory, with no Wine, CrossOver or virtual machine. The game’s Direct3D 12 calls are drawn through Metal, with about 29,000 shaders translated to Metal libraries ahead of play. A second path through Vulkan and MoltenVK loads the game but draws no world.",
     "fps": {
@@ -2316,17 +2316,17 @@
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": "The account name refers to Project Leonida, but the repository is a separate project built on VIctory. It uses 12 to 13.5 GB in the world.",
+    "note": "The account name refers to Project Leonida, but the repository is a separate project built on VIctory. It uses 12 to 13.5 GB in the world. The repository and its organization’s public repositories returned 404 on 22 December; no takedown notice has been published.",
     "sources": [
       "repo-mandy-macos"
     ],
-    "checked": "2026-12-21",
-    "updated": "2026-12-08"
+    "checked": "2026-12-22",
+    "updated": "2026-12-22"
   },
   {
     "http": 200,
-    "stars": 64,
-    "pushed": "2026-12-21",
+    "stars": 63,
+    "pushed": "2026-12-22",
     "id": "victoryx",
     "name": "ReVIve",
     "repo": "VictoryX-dev/VictoryX",
@@ -2358,13 +2358,13 @@
     "sources": [
       "repo-victoryx"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-10"
   },
   {
     "http": 200,
-    "stars": 16738,
-    "pushed": "2026-12-21",
+    "stars": 17731,
+    "pushed": "2026-12-22",
     "id": "vodka",
     "name": "VODKA",
     "repo": "skuza-oss/vodka",
@@ -2391,13 +2391,13 @@
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": "Tested on one PC with back-to-back warm runs against LarpCity. Since v0.7.0 on 12 December it supports Radeon RDNA 2 and newer cards experimentally; NVIDIA RTX remains its tested setup. Notebookcheck reports a Reddit player who finished the whole story on an RTX 5060 at 25 to 40 fps with frame generation on, using LarpCity for most of it and VODKA from 84 percent; stutters, frame drops and shadow artifacts remain. v0.8.0 and a v0.8.1 hotfix followed on 19 December with a PS5 Pro quality profile and memory fixes.",
+    "note": "Tested on one PC with back-to-back warm runs against LarpCity. Since v0.7.0 on 12 December it supports Radeon RDNA 2 and newer cards experimentally; NVIDIA RTX remains its tested setup. Notebookcheck reports a Reddit player who finished the whole story on an RTX 5060 at 25 to 40 fps with frame generation on, using LarpCity for most of it and VODKA from 84 percent; stutters, frame drops and shadow artifacts remain. v0.8.0 and a v0.8.1 hotfix followed on 19 December with a PS5 Pro quality profile and memory fixes. v0.9.0 on 22 December brings smoother frame pacing and a rain fix, both on by default, and faster Ray Reconstruction on RTX 20 and 30 cards, which it says took an RTX 3070 at 1440p Quality from 31 to 34 fps. Its README now warns that impersonators have distributed malware alongside the launcher.",
     "sources": [
       "repo-vodka",
       "notebookcheck-story"
     ],
-    "checked": "2026-12-21",
-    "updated": "2026-12-19"
+    "checked": "2026-12-22",
+    "updated": "2026-12-22"
   },
   {
     "http": 451,
@@ -2437,7 +2437,7 @@
       "notebookcheck-larp-amd",
       "dmca-dec15"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-16"
   },
   {
@@ -2475,12 +2475,12 @@
       "repo-revictory-rdna3",
       "dmca-dec15"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-16"
   },
   {
     "http": 200,
-    "stars": 359,
+    "stars": 380,
     "pushed": "2026-12-21",
     "id": "aura",
     "name": "AURA",
@@ -2510,13 +2510,13 @@
     "sources": [
       "repo-aura"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-12"
   },
   {
     "http": 200,
-    "stars": 685,
-    "pushed": "2026-12-21",
+    "stars": 720,
+    "pushed": "2026-12-22",
     "id": "vodka-rdna",
     "name": "vodka-rdna",
     "repo": "VGLALALA/vodka-rdna",
@@ -2547,12 +2547,12 @@
     "sources": [
       "repo-vodka-rdna"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-13"
   },
   {
     "http": 200,
-    "stars": 326,
+    "stars": 343,
     "pushed": "2026-12-21",
     "id": "vodka-legacy",
     "name": "Vodka Legacy",
@@ -2583,13 +2583,13 @@
     "sources": [
       "repo-vodka-legacy"
     ],
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-15"
   },
   {
     "http": 200,
-    "stars": 298,
-    "pushed": "2026-12-20",
+    "stars": 315,
+    "pushed": "2026-12-21",
     "id": "tequila",
     "name": "Tequila",
     "repo": "recompdev/tequila",
@@ -2610,22 +2610,22 @@
     "hardware": "GeForce RTX 4080 SUPER 16 GB, Core i5-14600KF, 32 GB RAM, 3440x1440 HDR10",
     "target": null,
     "missing": [
-      "Radeon and Intel Arc cards are listed as supported since v0.4.0, with no measurements",
+      "NVIDIA RTX only since v0.5.2; AMD Radeon and Intel Arc cards are not supported",
       "No measurement of its own since v0.2.0"
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": "Its README says several of its earlier fixes were later taken into VODKA, and that it is meant for mid-range and faster RTX cards rather than low-end PCs. v0.5.0 brings fewer hitches, a redesigned launcher, visual fixes and paced XeSS frame generation on NVIDIA and AMD, with no new measurements.",
+    "note": "Its README says several of its earlier fixes were later taken into VODKA, and that it is meant for mid-range and faster RTX cards rather than low-end PCs. v0.5.0 brings fewer hitches, a redesigned launcher, visual fixes and paced XeSS frame generation on NVIDIA and AMD, with no new measurements. v0.5.2 limits support to NVIDIA RTX cards and reduces shadow grain and streaming freezes.",
     "sources": [
       "repo-tequila"
     ],
-    "checked": "2026-12-21",
-    "updated": "2026-12-20"
+    "checked": "2026-12-22",
+    "updated": "2026-12-22"
   },
   {
     "http": 200,
     "stars": 158,
-    "pushed": "2026-12-19",
+    "pushed": "2026-12-22",
     "id": "rockstche",
     "name": "ROCKSTCHE",
     "repo": "rockstche/rockstche",
@@ -2651,12 +2651,12 @@
     ],
     "eta": null,
     "evidence": "self-reported",
-    "note": "Its README calls it experimental and playable. Its own changelog reports gains of 1 to 4 fps from shader work on 14 December, and on 18 December an average of about 35 fps without frame generation on an RX 7800 XT, 31 in heavy scenes, at settings it does not state.",
+    "note": "Its README calls it experimental and playable. Its own changelog reports gains of 1 to 4 fps from shader work on 14 December, and on 18 December an average of about 35 fps without frame generation on an RX 7800 XT, 31 in heavy scenes, at settings it does not state. v1.33.0 and v1.34.0 report fewer hitches in the city (7 instead of 20 over two 29-minute runs) and about 2 percent more fps on an RX 7800 XT from shader work, and add a 120 fps and unlimited cap.",
     "sources": [
       "repo-rockstche"
     ],
-    "checked": "2026-12-21",
-    "updated": "2026-12-18"
+    "checked": "2026-12-22",
+    "updated": "2026-12-22"
   },
   {
     "http": 200,
@@ -2689,7 +2689,7 @@
     "eta": null,
     "evidence": "self-reported",
     "note": "Its README says the aim is even pacing and lower latency rather than a bigger fps number. It builds on LarpCity, which GitHub blocked on 16 December.",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-18",
     "sources": [
       "repo-recity-larp"
@@ -2771,8 +2771,8 @@
   },
   {
     "http": 200,
-    "stars": 237,
-    "pushed": "2026-12-21",
+    "stars": 258,
+    "pushed": "2026-12-22",
     "id": "pascalvodka",
     "name": "PascalVODKA",
     "repo": "CheatoOfficial/pascalvodka",
@@ -2801,7 +2801,7 @@
     "eta": null,
     "evidence": "self-reported",
     "note": "Carries the GTX 10 support of an earlier community pack on top of VODKA.",
-    "checked": "2026-12-21",
+    "checked": "2026-12-22",
     "updated": "2026-12-21",
     "sources": [
       "repo-pascalvodka"

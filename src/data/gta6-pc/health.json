@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-21T13:19:46Z",
-  "lastSuccessful": "2026-12-21T13:19:46Z",
+  "lastAttempt": "2026-12-22T13:18:17Z",
+  "lastSuccessful": "2026-12-22T13:18:17Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-21T13:19:46Z",
-      "lastOK": "2026-12-21T13:19:46Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. New coverage, including TweakTown’s overview, repeats GamesBeat’s report of a first-quarter 2027 window."
+      "checked": "2026-12-22T13:18:17Z",
+      "lastOK": "2026-12-22T13:18:17Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 20 to 22 December repeats GamesBeat’s report of a first-quarter 2027 window and the wording of Take-Two’s December notices."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-21T13:19:46Z",
-      "lastOK": "2026-12-21T13:19:46Z",
-      "note": "The probe read every tracked repository, and no availability changed. Eight projects pushed new commits. The GTA VI Translation Layer was renamed Cal and turned from AnyPS5 to a fork of VODKA. VIctory-Hydra has had no commits for 14 days. vodka-legacy moved to v0.8.10; other README figures are unchanged."
+      "checked": "2026-12-22T13:18:17Z",
+      "lastOK": "2026-12-22T13:18:17Z",
+      "note": "The probe read every tracked repository. Mandy-MacOS now returns 404, and its organization lists no public repositories; leonida-continued now returns 404 instead of 451. Eight projects pushed new commits. VODKA released v0.9.0, Tequila v0.5.2 and ROCKSTCHE v1.34.0. SlaktarnVI has had no commits for 14 days."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-21T13:19:46Z",
-      "lastOK": "2026-12-21T13:19:46Z",
-      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Added PascalVODKA, a VODKA fork for GTX 10 cards with its own measurements. Skipped small larp and VODKA forks, launchers, mods, save editors, fake port packages and lookalike repositories."
+      "checked": "2026-12-22T13:18:17Z",
+      "lastOK": "2026-12-22T13:18:17Z",
+      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Nothing new qualified. Skipped small larp and VODKA forks, launchers, mods, save editors, fake port packages and lookalike repositories."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-21T13:19:46Z",
-      "lastOK": "2026-12-21T13:19:46Z",
-      "note": "GitHub has published no notices dated after 17 December and processed none since 18 December. Take-Two, Rockstar and Microsoft have filed none since 15 December."
+      "checked": "2026-12-22T13:18:17Z",
+      "lastOK": "2026-12-22T13:18:17Z",
+      "note": "GitHub’s newest notices, dated 18 December, are not about GTA VI. Take-Two, Rockstar and Microsoft have filed none since 15 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-21T13:19:46Z",
-      "lastOK": "2026-12-21T13:19:46Z",
-      "note": "Kotaku covers mods for the unofficial ports, TweakTown sums up the state of play, and other outlets repeat the Whiplash cease-and-desist letters. Nothing changes a project’s stage or frame rate."
+      "checked": "2026-12-22T13:18:17Z",
+      "lastOK": "2026-12-22T13:18:17Z",
+      "note": "VGTimes covers VODKA 0.9.0 and PengVIn, Kotaku covers mods for the unofficial ports, and TechSpot sums up the state of play. Nothing changes a project’s stage or frame rate."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-21T13:19:46Z",
-      "lastOK": "2026-12-21T13:19:46Z",
-      "note": "AnyPS5’s GTA VI discussion has no result newer than about 5 fps. KytyPS5 and shadPS4 report nothing new for GTA VI. The one GTA VI project built on AnyPS5 dropped that route."
+      "checked": "2026-12-22T13:18:17Z",
+      "lastOK": "2026-12-22T13:18:17Z",
+      "note": "AnyPS5’s GTA VI discussion shows no result newer than about 5 fps, and a commenter reports that recent comments are hidden. KytyPS5 and shadPS4 report nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-21T13:19:46Z",
-      "lastOK": "2026-12-21T13:19:46Z",
-      "note": "McAfee and ZDNet published general warnings that repeat the Cynet, ESET and Malwarebytes findings; the Huntress, Bitdefender, Netcraft, Flare and BleepingComputer reports are already recorded. Search results still show fake port packages, which were skipped."
+      "checked": "2026-12-22T13:18:17Z",
+      "lastOK": "2026-12-22T13:18:17Z",
+      "note": "VODKA’s README now warns that impersonators have distributed malware alongside the launcher. TechRadar, Mashable and LevelUp repeat the Huntress, Bitdefender and NordVPN findings already recorded. Search results still show fake port packages and lookalike sites, which were skipped."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-21T13:19:46Z",
-      "lastOK": "2026-12-21T13:19:46Z",
-      "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
+      "checked": "2026-12-22T13:18:17Z",
+      "lastOK": "2026-12-22T13:18:17Z",
+      "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files. A debunked GTA Online datamine cited kit function names but says nothing about the kit leak."
     }
   },
   "gaps": [

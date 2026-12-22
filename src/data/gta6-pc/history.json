@@ -368,5 +368,17 @@
     "offline": 36,
     "sources": [],
     "note": "Added PascalVODKA for GTX 10 cards, recorded the GTA VI Translation Layer turning into Cal, a VODKA fork, and marked VIctory-Hydra quiet. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-22",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 35,
+    "tracked": 75,
+    "active": 38,
+    "offline": 37,
+    "sources": [],
+    "note": "Mandy-MacOS went offline with no published notice, and SlaktarnVI went quiet. VODKA released v0.9.0 and Tequila now supports NVIDIA RTX only. Headline unchanged at 67 fps and stage 5."
   }
 ]
