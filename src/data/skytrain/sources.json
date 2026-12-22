@@ -1192,5 +1192,65 @@
     "publisher": "Weekly Alternative Buzzer",
     "label": "December 20 station access bulletin",
     "authority": false
+  },
+  "bsp-emily-winter-trucking": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Trucking-activities-on-E.-1st-Avenue-to-support-backfilling-extended.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "East 1st Avenue winter truck route",
+    "authority": true
+  },
+  "bsp-oak-winter-2027": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Oak-VGH-Construction-Update-%E2%80%93-Includes-Night-Work-%E2%80%93-Winter-2027.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "Oak–VGH winter construction schedule",
+    "authority": true
+  },
+  "tl-holiday-service-2026": {
+    "url": "https://www.translink.ca/servicechanges",
+    "publisher": "TransLink",
+    "label": "Holiday schedules and last trains",
+    "authority": true
+  },
+  "holiday-timetable-dec20": {
+    "url": "https://notanatlas.com/vancouver-new-years-eve-2026-free-transit-skytrain-last-trains/",
+    "publisher": "Not An Atlas",
+    "label": "December 20 holiday timetable",
+    "authority": false
+  },
+  "columbia-surrey-lifts-dec21": {
+    "url": "https://nglobenews.com/en/article/vancouver-translink-new-elevators-columbia-surrey-central-2026-12-21/",
+    "publisher": "N Globe",
+    "label": "January elevator closures and detours",
+    "authority": false
+  },
+  "commercial-platform-five-layout": {
+    "url": "https://dailyhive.com/vancouver/commercial-broadway-station-new-platform-photos-january-2019",
+    "publisher": "Daily Hive",
+    "label": "Expo Line platform 5 at Commercial–Broadway",
+    "authority": false
+  },
+  "rupert-lift-dec21": {
+    "url": "https://buses.app/ca/vancouver/service-updates/elevator-at-millennium-line-rupert-station-from-the-main-entrance-to-the-vcc-clark-bound-platform-is-temporarily-out-of-service-beginning-at-427-pm",
+    "publisher": "Buses.app",
+    "label": "TransLink alert for the VCC–Clark platform",
+    "authority": false
+  },
+  "22nd-eastbound-lift-dec21": {
+    "url": "https://buses.app/ca/vancouver/service-updates/elevator-at-expo-line-22nd-street-station-from-the-main-entrance-to-the-king-georgeproduction-way-bound-platform-is-temporarily-out-of-service-beginning-at-428-pm",
+    "publisher": "Buses.app",
+    "label": "TransLink alert for the eastbound platform",
+    "authority": false
+  },
+  "expo-rail-alert-dec26": {
+    "url": "https://buses.app/ca/vancouver/service-updates/lim-rail-replacement-project-skytrain-service-between-waterfront-and-commercial-broadway-stations-will-be-impacted-on-saturday-and-sunday-mornings-customers-should-allow-for-20-minutes-extra-trip-time",
+    "publisher": "Buses.app",
+    "label": "TransLink’s December 26 weekend rail alert",
+    "authority": false
+  },
+  "tl-dec18-holiday-trips": {
+    "url": "https://gtfs-static.translink.ca/gtfs/History/2026-12-18/google_transit.zip",
+    "publisher": "TransLink",
+    "label": "December 18 trip schedules (ZIP)",
+    "authority": true
   }
 }

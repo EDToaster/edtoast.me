@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-21T12:14:06.388Z",
+  "lastAttempt": "2026-12-22T12:14:03.399Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": false,
-      "checked": "2026-12-21T12:14:06.388Z",
+      "checked": "2026-12-22T12:14:03.399Z",
       "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "The December 18 archive lacks feed_info.txt. The current download still serves December 11, with the same stations, line connections and track geometry as the atlas. Kept the existing map."
+      "note": "The December 18 archive still lacks feed_info.txt. The latest download serves the December 11 timetable through January 3. Its five branches, station connections and track geometry match the map."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-21T12:14:06.388Z",
-      "lastOK": "2026-12-21T12:14:06.388Z",
-      "note": "Read the newsroom, The Buzzer, board and Mayors’ Council records, fleet update and all three line feeds. TransLink reported separate December 20 repairs at Waterfront and Production Way–University."
+      "checked": "2026-12-22T12:14:03.399Z",
+      "lastOK": "2026-12-22T12:14:03.399Z",
+      "note": "Checked the newsroom, The Buzzer, board and Mayors’ Council records, three line feeds, station notices and holiday schedules. The release and timetable disagree on several last trains for New Year’s Eve."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-21T12:14:06.388Z",
-      "lastOK": "2026-12-21T12:14:06.388Z",
-      "note": "Checked current work, archived notices and traffic changes. The Oak–VGH notice allows for overnight painting on December 20 or 21. The traffic shift still awaits confirmation."
+      "checked": "2026-12-22T12:14:03.399Z",
+      "lastOK": "2026-12-22T12:14:03.399Z",
+      "note": "Read the work and traffic pages, archive and December 21 notices. Compared the East 1st trucking extension with September’s notice and the new Oak–VGH schedule with the December 17 painting plan."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-21T12:14:06.388Z",
-      "lastOK": "2026-12-21T12:14:06.388Z",
-      "note": "Read the December 11 and 18 traffic advisories, the Whalley Boulevard notice, the October report and the gantry update. The atlas already covers the restrictions through January 10."
+      "checked": "2026-12-22T12:14:03.399Z",
+      "lastOK": "2026-12-22T12:14:03.399Z",
+      "note": "Compared the December 11 and 18 traffic advisories, Whalley Boulevard notice, archives, gantry log, station maps and October report. The current advisory still covers December 21 through January 10."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-21T12:14:06.388Z",
-      "lastOK": "2026-12-21T12:14:06.388Z",
-      "note": "Checked B.C. news and ministry releases for Broadway, the Dave Barrett Extension, UBC and Newton. The December 14 announcement forecast the four-lane reopening at Cambie, which the atlas already records."
+      "checked": "2026-12-22T12:14:03.399Z",
+      "lastOK": "2026-12-22T12:14:03.399Z",
+      "note": "Checked B.C. and ministry releases for Broadway, the Dave Barrett Extension, UBC and Newton. The Broadway traffic announcement and final guideway work are already recorded."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-21T12:14:06.388Z",
-      "lastOK": "2026-12-21T12:14:06.388Z",
-      "note": "Checked council priorities, decisions and report R207. The agreement covers electrical inspections on Surrey–Langley. No new funding decision for Newton surfaced."
+      "checked": "2026-12-22T12:14:03.399Z",
+      "lastOK": "2026-12-22T12:14:03.399Z",
+      "note": "Read the council priorities, November 9 minutes, R207 and December 21 corporate reports. The Newton budget item covers the community centre. No new SkyTrain funding decision surfaced."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-21T12:14:06.388Z",
-      "lastOK": "2026-12-21T12:14:06.388Z",
-      "note": "Read the annual report, media centre and December council and committee materials. The verbal capital plan item gave no decision on a passenger branch."
+      "checked": "2026-12-22T12:14:03.399Z",
+      "lastOK": "2026-12-22T12:14:03.399Z",
+      "note": "Read the annual report, media centre and December meeting materials. The December 15 committee agenda lists a verbal capital plan report with no new branch decision."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-21T12:14:06.388Z",
-      "lastOK": "2026-12-21T12:14:06.388Z",
-      "note": "Reviewed the UBC and TransLink project pages, Vancouver council records and the Cambie plan. No new funding or infill station decision surfaced."
+      "checked": "2026-12-22T12:14:03.399Z",
+      "lastOK": "2026-12-22T12:14:03.399Z",
+      "note": "Checked UBC, TransLink, Vancouver council decisions and the Cambie Corridor Plan. No new extension funding or infill station decision surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-21T12:14:06.388Z",
-      "lastOK": "2026-12-21T12:14:06.388Z",
-      "note": "Checked Burrard Inlet studies, North Shore Connects, December 7 and 14 city minutes and the district agenda. No new SkyTrain decision surfaced."
+      "checked": "2026-12-22T12:14:03.399Z",
+      "lastOK": "2026-12-22T12:14:03.399Z",
+      "note": "Reviewed the Burrard Inlet studies, North Shore Connects, December 7 and 14 city minutes and December 14 district agenda. No new decision selected SkyTrain."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-21T12:14:06.388Z",
+      "checked": "2026-12-22T12:14:03.399Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index returned 404. Read its transportation and Oakridge coverage directly, along with CBC, CityNews and the weekly station bulletins. Railway Age and Railway-News reported the 100th Mark V car delivery."
+      "note": "Daily Hive’s Mapped index returned 404. Read the transportation page and individual articles, plus CBC, Postmedia, CityNews and Langley Advance Times. Checked holiday reporting against TransLink’s timetable."
     }
   },
   "gaps": [

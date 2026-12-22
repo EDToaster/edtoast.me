@@ -602,5 +602,32 @@
     ],
     "firstSeen": "2026-12-21T12:09:35.095Z",
     "reason": "The November 15 and December 20 bulletins list the up escalator from the ticket machines to platform 1 at King George. The November 22 issue omits it. Check the outage dates with TransLink before counting separate repairs or a continuous closure. The elevator replacement has its own notice."
+  },
+  {
+    "id": "nye-2026-last-train-time-conflicts",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-nye-2026",
+      "buzzer-nye-2026",
+      "tl-holiday-service-2026",
+      "tl-dec18-holiday-trips"
+    ],
+    "firstSeen": "2026-12-22T12:10:02.356Z",
+    "reason": "The holiday timetable lists 1:52 a.m. to Production Way–University and 2:08 to YVR from Waterfront. The December 17 release and The Buzzer say 1:40 and 2:05. The December 18 trip data agrees with the timetable on those two trains, but the Millennium Line times also differ. Confirm the last departures before revising the December 31 entry."
+  },
+  {
+    "id": "downtown-expo-lim-rail-alert-window-dec26",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "expo-rail-alert-dec26",
+      "tl-lim-rail-project"
+    ],
+    "firstSeen": "2026-12-22T12:11:42.900Z",
+    "reason": "The rail project page ends weekend morning restrictions at 10 a.m. The service alert says 10:15. Both descriptions give February 2027 as the end of the work, while the recurring alert runs to December 19, 2027. Confirm the hours and end date before extending the schedule."
   }
 ]

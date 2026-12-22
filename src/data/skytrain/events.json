@@ -5563,5 +5563,259 @@
       "tl-production-way-transfer",
       "tl-elevator-program"
     ]
+  },
+  {
+    "id": "skytrain-holiday-peak-service-dec24-28",
+    "published": "2026-12-20",
+    "effective": "2026-12-24",
+    "firstSeen": "2026-12-22T12:10:02.356Z",
+    "title": "Fewer rush-hour trains on December 24 and 28",
+    "summary": "All three lines will run weekday schedules with fewer trains at peak times on Christmas Eve and Monday, December 28. The usual Saturday schedule applies on Boxing Day.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium",
+      "canada"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "tl-holiday-service-2026",
+      "holiday-timetable-dec20"
+    ]
+  },
+  {
+    "id": "skytrain-christmas-new-years-day-2026",
+    "published": "2026-12-20",
+    "effective": "2026-12-25",
+    "firstSeen": "2026-12-22T12:10:02.356Z",
+    "title": "Christmas Day and New Year’s Day train schedules",
+    "summary": "The Expo and Millennium lines will run less often than on a typical Sunday throughout December 25 and January 1. The Canada Line will follow its regular Sunday schedule both days.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium",
+      "canada"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "tl-holiday-service-2026",
+      "holiday-timetable-dec20"
+    ]
+  },
+  {
+    "id": "emily-east-first-winter-trucking-extension",
+    "published": "2026-12-21",
+    "effective": null,
+    "firstSeen": "2026-12-22T12:06:25.302Z",
+    "title": "Gravel deliveries on East 1st Avenue extended into winter",
+    "summary": "Trucks will keep delivering gravel above the Great Northern Way–Emily Carr station roof from 7 a.m. to 5 p.m. They’ll enter via Lorne Street and leave via Scotia Street. Sidewalks will stay open.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "great-northern-way-emily-carr"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-emily-winter-trucking",
+      "bspwork",
+      "b1"
+    ],
+    "corrects": "emily-fill"
+  },
+  {
+    "id": "oak-vgh-entrance-steel-ceiling-winter-2027",
+    "published": "2026-12-21",
+    "effective": null,
+    "firstSeen": "2026-12-22T12:08:18.330Z",
+    "title": "Steel frame and wood ceiling panels in place at Oak–VGH",
+    "summary": "Crews have installed the entrance frame and ceiling panels. Inside, they’re fitting and testing train equipment, escalators and elevators. The project team expects to finish station construction in summer 2027.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "oak-vgh"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-oak-winter-2027",
+      "bspwork"
+    ]
+  },
+  {
+    "id": "oak-vgh-laurel-traffic-shift-dec22",
+    "published": "2026-12-21",
+    "effective": "2026-12-22",
+    "firstSeen": "2026-12-22T12:06:25.302Z",
+    "title": "Broadway traffic shift at Oak–VGH set for December 22",
+    "summary": "Both directions of traffic will move to the north side between Laurel and Oak so crews can rebuild the south side. One lane each way will remain open through winter. Street and sidewalk work is due to finish in spring 2027.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "oak-vgh"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-oak-winter-2027",
+      "bspwork"
+    ],
+    "corrects": "oak-vgh-north-side-traffic-shift-dec20"
+  },
+  {
+    "id": "columbia-platform-one-elevator-replacement-jan8",
+    "published": "2026-12-21",
+    "effective": "2027-01-08",
+    "firstSeen": "2026-12-19T12:10:37.059Z",
+    "title": "Columbia’s platform 1 elevator will close January 8",
+    "summary": "TransLink expects the replacement to take until spring. Allow up to 20 extra minutes. For Waterfront, use the platform 2 elevator, take a King George train and change at Scott Road.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "columbia"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-elevator-program",
+      "columbia-surrey-lifts-dec21"
+    ]
+  },
+  {
+    "id": "surrey-central-south-elevator-replacement-jan15",
+    "published": "2026-12-21",
+    "effective": "2027-01-15",
+    "firstSeen": "2026-12-19T12:10:37.059Z",
+    "title": "Surrey Central’s south elevator will close January 15",
+    "summary": "Use the north elevator while crews replace the south one. TransLink expects work to last until spring and advises allowing up to five extra minutes for transfers.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "surrey-central"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-elevator-program",
+      "columbia-surrey-lifts-dec21"
+    ]
+  },
+  {
+    "id": "commercial-broadway-platform-five-elevator-dec22",
+    "published": "2026-12-21",
+    "effective": "2026-12-22",
+    "firstSeen": "2026-12-22T12:06:28.533Z",
+    "title": "East 10th Avenue elevator maintenance at Commercial–Broadway",
+    "summary": "The elevator to Expo Line platform 5 will close at 8 a.m. Tuesday, December 22. TransLink expects it back by 4 p.m. Wednesday, December 23.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "commercial-broadway"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror",
+      "commercial-platform-five-layout"
+    ]
+  },
+  {
+    "id": "rupert-vcc-clark-elevator-dec21",
+    "published": "2026-12-21",
+    "effective": "2026-12-21",
+    "firstSeen": "2026-12-22T12:07:42.899Z",
+    "title": "Elevator outage at Rupert’s VCC–Clark platform",
+    "summary": "The elevator from the main entrance to the VCC–Clark platform went out of service at 4:27 p.m. on December 21.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "rupert"
+    ],
+    "segments": [],
+    "sources": [
+      "rupert-lift-dec21"
+    ]
+  },
+  {
+    "id": "22nd-street-eastbound-elevator-dec21",
+    "published": "2026-12-21",
+    "effective": "2026-12-21",
+    "firstSeen": "2026-12-22T12:07:42.897Z",
+    "title": "Eastbound elevator outage at 22nd Street",
+    "summary": "At 4:28 p.m. on December 21, the elevator from the main entrance to the platform for King George and Production Way–University trains went out of service.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "22nd-street"
+    ],
+    "segments": [],
+    "sources": [
+      "22nd-eastbound-lift-dec21"
+    ]
+  },
+  {
+    "id": "downtown-expo-lim-rail-work-dec26",
+    "published": "2026-12-21",
+    "effective": "2026-12-26",
+    "firstSeen": "2026-12-22T12:11:42.900Z",
+    "title": "Allow 20 extra minutes downtown on the Boxing Day weekend",
+    "summary": "Rail work will slow Expo Line trips between Waterfront and Commercial–Broadway on December 26 and 27 in the morning and again after 9:30 p.m. Sunday. Check the station screens for platform changes.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront",
+      "burrard",
+      "granville",
+      "stadium-chinatown",
+      "main-street-science-world",
+      "commercial-broadway"
+    ],
+    "segments": [
+      "expo:waterfront~burrard",
+      "expo:burrard~granville",
+      "expo:granville~stadium-chinatown"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "expo-rail-alert-dec26",
+      "tl-lim-rail-project"
+    ]
   }
 ]
