@@ -1252,5 +1252,59 @@
     "publisher": "TransLink",
     "label": "December 18 trip schedules (ZIP)",
     "authority": true
+  },
+  "bsp-emily-winter-dec22": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Great-Northern-Way-Emily-Carr-Station-Winter-Construction-Update-2026.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "Great Northern Way–Emily Carr winter update",
+    "authority": true
+  },
+  "bsp-city-hall-sidewalk-jan4": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Sidewalk-reconstruction-at-Broadway-City-Hall-Station-continues-January-4.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "Sidewalk work between Cambie and Yukon",
+    "authority": true
+  },
+  "bsp-laurel-signal-work-dec22": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/Intermittent-single-lane-alternating-traffic-on-W.-Broadway-at-Laurel-Street.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "December 22 traffic changes at Laurel Street",
+    "authority": true
+  },
+  "tl-elevator-progress-dec21": {
+    "url": "https://www.translink.ca/news/2026/december/new%20elevators%20to%20improve%20accessibility%20at%20columbia%20and%20surrey%20central%20stations",
+    "publisher": "TransLink",
+    "label": "Expo Line elevator replacement count",
+    "authority": true
+  },
+  "industrial-avenue-columns-dec22": {
+    "url": "https://langleyadvancetimes.com/2026/12/22/skytrain-work-to-close-langley-road-again/",
+    "publisher": "Langley Advance Times",
+    "label": "Guideway columns along Industrial Avenue",
+    "authority": false
+  },
+  "inlet-west-down-escalator-dec22": {
+    "url": "https://buses.app/ca/vancouver/service-updates/548-am-the-down-escalator-at-millennium-line-inlet-centre-station-from-the-west-entrance-to-the-lafarge-lake-douglas-bound-platform-is-temporarily-out-of-service",
+    "publisher": "Buses.app",
+    "label": "TransLink’s Inlet Centre escalator alert",
+    "authority": false
+  },
+  "surrey-central-down-escalator-dec22": {
+    "url": "https://buses.app/ca/vancouver/service-updates/548-am-the-down-escalator-at-the-north-stationhouse-at-expo-line-surrey-central-station-from-the-mezzanine-to-street-level-is-temporarily-out-of-service",
+    "publisher": "Buses.app",
+    "label": "TransLink’s north entrance escalator alert",
+    "authority": false
+  },
+  "waterfront-howe-up-escalator-dec22": {
+    "url": "https://buses.app/ca/vancouver/service-updates/907-am-the-up-escalator-at-expo-line-waterfront-station-from-the-compass-vending-machine-level-to-the-howe-street-entrance-is-temporarily-out-of-service",
+    "publisher": "Buses.app",
+    "label": "TransLink’s Howe Street escalator alert",
+    "authority": false
+  },
+  "canada-dec22-track-notice-copy": {
+    "url": "https://buses.app/ca/vancouver/service-updates/canada-line-track-maintenance-on-tue-dec-22-from-1100-pm-until-the-end-of-service-trains-will-be-single-tracking-on-the-north-arm-bridge-between-marine-drive-station-and-bridgeport-station-please-allow-extra-travel-time",
+    "publisher": "Buses.app",
+    "label": "December 22 Canada Line notice text",
+    "authority": false
   }
 }

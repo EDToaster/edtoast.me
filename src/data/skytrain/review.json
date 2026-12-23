@@ -629,5 +629,18 @@
     ],
     "firstSeen": "2026-12-22T12:11:42.900Z",
     "reason": "The rail project page ends weekend morning restrictions at 10 a.m. The service alert says 10:15. Both descriptions give February 2027 as the end of the work, while the recurring alert runs to December 19, 2027. Confirm the hours and end date before extending the schedule."
+  },
+  {
+    "id": "canada-dec22-single-tracking-location-conflict",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-canada-alert-mirror",
+      "canada-dec22-track-notice-copy",
+      "tl-current-alerts"
+    ],
+    "firstSeen": "2026-12-23T12:05:21.468Z",
+    "reason": "The December 22 update heading names Bridgeport to Richmond–Brighouse for the 11 p.m. work. The same alert’s text still names Marine Drive to Bridgeport on the North Arm Bridge, as does the earlier notice. Check which section saw single tracking before changing the December 18 entry or mapping a second work area."
   }
 ]

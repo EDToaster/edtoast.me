@@ -5817,5 +5817,245 @@
       "expo-rail-alert-dec26",
       "tl-lim-rail-project"
     ]
+  },
+  {
+    "id": "expo-ten-elevators-replaced-dec21",
+    "published": "2026-12-21",
+    "effective": null,
+    "firstSeen": "2026-12-23T12:08:05.794Z",
+    "title": "Ten Expo Line elevators replaced so far",
+    "summary": "TransLink has replaced 10 of the 21 original elevators in its program across 15 stations. The next two, at Columbia and Surrey Central, will have 20 per cent more space inside.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "tl-elevator-progress-dec21",
+      "tl-elevator-program"
+    ]
+  },
+  {
+    "id": "emily-thornton-restoration-2027",
+    "published": "2026-12-22",
+    "effective": null,
+    "firstSeen": "2026-12-23T12:05:19.406Z",
+    "title": "Thornton Street repairs to start in 2027",
+    "summary": "Work on Thornton Street beside Great Northern Way–Emily Carr Station is due to start in the new year. Crews will rebuild the road, curbs and sidewalks.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "great-northern-way-emily-carr"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-emily-winter-dec22",
+      "bspwork"
+    ]
+  },
+  {
+    "id": "emily-guideway-testing-to-platform-dec22",
+    "published": "2026-12-22",
+    "effective": null,
+    "firstSeen": "2026-12-23T12:06:28.263Z",
+    "title": "Test trains run to the Great Northern Way–Emily Carr platform",
+    "summary": "Crews are running trains between the elevated guideway and the station platform while they install communications and emergency cables. The maintenance walkways and permanent noise barriers are nearly finished.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "great-northern-way-emily-carr"
+    ],
+    "segments": [
+      "millennium:vcc-clark~great-northern-way-emily-carr"
+    ],
+    "sources": [
+      "bsp-emily-winter-dec22",
+      "bspwork"
+    ]
+  },
+  {
+    "id": "emily-station-construction-target-summer-2027",
+    "published": "2026-12-22",
+    "effective": null,
+    "firstSeen": "2026-12-23T12:06:28.263Z",
+    "title": "Great Northern Way–Emily Carr construction due to finish in summer 2027",
+    "summary": "Crews still have concrete to pour and waterproofing to finish around the station. Inside, workers will lay tile, build masonry walls and install wiring and plumbing through 2027.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "great-northern-way-emily-carr"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-emily-winter-dec22",
+      "bspwork"
+    ]
+  },
+  {
+    "id": "city-hall-cambie-yukon-sidewalk-jan4",
+    "published": "2026-12-22",
+    "effective": "2027-01-04",
+    "firstSeen": "2026-12-23T12:05:19.406Z",
+    "title": "Sidewalk work at Broadway–City Hall moves west to Cambie",
+    "summary": "On January 4, crews will start widening the north sidewalk between Cambie and Yukon. Work is expected to last through February, with pedestrian detours and occasional pours from 10 p.m. to 6 a.m. Businesses will stay accessible.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-city-hall-sidewalk-jan4",
+      "bspwork"
+    ]
+  },
+  {
+    "id": "oak-vgh-laurel-signals-dec22",
+    "published": "2026-12-22",
+    "effective": "2026-12-22",
+    "firstSeen": "2026-12-23T12:08:40.387Z",
+    "title": "Signal work limits traffic at Oak–VGH",
+    "summary": "Crews planned to alternate traffic in one lane on Broadway between Oak and Laurel at times until 5 p.m. on December 22. The notice also warned of turn restrictions onto Oak while crews changed the traffic lights.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "oak-vgh"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-laurel-signal-work-dec22",
+      "bsp-oak-winter-2027"
+    ]
+  },
+  {
+    "id": "industrial-avenue-columns-near-completion-dec2026",
+    "published": "2026-12-22",
+    "effective": "2026-12",
+    "firstSeen": "2026-12-23T12:07:59.403Z",
+    "title": "Guideway columns along Industrial Avenue nearly finished",
+    "summary": "By mid-December, crews had nearly finished the columns that will carry the tracks along Industrial Avenue toward Langley City Centre. The station is taking shape east of 203 Street.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:willowbrook~langley-city-centre"
+    ],
+    "sources": [
+      "industrial-avenue-columns-dec22"
+    ]
+  },
+  {
+    "id": "inlet-centre-west-down-escalator-dec22",
+    "published": "2026-12-22",
+    "effective": "2026-12-22",
+    "firstSeen": "2026-12-23T12:07:59.404Z",
+    "title": "Down escalator out at Inlet Centre’s west entrance",
+    "summary": "At 5:48 a.m. on December 22, TransLink reported that the escalator down to the Lafarge Lake–Douglas platform was out of service.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "inlet-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "inlet-west-down-escalator-dec22"
+    ]
+  },
+  {
+    "id": "surrey-central-north-down-escalator-dec22",
+    "published": "2026-12-22",
+    "effective": "2026-12-22",
+    "firstSeen": "2026-12-23T12:07:59.718Z",
+    "title": "Down escalator outage at Surrey Central’s north entrance",
+    "summary": "TransLink’s 5:48 a.m. alert on December 22 covered the escalator from the mezzanine down to street level in the north station house.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "surrey-central"
+    ],
+    "segments": [],
+    "sources": [
+      "surrey-central-down-escalator-dec22"
+    ]
+  },
+  {
+    "id": "production-way-platform-elevator-alert-dec22",
+    "published": "2026-12-22",
+    "effective": "2026-12-22",
+    "firstSeen": "2026-12-23T12:05:21.950Z",
+    "title": "Production Way–University elevator reported out again",
+    "summary": "TransLink’s 7:53 a.m. notice on December 22 listed the elevator to the shared Expo and Millennium Line platform as out of service. It’s unclear whether the elevator ran between the December 20 and 22 alerts.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium"
+    ],
+    "stations": [
+      "production-way-university"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-expo-alert-mirror",
+      "tl-production-way-transfer"
+    ]
+  },
+  {
+    "id": "waterfront-howe-up-escalator-dec22",
+    "published": "2026-12-22",
+    "effective": "2026-12-22",
+    "firstSeen": "2026-12-23T12:07:59.408Z",
+    "title": "Up escalator to Howe Street out at Waterfront",
+    "summary": "The escalator from the Expo Line ticket machines up to the Howe Street entrance was out of service at 9:07 a.m. on December 22.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "waterfront"
+    ],
+    "segments": [],
+    "sources": [
+      "waterfront-howe-up-escalator-dec22"
+    ]
   }
 ]
