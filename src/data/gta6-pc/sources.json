@@ -1042,5 +1042,33 @@
     "publisher": "GitHub",
     "label": "PascalVODKA repository",
     "kind": "repo"
+  },
+  "dmca-dec22": {
+    "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md",
+    "publisher": "GitHub DMCA repository",
+    "label": "Take-Two notice against VODKA and eight other repositories, 22 December",
+    "kind": "primary",
+    "published": "2026-12-22"
+  },
+  "notebookcheck-vodka-dmca": {
+    "url": "https://www.notebookcheck.net/Take-Two-DMCAs-popular-Vodka-GTA-6-PC-port-and-2-441-GitHub-repos-in-new-takedown.1486542.0.html",
+    "publisher": "Notebookcheck",
+    "label": "Notebookcheck on the VODKA takedown",
+    "kind": "press",
+    "published": "2026-12-23"
+  },
+  "techtimes-vodka-dmca": {
+    "url": "https://www.techtimes.com/articles/332923/20261223/github-pulls-unofficial-gta-6-pc-port-vodka-developers-move-own-server.htm",
+    "publisher": "Tech Times",
+    "label": "Tech Times on VODKA leaving GitHub",
+    "kind": "press",
+    "published": "2026-12-23"
+  },
+  "gridinsoft-fake-vodka": {
+    "url": "https://blog.gridinsoft.com/fake-vodka-sites-gta-6/",
+    "publisher": "Gridinsoft",
+    "label": "Gridinsoft on fake VODKA sites",
+    "kind": "press",
+    "published": "2026-12-21"
   }
 }

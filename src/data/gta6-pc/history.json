@@ -380,5 +380,17 @@
     "offline": 37,
     "sources": [],
     "note": "Mandy-MacOS went offline with no published notice, and SlaktarnVI went quiet. VODKA released v0.9.0 and Tequila now supports NVIDIA RTX only. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-23",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 35,
+    "tracked": 75,
+    "active": 35,
+    "offline": 40,
+    "sources": [],
+    "note": "Take-Two’s 22 December notice took VODKA, VODKA-RDNA and PascalVODKA off GitHub with 2,441 repositories; press reports VODKA moved to its own server. Leonida CE and VIctory-SandBar went quiet. Headline unchanged at 67 fps and stage 5."
   }
 ]

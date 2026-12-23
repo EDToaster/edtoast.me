@@ -1601,5 +1601,65 @@
     "sources": [
       "repo-slaktarnvi"
     ]
+  },
+  {
+    "id": "takedown-wave-dec22",
+    "date": "2026-12-22",
+    "firstSeen": "2026-12-23T13:17:34Z",
+    "kind": "takedown",
+    "title": "Take-Two’s fifth wave blocks VODKA and two tracked forks",
+    "summary": "GitHub published a Take-Two notice dated 22 December against VODKA, VODKA-RDNA and seven multiplayer and launcher projects, and processed it against VODKA’s whole network of 2,441 repositories. Three tracked projects went dark: VODKA, VODKA-RDNA and PascalVODKA. Notebookcheck and Tech Times report that VODKA’s developers moved it to their own server.",
+    "projects": [
+      "vodka",
+      "vodka-rdna",
+      "pascalvodka"
+    ],
+    "sources": [
+      "dmca-dec22",
+      "notebookcheck-vodka-dmca",
+      "techtimes-vodka-dmca"
+    ]
+  },
+  {
+    "id": "fake-vodka-sites",
+    "date": "2026-12-21",
+    "firstSeen": "2026-12-23T13:17:34Z",
+    "kind": "safety",
+    "title": "Fake VODKA sites bundle malware, its developer warns",
+    "summary": "VODKA’s developer warned on 20 December that sites imitating VODKA showed up in search results and bundled malware with its launcher. Gridinsoft reported that such a page can link to the real project while its download button hands out a different file; it did not analyse the files itself.",
+    "projects": [
+      "vodka"
+    ],
+    "sources": [
+      "gridinsoft-fake-vodka"
+    ]
+  },
+  {
+    "id": "leonida-ce-quiet",
+    "date": "2026-12-23",
+    "firstSeen": "2026-12-23T13:17:34Z",
+    "kind": "port",
+    "title": "Leonida CE goes quiet",
+    "summary": "Leonida CE has had no public pushes since 9 December.",
+    "projects": [
+      "leonida-ce"
+    ],
+    "sources": [
+      "repo-leonida-ce"
+    ]
+  },
+  {
+    "id": "victory-sandbar-quiet",
+    "date": "2026-12-23",
+    "firstSeen": "2026-12-23T13:17:34Z",
+    "kind": "port",
+    "title": "VIctory-SandBar goes quiet",
+    "summary": "VIctory-SandBar has had no public commits since 9 December.",
+    "projects": [
+      "victory-sandbar"
+    ],
+    "sources": [
+      "repo-victory-sandbar"
+    ]
   }
 ]
