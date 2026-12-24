@@ -642,5 +642,18 @@
     ],
     "firstSeen": "2026-12-23T12:05:21.468Z",
     "reason": "The December 22 update heading names Bridgeport to Richmond–Brighouse for the 11 p.m. work. The same alert’s text still names Marine Drive to Bridgeport on the North Arm Bridge, as does the earlier notice. Check which section saw single tracking before changing the December 18 entry or mapping a second work area."
+  },
+  {
+    "id": "commercial-north-platform-five-hours-dec24",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "commercial-north-lift-dec24",
+      "tl-expo-alert-mirror"
+    ],
+    "firstSeen": "2026-12-24T12:06:35.384Z",
+    "reason": "TransLink’s December 24 Commercial–Broadway notice says 8 a.m. to 4 p.m. for the north ticket hall elevator to platform 5. The same alert’s effective window shows 9 a.m. to 5 p.m. Confirm the local hours before adding them to the timeline."
   }
 ]

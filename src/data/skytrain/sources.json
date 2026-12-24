@@ -1306,5 +1306,23 @@
     "publisher": "Buses.app",
     "label": "December 22 Canada Line notice text",
     "authority": false
+  },
+  "sls-highway15-sundays-dec23": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS-20261223-Highway-15-Turn-Restrictions.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "Highway 15 hours and detour map",
+    "authority": true
+  },
+  "sls-highway15-dec23": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/traffic-update-and-extended-hours-overnight-turn-restrictions-at-highway-15-and-fraser-highway-2/",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "December 23 turn restrictions notice",
+    "authority": true
+  },
+  "commercial-north-lift-dec24": {
+    "url": "https://buses.app/ca/vancouver/service-updates/the-elevator-from-commercial-dr-north-station-house-ticket-hall-to-platform-5-expo-line-at-commercial-broadway-station-is-temporarily-out-of-service-from-800-am-to-400-pm-on-thu-dec-24-due-to-maintenance",
+    "publisher": "Buses.app",
+    "label": "TransLink’s Commercial Drive elevator notice",
+    "authority": false
   }
 }
