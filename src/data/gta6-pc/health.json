@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-23T13:17:34Z",
-  "lastSuccessful": "2026-12-23T13:17:34Z",
+  "lastAttempt": "2026-12-24T13:17:12Z",
+  "lastSuccessful": "2026-12-24T13:17:12Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-23T13:17:34Z",
-      "lastOK": "2026-12-23T13:17:34Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. The 22 December takedown notice again describes the ports as aiming at a PC build, and new rumours tie a PC release to early 2027 without confirmation."
+      "checked": "2026-12-24T13:17:12Z",
+      "lastOK": "2026-12-24T13:17:12Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 23 and 24 December repeats the early 2027 report without confirmation."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-23T13:17:34Z",
-      "lastOK": "2026-12-23T13:17:34Z",
-      "note": "The probe read every tracked repository. VODKA, VODKA-RDNA and PascalVODKA now return 451 under Take-Two’s 22 December notice. Three projects pushed new commits, with no new measurements; ROCKSTCHE moved to v1.35.1. Leonida CE and VIctory-SandBar have had no pushes for 14 days."
+      "checked": "2026-12-24T13:17:12Z",
+      "lastOK": "2026-12-24T13:17:12Z",
+      "note": "The probe read every tracked repository, and no availability changed. Five projects pushed new commits. Cal removed its code and archived its repository, saying it is no longer publicly available. Tequila released v0.6.0 with relative gains and one busy-city figure, and Vodka Legacy v0.8.11. VIctory-Neo has had no commits for 14 days."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-23T13:17:34Z",
-      "lastOK": "2026-12-23T13:17:34Z",
-      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Nothing new qualified. Skipped VODKA copies and small forks, launchers, mods, save editors, fake port packages and lookalike repositories."
+      "checked": "2026-12-24T13:17:12Z",
+      "lastOK": "2026-12-24T13:17:12Z",
+      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Nothing new qualified. Skipped VODKA copies, repositories offering VODKA installs, small forks, launchers, mods and lookalike repositories."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-23T13:17:34Z",
-      "lastOK": "2026-12-23T13:17:34Z",
-      "note": "GitHub published a Take-Two notice dated 22 December against VODKA, VODKA-RDNA and seven multiplayer and launcher projects, processed against VODKA’s network of 2,441 repositories. The other notices of 22 December are not about GTA VI."
+      "checked": "2026-12-24T13:17:12Z",
+      "lastOK": "2026-12-24T13:17:12Z",
+      "note": "GitHub has published no notices dated after 22 December. Take-Two’s latest is the 22 December notice against VODKA."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-23T13:17:34Z",
-      "lastOK": "2026-12-23T13:17:34Z",
-      "note": "Notebookcheck, Tech Times and many other outlets report the VODKA takedown and say its developers moved it to their own server. No outlet reports a new stage or frame rate."
+      "checked": "2026-12-24T13:17:12Z",
+      "lastOK": "2026-12-24T13:17:12Z",
+      "note": "VGTimes and TalkEsport report that VODKA’s developer discontinued it on 24 December, after Notebookcheck covered its v0.9.2 release from its own server. Nothing changes the headline stage or frame rate."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-23T13:17:34Z",
-      "lastOK": "2026-12-23T13:17:34Z",
-      "note": "AnyPS5’s GTA VI discussion shows no result newer than about 5 fps. KytyPS5 and shadPS4 report nothing new for GTA VI."
+      "checked": "2026-12-24T13:17:12Z",
+      "lastOK": "2026-12-24T13:17:12Z",
+      "note": "AnyPS5’s GTA VI discussion has a new fix proposal but no result newer than about 5 fps. KytyPS5 and shadPS4 report nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-23T13:17:34Z",
-      "lastOK": "2026-12-23T13:17:34Z",
-      "note": "Gridinsoft reported on fake VODKA sites after the developer’s warning; it did not analyse the files itself. Outlets warn that the takedown makes copies harder to tell from the real project. Search results still show fake port packages and lookalike sites, which were skipped."
+      "checked": "2026-12-24T13:17:12Z",
+      "lastOK": "2026-12-24T13:17:12Z",
+      "note": "No new security research. TalkEsport warns that with VODKA’s site gone there is no official page to check a download against. Repositories offering VODKA installs were skipped."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-23T13:17:34Z",
-      "lastOK": "2026-12-23T13:17:34Z",
-      "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files. Recent Microsoft news covers its retail console development mode, which is unrelated."
+      "checked": "2026-12-24T13:17:12Z",
+      "lastOK": "2026-12-24T13:17:12Z",
+      "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },
   "gaps": [

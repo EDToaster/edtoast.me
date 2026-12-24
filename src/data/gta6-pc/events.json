@@ -1661,5 +1661,49 @@
     "sources": [
       "repo-victory-sandbar"
     ]
+  },
+  {
+    "id": "vodka-discontinued",
+    "date": "2026-12-24",
+    "firstSeen": "2026-12-24T13:17:12Z",
+    "kind": "port",
+    "title": "VODKA’s developer discontinues it",
+    "summary": "Two days after the GitHub takedown, and after v0.9.1 and v0.9.2 came out on its own server, VODKA’s developer said on X that VODKA is discontinued and will no longer be developed, maintained or distributed. No reason was given. TalkEsport reports its website and code host went offline.",
+    "projects": [
+      "vodka"
+    ],
+    "sources": [
+      "vgtimes-vodka-ends",
+      "talkesport-vodka-ends",
+      "notebookcheck-vodka-092"
+    ]
+  },
+  {
+    "id": "cal-withdrawn",
+    "date": "2026-12-23",
+    "firstSeen": "2026-12-24T13:17:12Z",
+    "kind": "port",
+    "title": "Cal withdraws its code",
+    "summary": "Cal, the VODKA fork that began as the GTA VI project on AnyPS5, removed its source code and archived its repository on 23 December, saying it is no longer publicly available.",
+    "projects": [
+      "gtavi-recomp"
+    ],
+    "sources": [
+      "cal-statement"
+    ]
+  },
+  {
+    "id": "victory-neo-quiet",
+    "date": "2026-12-24",
+    "firstSeen": "2026-12-24T13:17:12Z",
+    "kind": "port",
+    "title": "VIctory-Neo goes quiet",
+    "summary": "VIctory-Neo has had no public commits since 10 December.",
+    "projects": [
+      "victory-neo"
+    ],
+    "sources": [
+      "repo-victory-neo"
+    ]
   }
 ]

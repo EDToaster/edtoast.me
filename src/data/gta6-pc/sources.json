@@ -1070,5 +1070,33 @@
     "label": "Gridinsoft on fake VODKA sites",
     "kind": "press",
     "published": "2026-12-21"
+  },
+  "vgtimes-vodka-ends": {
+    "url": "https://vgtimes.com/gaming-news/178637-gta-6-unofficial-pc-port-vodka-is-shutting-down-development-and-distribution-end.html",
+    "publisher": "VGTimes",
+    "label": "VGTimes on VODKA being discontinued",
+    "kind": "press",
+    "published": "2026-12-24"
+  },
+  "talkesport-vodka-ends": {
+    "url": "https://www.talkesport.com/gta-6/vodka-gta-6-discontinued-skuza-pc-port/",
+    "publisher": "TalkEsport",
+    "label": "TalkEsport on VODKA being discontinued",
+    "kind": "press",
+    "published": "2026-12-24"
+  },
+  "notebookcheck-vodka-092": {
+    "url": "https://www.notebookcheck.net/Unofficial-GTA-VI-PC-layer-Vodka-gets-a-0-9-2-launcher-with-mod-profiles-one-day-after-Take-Two-s-takedown.1487744.0.html",
+    "publisher": "Notebookcheck",
+    "label": "Notebookcheck on VODKA 0.9.2",
+    "kind": "press",
+    "published": "2026-12-24"
+  },
+  "cal-statement": {
+    "url": "https://github.com/JamesCicada/Cal",
+    "publisher": "GitHub",
+    "label": "Cal’s README statement that it is no longer publicly available",
+    "kind": "primary",
+    "published": "2026-12-23"
   }
 }

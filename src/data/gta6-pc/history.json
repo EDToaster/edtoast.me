@@ -392,5 +392,17 @@
     "offline": 40,
     "sources": [],
     "note": "Take-Two’s 22 December notice took VODKA, VODKA-RDNA and PascalVODKA off GitHub with 2,441 repositories; press reports VODKA moved to its own server. Leonida CE and VIctory-SandBar went quiet. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-24",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 35,
+    "tracked": 75,
+    "active": 35,
+    "offline": 40,
+    "sources": [],
+    "note": "VODKA’s developer discontinued it two days after the GitHub takedown, and Cal withdrew its code. Tequila v0.6.0 reports relative gains. VIctory-Neo went quiet. Headline unchanged at 67 fps and stage 5."
   }
 ]

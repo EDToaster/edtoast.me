@@ -16,7 +16,7 @@
   },
   "unofficial": {
     "eta": "No project gives a date. On 6 December SlaktarnVI reported a 66.8 fps median uncapped with ray tracing on in the open world on one Radeon RX 9070 XT PC under Linux, with the slowest tenth at 53.4. On NVIDIA cards VODKA reported about 40 fps at 1080p with DLSS Quality and a 60 fps cap on an RTX 3070 before its takedown, and VIctory-Neo 33 to 34 fps rendered at 1440p on an RTX 3090 Ti. Nobody outside the projects has confirmed a build that matches the console.",
-    "caveat": "Every unofficial build needs the game’s Xbox files, which so far exist outside a console only as the leaked copy. Take-Two treats the projects as copyright infringement. It had Leonida removed on 24 November; on 1 December ten more notices had GitHub block about 7,800 repositories, including VIctory and most of its leading forks, and on 3 December ten more blocked about 3,000, including XCL. GitHub upheld the copyright claims and found the anti-circumvention claim insufficient. On 15 December another notice had GitHub block LarpCity, foxhound, Darner, ReVIctory and VIctory-xmem with more than 3,100 forks. On 22 December a notice had GitHub block VODKA, the most-starred port, with its network of 2,441 repositories, including VODKA-RDNA and PascalVODKA; Tech Times reports that VODKA’s developers moved it to their own server. Notebookcheck reports that Take-Two has also sent cease-and-desist letters to two developers of the private Whiplash build, who left the project. Several other repositories have gone offline without a published notice.",
+    "caveat": "Every unofficial build needs the game’s Xbox files, which so far exist outside a console only as the leaked copy. Take-Two treats the projects as copyright infringement. It had Leonida removed on 24 November; on 1 December ten more notices had GitHub block about 7,800 repositories, including VIctory and most of its leading forks, and on 3 December ten more blocked about 3,000, including XCL. GitHub upheld the copyright claims and found the anti-circumvention claim insufficient. On 15 December another notice had GitHub block LarpCity, foxhound, Darner, ReVIctory and VIctory-xmem with more than 3,100 forks. On 22 December a notice had GitHub block VODKA, the most-starred port, with its network of 2,441 repositories, including VODKA-RDNA and PascalVODKA; Tech Times reports that VODKA’s developers moved it to their own server. On 24 December its developer said VODKA is discontinued. Notebookcheck reports that Take-Two has also sent cease-and-desist letters to two developers of the private Whiplash build, who left the project. Several other repositories have gone offline without a published notice.",
     "sources": [
       "pcgamer-leak",
       "techradar-chapter1",
@@ -37,7 +37,8 @@
       "notebookcheck-whiplash-cd",
       "repo-vodka",
       "dmca-dec22",
-      "techtimes-vodka-dmca"
+      "techtimes-vodka-dmca",
+      "vgtimes-vodka-ends"
     ]
   },
   "safety": {
@@ -65,5 +66,5 @@
       "Xbox Series X|S"
     ]
   },
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
