@@ -1098,5 +1098,38 @@
     "label": "Cal’s README statement that it is no longer publicly available",
     "kind": "primary",
     "published": "2026-12-23"
+  },
+  "repo-clancy": {
+    "url": "https://github.com/ka1qux/clancy-larp",
+    "publisher": "GitHub",
+    "label": "Clancy repository",
+    "kind": "repo"
+  },
+  "repo-redline": {
+    "url": "https://github.com/xSavunBeyHD/redline",
+    "publisher": "GitHub",
+    "label": "Redline repository",
+    "kind": "repo"
+  },
+  "vgtimes-redline": {
+    "url": "https://vgtimes.com/gaming-news/178665-unofficial-gta-6-pc-port-redline-020-gets-performance-boost-on-8gb-amd-gpus-lifting-rx-6600-fps-by-29.html",
+    "publisher": "VGTimes",
+    "label": "VGTimes on Redline 0.2.0",
+    "kind": "press",
+    "published": "2026-12-24"
+  },
+  "gamegpu-hustler": {
+    "url": "https://en.gamegpu.com/news/igry/bild-fidelity-hustler-dlya-grand-theft-auto-vi-prevzoshel-versiyu-vodka-po-chastote-kadrov-na-30",
+    "publisher": "GameGPU",
+    "label": "GameGPU on the Fidelity build of Hustler",
+    "kind": "press",
+    "published": "2026-12-24"
+  },
+  "malwaretips-fake-vodka": {
+    "url": "https://malwaretips.com/blogs/vodka-launcher-gta-6-shut-down-fake-download-pages/",
+    "publisher": "MalwareTips",
+    "label": "MalwareTips on fake VODKA pages",
+    "kind": "press",
+    "published": "2026-12-25"
   }
 }

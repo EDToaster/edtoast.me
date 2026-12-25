@@ -1705,5 +1705,64 @@
     "sources": [
       "repo-victory-neo"
     ]
+  },
+  {
+    "id": "hustler-added",
+    "date": "2026-12-24",
+    "firstSeen": "2026-12-25T13:19:49Z",
+    "kind": "port",
+    "title": "Hustler brings a renderer written for the PC",
+    "summary": "Hustler, a VODKA fork by CoinTosser hosted outside GitHub, runs the game’s own code with a renderer written for the PC and shaders translated ahead of time. GameGPU reports a player above 30 fps on an RTX 3070 without frame generation, and ReCity made it its default engine on 25 December.",
+    "projects": [
+      "hustler",
+      "recity-larp"
+    ],
+    "sources": [
+      "gamegpu-hustler",
+      "repo-recity-larp"
+    ]
+  },
+  {
+    "id": "clancy-added",
+    "date": "2026-12-25",
+    "firstSeen": "2026-12-25T13:19:49Z",
+    "kind": "port",
+    "title": "Clancy added",
+    "summary": "Clancy, a compatibility layer built from VIctory and larp code, now publishes its own tests: 29.5 fps at 1440p on a Radeon RX 7800 XT over the first two minutes in the world.",
+    "projects": [
+      "clancy"
+    ],
+    "sources": [
+      "repo-clancy"
+    ]
+  },
+  {
+    "id": "redline-added",
+    "date": "2026-12-25",
+    "firstSeen": "2026-12-25T13:19:49Z",
+    "kind": "port",
+    "title": "Redline added",
+    "summary": "Redline, a VODKA-RDNA fork for 8 GB AMD cards, reports a 32.9 fps median while driving at 1080p on a Radeon RX 6600, and VGTimes covered its v0.2.0 release.",
+    "projects": [
+      "redline"
+    ],
+    "sources": [
+      "repo-redline",
+      "vgtimes-redline"
+    ]
+  },
+  {
+    "id": "malwaretips-fake-vodka",
+    "date": "2026-12-25",
+    "firstSeen": "2026-12-25T13:19:49Z",
+    "kind": "safety",
+    "title": "Fake VODKA pages outlast the project",
+    "summary": "MalwareTips found four pages still posing as VODKA’s source after its developer ended it. Their download buttons lead to installers on other hosts, and one sells a paid plan. It did not open the files.",
+    "projects": [
+      "vodka"
+    ],
+    "sources": [
+      "malwaretips-fake-vodka"
+    ]
   }
 ]

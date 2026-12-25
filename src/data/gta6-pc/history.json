@@ -404,5 +404,17 @@
     "offline": 40,
     "sources": [],
     "note": "VODKA’s developer discontinued it two days after the GitHub takedown, and Cal withdrew its code. Tequila v0.6.0 reports relative gains. VIctory-Neo went quiet. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-25",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 35,
+    "tracked": 78,
+    "active": 38,
+    "offline": 40,
+    "sources": [],
+    "note": "Added Clancy, Redline and Hustler. ReCity switched to Hustler and reports about 35 fps on foot; Vodka Legacy published a 22 fps retest. MalwareTips found fake VODKA pages still online. Headline unchanged at 67 fps and stage 5."
   }
 ]
