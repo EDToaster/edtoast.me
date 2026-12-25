@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-24T12:12:29.306Z",
+  "lastAttempt": "2026-12-25T12:09:20.509Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": false,
-      "checked": "2026-12-24T12:12:29.306Z",
+      "checked": "2026-12-25T12:09:20.509Z",
       "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "The current feed and December 18 archive are identical. Both ZIPs pass integrity checks but lack feed_info.txt, so the importer stops. Both service periods still match all five branches, 54 stations, 58 line connections and 55 segments."
+      "note": "The latest download matches the December 24 archive. Both lack feed_info.txt, so the importer stops. Rail trips and stop times match December 18. Both service periods match the map’s five branches, 54 stations, 58 connections and 55 segments."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-24T12:12:29.306Z",
-      "lastOK": "2026-12-24T12:12:29.306Z",
-      "note": "Read the newsroom, The Buzzer, board and Mayors’ Council records, service changes and three line feeds. The Commercial–Broadway maintenance hours conflict. The December 23 Production Way–University notice names both lines but gives no evidence of a separate outage."
+      "checked": "2026-12-25T12:09:20.509Z",
+      "lastOK": "2026-12-25T12:09:20.509Z",
+      "note": "Read the newsroom, The Buzzer, board and Mayors’ Council papers, winter schedules and three line feeds. Confirmed both escalator notices on the station alerts page. The New Year’s Eve last trains and weekend rail work hours still differ across sources."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-24T12:12:29.306Z",
-      "lastOK": "2026-12-24T12:12:29.306Z",
-      "note": "Checked current work and both archives against the December 22 Great Northern Way–Emily Carr, Broadway–City Hall and Laurel Street notices. No later notice surfaced."
+      "checked": "2026-12-25T12:09:20.509Z",
+      "lastOK": "2026-12-25T12:09:20.509Z",
+      "note": "Compared current work with the construction and traffic archives. The latest notices still cover Great Northern Way–Emily Carr, the north sidewalk at Broadway–City Hall and signal work at Laurel Street."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-24T12:12:29.306Z",
-      "lastOK": "2026-12-24T12:12:29.306Z",
-      "note": "Compared the December 23 Highway 15 notice and map with the December 18 weekly bulletin. Checked the winter advisory, archive, station and route maps, gantry updates and October report."
+      "checked": "2026-12-25T12:09:20.509Z",
+      "lastOK": "2026-12-25T12:09:20.509Z",
+      "note": "Checked the archives, maps, station pages, gantry counts and October report. The December 23 Highway 15 notice still excludes Sunday nights. The weekly advisory runs through January 10."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-24T12:12:29.306Z",
-      "lastOK": "2026-12-24T12:12:29.306Z",
-      "note": "Checked B.C. releases and transportation ministry listings for Broadway, the Dave Barrett Extension, UBC and Newton. No new funding or opening decision surfaced."
+      "checked": "2026-12-25T12:09:20.509Z",
+      "lastOK": "2026-12-25T12:09:20.509Z",
+      "note": "Reviewed B.C. releases and ministry listings for Broadway, Surrey–Langley, the Dave Barrett Extension, UBC and Newton. No new funding or opening decision surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-24T12:12:29.306Z",
-      "lastOK": "2026-12-24T12:12:29.306Z",
-      "note": "Reviewed council priorities, November 9 minutes, corporate reports and local follow-up. R207 covers electrical inspections on Surrey–Langley. No new funding decision for Newton surfaced."
+      "checked": "2026-12-25T12:09:20.509Z",
+      "lastOK": "2026-12-25T12:09:20.509Z",
+      "note": "Read the November 9 minutes, corporate reports and financial plan. The December 21 budget reports cover the arena and Newton Community Centre. No new decision on funding the Newton extension surfaced."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-24T12:12:29.306Z",
-      "lastOK": "2026-12-24T12:12:29.306Z",
-      "note": "Read the annual report, city news, December 8 and 15 council materials and December 15 committee agenda. No new decision on a passenger extension surfaced."
+      "checked": "2026-12-25T12:09:20.509Z",
+      "lastOK": "2026-12-25T12:09:20.509Z",
+      "note": "Checked the annual report, city releases and December 8 and 15 council and committee materials. The city reports work on a business plan but no new approval for a passenger branch."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-24T12:12:29.306Z",
-      "lastOK": "2026-12-24T12:12:29.306Z",
-      "note": "Reviewed the UBC, TransLink and Vancouver project pages, council documents and Cambie Corridor Plan. No new funding or station approval surfaced."
+      "checked": "2026-12-25T12:09:20.509Z",
+      "lastOK": "2026-12-25T12:09:20.509Z",
+      "note": "Reviewed UBC and TransLink project information, Vancouver council materials and the Cambie Corridor Plan. No new construction funding or infill station approval surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-24T12:12:29.306Z",
-      "lastOK": "2026-12-24T12:12:29.306Z",
-      "note": "Checked the Burrard Inlet studies, North Shore Connects, December 7 and 14 city minutes and December 14 district agenda. No decision selecting SkyTrain surfaced."
+      "checked": "2026-12-25T12:09:20.509Z",
+      "lastOK": "2026-12-25T12:09:20.509Z",
+      "note": "Read the Burrard Inlet studies, North Shore Connects, December 7 and 14 city minutes and the district’s December 14 agenda. No decision selecting SkyTrain surfaced."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-24T12:12:29.306Z",
+      "checked": "2026-12-25T12:09:20.509Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index returned 404. Read its transportation coverage directly and checked CBC, CityNews, North Shore News and the Langley Advance Times. The December 7 shutdown and December 12 medical emergency were already recorded."
+      "note": "Daily Hive’s Mapped index returned 404. Checked its transportation coverage directly, plus CBC, CityNews, North Shore News and Langley Advance Times. The latest guideway reports repeat the December 16 progress figure."
     }
   },
   "gaps": [

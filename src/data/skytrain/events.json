@@ -6104,5 +6104,49 @@
       "tl-expo-alert-mirror",
       "commercial-north-lift-dec24"
     ]
+  },
+  {
+    "id": "surrey-central-south-up-escalator-dec28",
+    "published": "2026-12-24",
+    "effective": "2026-12-28",
+    "firstSeen": "2026-12-25T12:05:36.933Z",
+    "title": "Up escalator to close at Surrey Central’s south entrance",
+    "summary": "TransLink plans to close the escalator from the south entrance to the Expo Line mezzanine at 8 a.m. Monday, December 28. Maintenance is scheduled to finish by 4 p.m. Tuesday, December 29.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "surrey-central"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "surrey-central-south-up-dec28"
+    ]
+  },
+  {
+    "id": "commercial-broadway-north-down-escalator-dec29",
+    "published": "2026-12-24",
+    "effective": "2026-12-29",
+    "firstSeen": "2026-12-25T12:05:36.933Z",
+    "title": "Escalator work at Commercial–Broadway’s Millennium Line platforms",
+    "summary": "The down escalator from the Commercial Drive ticket machines to platforms 1 and 2 is due to close for maintenance from 8 a.m. Tuesday, December 29 to 4 p.m. Wednesday, December 30.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "commercial-broadway"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "commercial-north-down-dec29"
+    ]
   }
 ]

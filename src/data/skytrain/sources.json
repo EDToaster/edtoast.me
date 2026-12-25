@@ -1324,5 +1324,17 @@
     "publisher": "Buses.app",
     "label": "TransLink’s Commercial Drive elevator notice",
     "authority": false
+  },
+  "surrey-central-south-up-dec28": {
+    "url": "https://buses.app/ca/vancouver/service-updates/the-up-escalator-at-expo-line-surrey-central-station-from-the-south-bus-loop-to-the-mezzanine-is-temporarily-out-of-service-from-mon-dec-28-at-800-am-to-tue-dec-29-at-400-pm-due-to-maintenance",
+    "publisher": "Buses.app",
+    "label": "Surrey Central escalator notice",
+    "authority": false
+  },
+  "commercial-north-down-dec29": {
+    "url": "https://buses.app/ca/vancouver/service-updates/the-down-escalator-at-commercial-broadway-station-from-the-commercial-dr-north-station-house-compass-vending-machine-level-to-platforms-1-2-m-line-is-temporarily-out-of-service-from-tue-dec-29-at-800-am-to-wed-dec-30-at-400-pm-due-to-maintena",
+    "publisher": "Buses.app",
+    "label": "Commercial Drive escalator notice",
+    "authority": false
   }
 }
