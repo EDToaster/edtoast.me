@@ -416,5 +416,17 @@
     "offline": 40,
     "sources": [],
     "note": "Added Clancy, Redline and Hustler. ReCity switched to Hustler and reports about 35 fps on foot; Vodka Legacy published a 22 fps retest. MalwareTips found fake VODKA pages still online. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-26",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 35,
+    "tracked": 81,
+    "active": 41,
+    "offline": 40,
+    "sources": [],
+    "note": "Added Vesper, VIPT and SharpEmu. Darner’s native mode is reported at about 40 fps before frame generation on an RTX 5090 at 4K; Tequila 0.7.1 adds an experimental native mode. Headline unchanged at 67 fps and stage 5."
   }
 ]

@@ -1764,5 +1764,66 @@
     "sources": [
       "malwaretips-fake-vodka"
     ]
+  },
+  {
+    "id": "sharpemu-gta-ingame",
+    "date": "2026-12-21",
+    "firstSeen": "2026-12-26T13:19:34Z",
+    "kind": "port",
+    "title": "SharpEmu renders GTA VI in game",
+    "summary": "A SharpEmu user reported GTA VI rendering in game at about 0.7 to 1.6 fps on an RTX 4060 Ti with a locally modified build and ray tracing skipped. The maintainers have not posted a result.",
+    "projects": [
+      "sharpemu"
+    ],
+    "sources": [
+      "sharpemu-gta-issue"
+    ]
+  },
+  {
+    "id": "darner-native",
+    "date": "2026-12-23",
+    "firstSeen": "2026-12-26T13:19:34Z",
+    "kind": "port",
+    "title": "Darner makes its native mode the default",
+    "summary": "Darner, which continues outside GitHub, now prepares a Windows program from the player’s own copy before play, recompiling the console shaders ahead of time. Underported reports one player at about 40 fps before frame generation at 4K with upscaling on an RTX 5090, and Tequila 0.7.1 builds an experimental native mode partly on it.",
+    "projects": [
+      "darner",
+      "tequila"
+    ],
+    "sources": [
+      "underported-darner",
+      "gamegpu-darner",
+      "repo-tequila"
+    ]
+  },
+  {
+    "id": "vesper-added",
+    "date": "2026-12-26",
+    "firstSeen": "2026-12-26T13:19:34Z",
+    "kind": "port",
+    "title": "Vesper added",
+    "summary": "Vesper, a closed-source layer for AMD Radeon cards built from VIctory with shaders from CNF and LarpCity, reports 47.8 fps average over five drives at native 1440p with ray tracing on an RX 9070 XT.",
+    "projects": [
+      "vesper"
+    ],
+    "sources": [
+      "repo-vesper"
+    ]
+  },
+  {
+    "id": "vipt-added",
+    "date": "2026-12-26",
+    "firstSeen": "2026-12-26T13:19:34Z",
+    "kind": "port",
+    "title": "VIPT adds path tracing to VODKA",
+    "summary": "VIPT adds path-traced lighting with up to eight bounces to VODKA and reports 16 to 17 fps in a busy street on an RTX 3060 Ti at 1440p with DLSS Quality, where plain VODKA holds 30.",
+    "projects": [
+      "vipt"
+    ],
+    "sources": [
+      "repo-vipt",
+      "vgtimes-vipt",
+      "wccftech-vipt"
+    ]
   }
 ]

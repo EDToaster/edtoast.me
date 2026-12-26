@@ -33,7 +33,7 @@
     "platform": "PS5",
     "method": "Translation",
     "how": "A layer loads the PS5 executable and maps Sony’s system libraries and graphics calls to Windows, Linux or macOS. shadPS4 does this for PS4 games only.",
-    "standing": "A PS5 dump surfaced on 25 November. Since 26 November KytyPS5 users report GTA VI reaching its setup screens and start menu, and one got as far as the world-loading shaders before a crash. The maintainers have not posted a result and close GTA VI reports."
+    "standing": "A PS5 dump surfaced on 25 November. Since 26 November KytyPS5 users report GTA VI reaching its setup screens and start menu, and one got as far as the world-loading shaders before a crash. The maintainers have not posted a result and close GTA VI reports. On 21 December a SharpEmu user reported GTA VI rendering in game at about 1 fps with a locally modified build."
   },
   {
     "id": "ps5-relink",

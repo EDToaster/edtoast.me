@@ -1131,5 +1131,57 @@
     "label": "MalwareTips on fake VODKA pages",
     "kind": "press",
     "published": "2026-12-25"
+  },
+  "repo-vesper": {
+    "url": "https://github.com/monte-alt/vesper",
+    "publisher": "GitHub",
+    "label": "Vesper repository",
+    "kind": "repo"
+  },
+  "repo-vipt": {
+    "url": "https://github.com/noasden/VIPT",
+    "publisher": "GitHub",
+    "label": "VIPT repository",
+    "kind": "repo"
+  },
+  "repo-sharpemu": {
+    "url": "https://github.com/sharpemu/sharpemu",
+    "publisher": "GitHub",
+    "label": "SharpEmu repository",
+    "kind": "repo"
+  },
+  "sharpemu-gta-issue": {
+    "url": "https://github.com/sharpemu/sharpemu/issues/1254",
+    "publisher": "GitHub",
+    "label": "SharpEmu issue with a GTA VI in-game report",
+    "kind": "repo"
+  },
+  "vgtimes-vipt": {
+    "url": "https://vgtimes.com/gaming-news/178754-gta-vis-unofficial-vipt-port-adds-8-bounce-path-tracing-at-a-40-performance-cost.html",
+    "publisher": "VGTimes",
+    "label": "VGTimes on VIPT path tracing",
+    "kind": "press",
+    "published": "2026-12-26"
+  },
+  "wccftech-vipt": {
+    "url": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/",
+    "publisher": "Wccftech",
+    "label": "Wccftech on VIPT",
+    "kind": "press",
+    "published": "2026-12-26"
+  },
+  "underported-darner": {
+    "url": "https://underported.com/stories/gta-6-darner-native-pc/",
+    "publisher": "Underported",
+    "label": "Underported on Darner’s native mode",
+    "kind": "press",
+    "published": "2026-12-25"
+  },
+  "gamegpu-darner": {
+    "url": "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-na-baze-darner-vydajot-okolo-40-nativnykh-fps-v-4k-na-geforce-rtx-5090-s-dlss-5",
+    "publisher": "GameGPU",
+    "label": "GameGPU on Darner at 4K on an RTX 5090",
+    "kind": "press",
+    "published": "2026-12-25"
   }
 }

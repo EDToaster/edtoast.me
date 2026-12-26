@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-25T13:19:49Z",
-  "lastSuccessful": "2026-12-25T13:19:49Z",
+  "lastAttempt": "2026-12-26T13:19:34Z",
+  "lastSuccessful": "2026-12-26T13:19:34Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-25T13:19:49Z",
-      "lastOK": "2026-12-25T13:19:49Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 24 and 25 December repeats the early 2027 report and Take-Two’s notice wording without confirmation."
+      "checked": "2026-12-26T13:19:34Z",
+      "lastOK": "2026-12-26T13:19:34Z",
+      "note": "Rockstar and Take-Two have not announced a PC version, and coverage on 25 and 26 December repeats earlier reports without confirmation."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-25T13:19:49Z",
-      "lastOK": "2026-12-25T13:19:49Z",
-      "note": "The probe read every tracked repository, and no availability changed. Five projects pushed new commits. ReCity made Hustler its default engine and reports about 35 fps on foot, Vodka Legacy moved to VODKA 0.9.2 and published a 22 fps retest, and Project ReCity’s README now leads with ReCity. Tequila and AnyPS5 made no status change."
+      "checked": "2026-12-26T13:19:34Z",
+      "lastOK": "2026-12-26T13:19:34Z",
+      "note": "The probe read every tracked repository, and no availability changed. Five projects pushed new commits. Tequila 0.7.1 adds an experimental native mode and ROCKSTCHE 1.36 fixes shadows, neither with new measurements; Clancy, AnyPS5 and Vodka Legacy changed nothing a reader would see."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-25T13:19:49Z",
-      "lastOK": "2026-12-25T13:19:49Z",
-      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Added Clancy, which now publishes its own measurements, Redline, covered by VGTimes, and Hustler, a VODKA fork hosted outside GitHub that GameGPU names. Skipped GitHub copies of Hustler, repositories offering VODKA continuations, larp-more-better, which still publishes no measurements, small forks, launchers, mods and lookalike repositories."
+      "checked": "2026-12-26T13:19:34Z",
+      "lastOK": "2026-12-26T13:19:34Z",
+      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Added Vesper, which publishes its own benchmark, VIPT, covered by VGTimes and Wccftech, and SharpEmu, a PS5 emulator with a user’s in-game GTA VI report. Skipped repositories offering VODKA continuations or copies, Larp More Better 0.9.0, which publishes no measurements, small forks, launchers, mods and lookalike repositories."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-25T13:19:49Z",
-      "lastOK": "2026-12-25T13:19:49Z",
+      "checked": "2026-12-26T13:19:34Z",
+      "lastOK": "2026-12-26T13:19:34Z",
       "note": "GitHub has published no notices dated after 22 December. Take-Two’s latest is the 22 December notice against VODKA."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-25T13:19:49Z",
-      "lastOK": "2026-12-25T13:19:49Z",
-      "note": "Coverage centres on VODKA’s end, Redline v0.2.0 and builds using Hustler’s shaders. A VGTimes benchmark of unnamed builds on an RTX 5080 does not name its projects and does not change the headline."
+      "checked": "2026-12-26T13:19:34Z",
+      "lastOK": "2026-12-26T13:19:34Z",
+      "note": "Underported and GameGPU report Darner’s new native mode at about 40 fps before frame generation on an RTX 5090 at 4K. VGTimes and Wccftech covered VIPT’s path tracing."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-25T13:19:49Z",
-      "lastOK": "2026-12-25T13:19:49Z",
-      "note": "AnyPS5’s GTA VI discussion has a new fix proposal but no result newer than about 5 fps. KytyPS5 and shadPS4 report nothing new for GTA VI."
+      "checked": "2026-12-26T13:19:34Z",
+      "lastOK": "2026-12-26T13:19:34Z",
+      "note": "A SharpEmu user reported GTA VI rendering in game on 21 December at about 1 fps. AnyPS5 and KytyPS5 report nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-25T13:19:49Z",
-      "lastOK": "2026-12-25T13:19:49Z",
-      "note": "MalwareTips found pages still posing as VODKA’s source after it ended. Repositories offering VODKA continuations and GitHub copies of Hustler were skipped."
+      "checked": "2026-12-26T13:19:34Z",
+      "lastOK": "2026-12-26T13:19:34Z",
+      "note": "Lookalike VODKA repositories offering builds or chat groups appeared and were skipped. No new security vendor report."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-25T13:19:49Z",
-      "lastOK": "2026-12-25T13:19:49Z",
+      "checked": "2026-12-26T13:19:34Z",
+      "lastOK": "2026-12-26T13:19:34Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },
