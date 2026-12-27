@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-26T13:19:34Z",
-  "lastSuccessful": "2026-12-26T13:19:34Z",
+  "lastAttempt": "2026-12-27T13:17:56Z",
+  "lastSuccessful": "2026-12-27T13:17:56Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-26T13:19:34Z",
-      "lastOK": "2026-12-26T13:19:34Z",
-      "note": "Rockstar and Take-Two have not announced a PC version, and coverage on 25 and 26 December repeats earlier reports without confirmation."
+      "checked": "2026-12-27T13:17:56Z",
+      "lastOK": "2026-12-27T13:17:56Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 26 and 27 December repeats the early 2027 report without confirmation."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-26T13:19:34Z",
-      "lastOK": "2026-12-26T13:19:34Z",
-      "note": "The probe read every tracked repository, and no availability changed. Five projects pushed new commits. Tequila 0.7.1 adds an experimental native mode and ROCKSTCHE 1.36 fixes shadows, neither with new measurements; Clancy, AnyPS5 and Vodka Legacy changed nothing a reader would see."
+      "checked": "2026-12-27T13:17:56Z",
+      "lastOK": "2026-12-27T13:17:56Z",
+      "note": "The probe read every tracked repository, and no availability changed. Eight projects pushed new commits. Tequila’s 0.7.0 notes measure its native renderer at 42.1 fps against 30.0 classic, which the last check missed; Tequila 0.7.2 and ROCKSTCHE 1.36.4 are fix releases, and the other READMEs changed nothing a reader would see."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-26T13:19:34Z",
-      "lastOK": "2026-12-26T13:19:34Z",
-      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Added Vesper, which publishes its own benchmark, VIPT, covered by VGTimes and Wccftech, and SharpEmu, a PS5 emulator with a user’s in-game GTA VI report. Skipped repositories offering VODKA continuations or copies, Larp More Better 0.9.0, which publishes no measurements, small forks, launchers, mods and lookalike repositories."
+      "checked": "2026-12-27T13:17:56Z",
+      "lastOK": "2026-12-27T13:17:56Z",
+      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Added VIctory Bogdy, blocked on GitHub under the 15 December notice and covered by VGTimes for its first NVIDIA version. Skipped KytyPlus, which reports no GTA VI result, repositories offering VODKA copies or continuations, a lookalike using PengVIn’s name, small forks, launchers, mods and PS5 console tools."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-26T13:19:34Z",
-      "lastOK": "2026-12-26T13:19:34Z",
+      "checked": "2026-12-27T13:17:56Z",
+      "lastOK": "2026-12-27T13:17:56Z",
       "note": "GitHub has published no notices dated after 22 December. Take-Two’s latest is the 22 December notice against VODKA."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-26T13:19:34Z",
-      "lastOK": "2026-12-26T13:19:34Z",
-      "note": "Underported and GameGPU report Darner’s new native mode at about 40 fps before frame generation on an RTX 5090 at 4K. VGTimes and Wccftech covered VIPT’s path tracing."
+      "checked": "2026-12-27T13:17:56Z",
+      "lastOK": "2026-12-27T13:17:56Z",
+      "note": "VGTimes covered VIctory Bogdy’s launcher 2.7.0, and HotHardware and others covered VIPT. Roundups repeat VODKA’s end and the lack of an official PC version."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-26T13:19:34Z",
-      "lastOK": "2026-12-26T13:19:34Z",
-      "note": "A SharpEmu user reported GTA VI rendering in game on 21 December at about 1 fps. AnyPS5 and KytyPS5 report nothing new for GTA VI."
+      "checked": "2026-12-27T13:17:56Z",
+      "lastOK": "2026-12-27T13:17:56Z",
+      "note": "AnyPS5’s open-world tracking issue has new fixes but no new GTA VI result. KytyPS5, shadPS4 and SharpEmu report nothing new for GTA VI."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-26T13:19:34Z",
-      "lastOK": "2026-12-26T13:19:34Z",
-      "note": "Lookalike VODKA repositories offering builds or chat groups appeared and were skipped. No new security vendor report."
+      "checked": "2026-12-27T13:17:56Z",
+      "lastOK": "2026-12-27T13:17:56Z",
+      "note": "New lookalike repositories using VODKA’s and PengVIn’s names appeared and were skipped. No new security vendor report."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-26T13:19:34Z",
-      "lastOK": "2026-12-26T13:19:34Z",
+      "checked": "2026-12-27T13:17:56Z",
+      "lastOK": "2026-12-27T13:17:56Z",
       "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
     }
   },

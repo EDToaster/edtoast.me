@@ -1825,5 +1825,34 @@
       "vgtimes-vipt",
       "wccftech-vipt"
     ]
+  },
+  {
+    "id": "tequila-native-renderer",
+    "date": "2026-12-26",
+    "firstSeen": "2026-12-27T13:17:56Z",
+    "kind": "port",
+    "title": "Tequila measures a native renderer at 42 fps",
+    "summary": "Tequila 0.7.0 adds an experimental native renderer, off by default, and measures 42.1 fps against 30.0 for its classic version over about 35 minutes of city laps on an RTX 4080 SUPER at 3440x1440.",
+    "projects": [
+      "tequila"
+    ],
+    "sources": [
+      "repo-tequila"
+    ]
+  },
+  {
+    "id": "victory-bogdy-added",
+    "date": "2026-12-27",
+    "firstSeen": "2026-12-27T13:17:56Z",
+    "kind": "port",
+    "title": "VIctory Bogdy added",
+    "summary": "VIctory Bogdy, a VIctory-based layer blocked on GitHub under Take-Two’s 15 December notice, continues outside GitHub. VGTimes reports its first NVIDIA version on 26 December and an average of 31 fps across 147 testers in its community tracker.",
+    "projects": [
+      "victory-bogdy"
+    ],
+    "sources": [
+      "vgtimes-victory-bogdy",
+      "dmca-dec15"
+    ]
   }
 ]

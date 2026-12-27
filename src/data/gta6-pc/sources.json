@@ -1183,5 +1183,18 @@
     "label": "GameGPU on Darner at 4K on an RTX 5090",
     "kind": "press",
     "published": "2026-12-25"
+  },
+  "repo-victory-bogdy": {
+    "url": "https://github.com/ByBogdy/victory-bogdy",
+    "publisher": "GitHub",
+    "label": "VIctory Bogdy repository",
+    "kind": "repo"
+  },
+  "vgtimes-victory-bogdy": {
+    "url": "https://vgtimes.com/gaming-news/178759-gta-6-unofficial-pc-port-adds-nvidia-support-in-launcher-2.7.0.html",
+    "publisher": "VGTimes",
+    "label": "VGTimes on VIctory Bogdy’s first NVIDIA version",
+    "kind": "press",
+    "published": "2026-12-26"
   }
 }
