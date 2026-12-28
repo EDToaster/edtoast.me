@@ -1336,5 +1336,41 @@
     "publisher": "Buses.app",
     "label": "Commercial Drive escalator notice",
     "authority": false
+  },
+  "bsp-august-2026-report": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/BSP_Monthly_Status_Report_August_2026.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "August construction and spending report",
+    "authority": true
+  },
+  "bsp-september-2026-report": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/BSP_Monthly_Status_Report_September_2026.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "September construction and spending report",
+    "authority": true
+  },
+  "bsp-october-2026-report": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/BSP_Monthly-Status-Report_October_2026.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "October construction and spending report",
+    "authority": true
+  },
+  "sls-august-2026-report": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS_Monthly-Status-Report_August_2026.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "August construction and spending report",
+    "authority": true
+  },
+  "sls-september-2026-report": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS_Monthly-Status-Report_September_2026.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "September construction and spending report",
+    "authority": true
+  },
+  "sperling-lake-city-dec28-notice": {
+    "url": "https://buses.app/ca/vancouver/service-updates/millennium-line-track-maintenance-mon-dec-28-from-930-pm-until-end-of-service-trains-will-single-track-in-both-directions-between-sperling-and-lake-city-stations-platform-2-will-be-closed-please-board-trains-from-platform-1-at-both-stations",
+    "publisher": "Buses.app",
+    "label": "December 28 platform changes",
+    "authority": false
   }
 }

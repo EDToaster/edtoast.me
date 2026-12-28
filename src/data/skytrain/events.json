@@ -6148,5 +6148,479 @@
       "tl-current-alerts",
       "commercial-north-down-dec29"
     ]
+  },
+  {
+    "id": "arbutus-tail-tunnels-and-crossover-aug2026",
+    "published": "2026-12-16",
+    "effective": "2026-08",
+    "firstSeen": "2026-12-28T12:09:41.552Z",
+    "title": "Tunnel structures finished west of Arbutus",
+    "summary": "By August, workers were laying rails in the completed tail track tunnels beyond Arbutus Station. They also finished the crossover trackwork that lets trains switch tracks.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "arbutus"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-august-2026-report"
+    ]
+  },
+  {
+    "id": "arbutus-entrance-steel-aug2026",
+    "published": "2026-12-16",
+    "effective": "2026-08",
+    "firstSeen": "2026-12-28T12:09:41.552Z",
+    "title": "Steelwork begins on the Arbutus entrance",
+    "summary": "With the concrete entrance walls finished, workers began putting up the steel frame. They also started building the emergency exit at street level.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "arbutus"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-august-2026-report"
+    ]
+  },
+  {
+    "id": "city-hall-canada-platform-wall-panels-aug2026",
+    "published": "2026-12-16",
+    "effective": "2026-08",
+    "firstSeen": "2026-12-28T12:09:41.552Z",
+    "title": "Crews open up the walls for the Broadway–City Hall transfer",
+    "summary": "Workers began removing wall panels in August to connect the two lines. An October photo shows the opening taking shape beside the southbound Canada Line platform.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium",
+      "canada"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-august-2026-report",
+      "bsp-october-2026-report"
+    ]
+  },
+  {
+    "id": "city-hall-train-control-aug2026",
+    "published": "2026-12-16",
+    "effective": "2026-08",
+    "firstSeen": "2026-12-28T12:09:41.552Z",
+    "title": "Train control equipment installed at Broadway–City Hall",
+    "summary": "Crews finished installing automatic train control equipment for the Millennium Line in August. They also finished waterproofing the roof over the underground station.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-august-2026-report"
+    ]
+  },
+  {
+    "id": "emily-transition-backfill-sept2026",
+    "published": "2026-12-16",
+    "effective": "2026-09",
+    "firstSeen": "2026-12-28T12:09:41.365Z",
+    "title": "Backfill complete where the tracks go underground at Great Northern Way",
+    "summary": "Crews spent August and September filling the excavation around the tunnel entrance. Work continued around the station itself.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "great-northern-way-emily-carr"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-september-2026-report",
+      "bsp-august-2026-report"
+    ]
+  },
+  {
+    "id": "mount-pleasant-oak-train-control-sept2026",
+    "published": "2026-12-16",
+    "effective": "2026-09",
+    "firstSeen": "2026-12-28T12:09:41.365Z",
+    "title": "Train control equipment in place at Mount Pleasant and Oak–VGH",
+    "summary": "Crews finished installing automatic train control equipment at both stations in September. West of Mount Pleasant, they continued fitting brackets and loops along the track.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "mount-pleasant",
+      "oak-vgh"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-september-2026-report"
+    ]
+  },
+  {
+    "id": "oak-vgh-road-deck-removed-sept2026",
+    "published": "2026-12-16",
+    "effective": "2026-09",
+    "firstSeen": "2026-12-28T12:09:41.365Z",
+    "title": "Temporary road deck removed at Oak–VGH",
+    "summary": "Workers finished taking out the deck that carried Broadway traffic over the station excavation. Below street level, they were fitting ceilings above the platform and concourse.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "oak-vgh"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-september-2026-report"
+    ]
+  },
+  {
+    "id": "broadway-tunnel-walkways-sept2026",
+    "published": "2026-12-16",
+    "effective": "2026-09",
+    "firstSeen": "2026-12-28T12:09:41.365Z",
+    "title": "Walkway walls finished in the Broadway Subway tunnels",
+    "summary": "Crews finished the walls along the maintenance walkways in September and began fitting covers. Work on the covers continued in October.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "bsp-september-2026-report",
+      "bsp-october-2026-report"
+    ]
+  },
+  {
+    "id": "emily-permanent-utilities-oct2026",
+    "published": "2026-12-16",
+    "effective": "2026-10",
+    "firstSeen": "2026-12-28T12:07:42.857Z",
+    "title": "Permanent utility work begins at Great Northern Way–Emily Carr",
+    "summary": "Crews started work on permanent utilities in October while installation of the station’s escalators and elevators continued.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "great-northern-way-emily-carr"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-october-2026-report"
+    ]
+  },
+  {
+    "id": "oak-vgh-traction-power-oct2026",
+    "published": "2026-12-16",
+    "effective": null,
+    "firstSeen": "2026-12-28T12:07:42.857Z",
+    "title": "Power switched on at the Oak–VGH substation",
+    "summary": "By October, crews had switched on the substation that will power trains at Oak–VGH. The Mount Pleasant substation already had power.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "oak-vgh",
+      "mount-pleasant"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-october-2026-report",
+      "bsp-september-2026-report"
+    ]
+  },
+  {
+    "id": "south-granville-deck-removed-oct2026",
+    "published": "2026-12-16",
+    "effective": "2026-10",
+    "firstSeen": "2026-12-28T12:07:42.857Z",
+    "title": "South Granville’s temporary road deck comes down",
+    "summary": "Crews removed the last of the deck over South Granville Station in October. They continued waterproofing the roof and filling the excavation above it.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "south-granville"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-october-2026-report"
+    ]
+  },
+  {
+    "id": "south-granville-train-control-oct2026",
+    "published": "2026-12-16",
+    "effective": "2026-10",
+    "firstSeen": "2026-12-28T12:07:42.857Z",
+    "title": "Train control equipment installed at South Granville",
+    "summary": "Work on the automatic train control equipment began in September and finished in October. Crews were still installing the station’s power and communications systems.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "south-granville"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-october-2026-report",
+      "bsp-september-2026-report"
+    ]
+  },
+  {
+    "id": "broadway-spending-oct2026",
+    "published": "2026-12-16",
+    "effective": "2026-10",
+    "firstSeen": "2026-12-28T12:07:42.857Z",
+    "title": "Broadway Subway spending reaches $2.38 billion",
+    "summary": "The project spent $72.3 million in October, up from $24.7 million in September and $24 million in August. The approved budget was $2.954 billion.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "bsp-october-2026-report",
+      "bsp-september-2026-report",
+      "bsp-august-2026-report"
+    ]
+  },
+  {
+    "id": "langley-96-avenue-guideway-beams-aug2026",
+    "published": "2026-12-16",
+    "effective": "2026-08",
+    "firstSeen": "2026-12-28T12:10:09.801Z",
+    "title": "Guideway beam installation begins west of 96 Avenue",
+    "summary": "Workers began placing precast concrete beams west of 96 Avenue in August. The Surrey Sprinter gantry was heading toward Green Timbers Station.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-august-2026-report"
+    ]
+  },
+  {
+    "id": "langley-highway-15-girders-aug2026",
+    "published": "2026-12-16",
+    "effective": null,
+    "firstSeen": "2026-12-28T12:10:09.801Z",
+    "title": "Steel girders span Highway 15",
+    "summary": "An August construction photo shows the steel girders in place over Highway 15. Crews continued installing precast concrete beams east of the crossing.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:bakerview-166-street~hillcrest-184-street"
+    ],
+    "sources": [
+      "sls-august-2026-report"
+    ]
+  },
+  {
+    "id": "langley-guideway-september-70-percent",
+    "published": "2026-12-16",
+    "effective": "2026-09",
+    "firstSeen": "2026-12-28T12:10:09.914Z",
+    "title": "Surrey–Langley guideway reaches 70% in September",
+    "summary": "Four gantries brought the guideway to 70% completion in September. The August report put it just above 60%.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-september-2026-report",
+      "sls-august-2026-report"
+    ]
+  },
+  {
+    "id": "green-timbers-substation-handover-sept2026",
+    "published": "2026-12-16",
+    "effective": "2026-09",
+    "firstSeen": "2026-12-28T12:10:09.914Z",
+    "title": "Systems crew takes over the Green Timbers substation",
+    "summary": "After the electrical work at 96 Avenue finished in September, the systems crew began installing cable trays. Equipment testing was underway in October.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-september-2026-report",
+      "sls-october-2026-report"
+    ]
+  },
+  {
+    "id": "bakerview-track-switch-sept2026",
+    "published": "2026-12-16",
+    "effective": "2026-09",
+    "firstSeen": "2026-12-28T12:10:09.914Z",
+    "title": "Track switch area finished near 166 Street",
+    "summary": "The project’s September photos show the finished switch area near Bakerview–166 Street. A month earlier, crews were still working on the tracks there.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "bakerview-166-street"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-september-2026-report",
+      "sls-august-2026-report"
+    ]
+  },
+  {
+    "id": "langley-lim-rail-preparation-sept2026",
+    "published": "2026-12-16",
+    "effective": "2026-09",
+    "firstSeen": "2026-12-28T12:10:09.914Z",
+    "title": "Crews prepare for linear induction rail near Bakerview–166 Street",
+    "summary": "In September, crews began preparing to install the rail that works with the trains’ motors. By October, workers were marking positions, drilling holes and running pull-out tests along the guideway.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "bakerview-166-street"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-september-2026-report",
+      "sls-october-2026-report"
+    ]
+  },
+  {
+    "id": "langley-spending-september-2026",
+    "published": "2026-12-16",
+    "effective": "2026-09",
+    "firstSeen": "2026-12-28T12:10:09.914Z",
+    "title": "Surrey–Langley spending passes $3 billion",
+    "summary": "Spending on the extension rose from $2.915 billion at the end of August to $3.01 billion at the end of September. The project spent $94.4 million that month.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-september-2026-report",
+      "sls-august-2026-report"
+    ]
+  },
+  {
+    "id": "langley-city-centre-guideway-connection-oct2026",
+    "published": "2026-12-16",
+    "effective": "2026-10",
+    "firstSeen": "2026-12-28T12:07:42.438Z",
+    "title": "Guideway structure reaches Langley City Centre Station",
+    "summary": "Crews finished building the elevated structure that connects to the station in October. Work continued on the tracks nearby.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "langley-city-centre"
+    ],
+    "segments": [
+      "expo:willowbrook~langley-city-centre"
+    ],
+    "sources": [
+      "sls-october-2026-report"
+    ]
+  },
+  {
+    "id": "sperling-lake-city-single-track-dec28",
+    "published": "2026-12-26",
+    "effective": "2026-12-28",
+    "firstSeen": "2026-12-28T12:05:16.275Z",
+    "title": "Use platform 1 at Sperling–Burnaby Lake and Lake City Way on December 28",
+    "summary": "Millennium Line trains will share one track from 9:30 p.m. until the last train. Platform 2 will close at both stations, and trips through Holdom and Lougheed Town Centre could take up to 15 minutes longer.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "holdom",
+      "sperling-burnaby-lake",
+      "lake-city-way",
+      "lougheed-town-centre"
+    ],
+    "segments": [
+      "millennium:sperling-burnaby-lake~lake-city-way"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "sperling-lake-city-dec28-notice",
+      "tl-millennium-alert-mirror"
+    ]
   }
 ]
