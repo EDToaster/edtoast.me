@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-27T13:17:56Z",
-  "lastSuccessful": "2026-12-27T13:17:56Z",
+  "lastAttempt": "2026-12-28T13:20:21Z",
+  "lastSuccessful": "2026-12-28T13:20:21Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-27T13:17:56Z",
-      "lastOK": "2026-12-27T13:17:56Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 26 and 27 December repeats the early 2027 report without confirmation."
+      "checked": "2026-12-28T13:20:21Z",
+      "lastOK": "2026-12-28T13:20:21Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Mod site coverage of unofficial builds is not an official statement."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-27T13:17:56Z",
-      "lastOK": "2026-12-27T13:17:56Z",
-      "note": "The probe read every tracked repository, and no availability changed. Eight projects pushed new commits. Tequila’s 0.7.0 notes measure its native renderer at 42.1 fps against 30.0 classic, which the last check missed; Tequila 0.7.2 and ROCKSTCHE 1.36.4 are fix releases, and the other READMEs changed nothing a reader would see."
+      "checked": "2026-12-28T13:20:21Z",
+      "lastOK": "2026-12-28T13:20:21Z",
+      "note": "The probe read every tracked repository, and no availability changed. Six projects pushed new commits. Tequila v0.8.0 adds early AMD Radeon and Intel Arc support, and ReVIve reports better 1% lows from a dedicated present queue; ReCity, AnyPS5, Vodka Legacy and Clancy made no status change."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-27T13:17:56Z",
-      "lastOK": "2026-12-27T13:17:56Z",
-      "note": "Searched GitHub by stars and recent activity, including forks, and checked trackers as pointers. Added VIctory Bogdy, blocked on GitHub under the 15 December notice and covered by VGTimes for its first NVIDIA version. Skipped KytyPlus, which reports no GTA VI result, repositories offering VODKA copies or continuations, a lookalike using PengVIn’s name, small forks, launchers, mods and PS5 console tools."
+      "checked": "2026-12-28T13:20:21Z",
+      "lastOK": "2026-12-28T13:20:21Z",
+      "note": "Searched GitHub by stars and recent activity and checked trackers and press as pointers. Added Vodka Continued, VODKA’s continuation hosted outside GitHub, from VGTimes and Beebom coverage. Skipped GitHub repositories using its name, a one-click repository that looks fake, VODKA-AMD, which publishes no measurements, larp-more-better, which still publishes none of its own, small forks, mods, launchers and PS5 tools."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-27T13:17:56Z",
-      "lastOK": "2026-12-27T13:17:56Z",
-      "note": "GitHub has published no notices dated after 22 December. Take-Two’s latest is the 22 December notice against VODKA."
+      "checked": "2026-12-28T13:20:21Z",
+      "lastOK": "2026-12-28T13:20:21Z",
+      "note": "GitHub’s DMCA repository has no new Take-Two notice since 22 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-27T13:17:56Z",
-      "lastOK": "2026-12-27T13:17:56Z",
-      "note": "VGTimes covered VIctory Bogdy’s launcher 2.7.0, and HotHardware and others covered VIPT. Roundups repeat VODKA’s end and the lack of an official PC version."
+      "checked": "2026-12-28T13:20:21Z",
+      "lastOK": "2026-12-28T13:20:21Z",
+      "note": "VGTimes covered Vodka Continued 1.1.3 and its benchmarks, Tequila v0.8.0 and Larp More Better’s path tracing, Beebom covered Vodka Continued’s return, and GameGPU covered VODKA-AMD v0.9.4 without new figures."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-27T13:17:56Z",
-      "lastOK": "2026-12-27T13:17:56Z",
-      "note": "AnyPS5’s open-world tracking issue has new fixes but no new GTA VI result. KytyPS5, shadPS4 and SharpEmu report nothing new for GTA VI."
+      "checked": "2026-12-28T13:20:21Z",
+      "lastOK": "2026-12-28T13:20:21Z",
+      "note": "No GTA VI result on sharpemu, AnyPS5, Kyty or shadPS4. AnyPS5’s open-world tracking issue names no title."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-27T13:17:56Z",
-      "lastOK": "2026-12-27T13:17:56Z",
-      "note": "New lookalike repositories using VODKA’s and PengVIn’s names appeared and were skipped. No new security vendor report."
+      "checked": "2026-12-28T13:20:21Z",
+      "lastOK": "2026-12-28T13:20:21Z",
+      "note": "No new press or security vendor report today. The page keeps its warning about fake download pages."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-27T13:17:56Z",
-      "lastOK": "2026-12-27T13:17:56Z",
-      "note": "Looked for reporting and a Microsoft statement on the kit claim. No outlet has confirmed it from its own checking, Microsoft has said nothing, and GitHub has published no notice about kit files."
+      "checked": "2026-12-28T13:20:21Z",
+      "lastOK": "2026-12-28T13:20:21Z",
+      "note": "No new confirmation or denial of the Xbox development kit leak claim."
     }
   },
   "gaps": [

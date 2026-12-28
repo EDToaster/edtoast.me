@@ -1196,5 +1196,19 @@
     "label": "VGTimes on VIctory Bogdy’s first NVIDIA version",
     "kind": "press",
     "published": "2026-12-26"
+  },
+  "vgtimes-vodka-continued-113": {
+    "url": "https://vgtimes.com/gaming-news/178901-gta-6-unofficial-pc-port-vodka-continued-113-released-native-renderer-fixes-and-new-benchmarks.html",
+    "publisher": "VGTimes",
+    "label": "Vodka Continued 1.1.3 released with native renderer fixes and new benchmarks",
+    "kind": "press",
+    "published": "2026-12-28"
+  },
+  "beebom-vodka-continued": {
+    "url": "https://beebom.com/unofficial-gta-6-vodka-continued-pc-port-returns/",
+    "publisher": "Beebom",
+    "label": "Unofficial GTA 6 PC port returns as Vodka Continued",
+    "kind": "press",
+    "published": "2026-12-28"
   }
 }

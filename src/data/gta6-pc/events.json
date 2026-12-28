@@ -1854,5 +1854,35 @@
       "vgtimes-victory-bogdy",
       "dmca-dec15"
     ]
+  },
+  {
+    "id": "vodka-continued-added",
+    "date": "2026-12-28",
+    "firstSeen": "2026-12-28T13:20:21Z",
+    "kind": "port",
+    "title": "Vodka Continued added",
+    "summary": "Vodka Continued, ClemEsBot1’s continuation of VODKA hosted outside GitHub, released 1.1.3 on 27 December. VGTimes reports the developer’s test at 55 fps average at 1440p on an RTX 4070 SUPER with video memory capped at 8 GB.",
+    "projects": [
+      "vodka-continued",
+      "vodka"
+    ],
+    "sources": [
+      "vgtimes-vodka-continued-113",
+      "beebom-vodka-continued"
+    ]
+  },
+  {
+    "id": "tequila-amd-intel",
+    "date": "2026-12-28",
+    "firstSeen": "2026-12-28T13:20:21Z",
+    "kind": "port",
+    "title": "Tequila opens up to AMD and Intel cards",
+    "summary": "Tequila v0.8.0 adds early support for AMD Radeon and Intel Arc cards, which it had dropped in v0.5.2, and says it does not work on every card yet.",
+    "projects": [
+      "tequila"
+    ],
+    "sources": [
+      "repo-tequila"
+    ]
   }
 ]

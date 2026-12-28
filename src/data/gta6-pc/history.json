@@ -440,5 +440,17 @@
     "offline": 41,
     "sources": [],
     "note": "Added VIctory Bogdy, blocked on GitHub and continuing elsewhere. Tequila’s native renderer measures 42.1 fps against 30.0 classic. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-28",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 55,
+    "tracked": 83,
+    "active": 42,
+    "offline": 41,
+    "sources": [],
+    "note": "Added Vodka Continued, VODKA’s continuation outside GitHub, at 55 fps by its developer’s test. Tequila v0.8.0 adds early AMD and Intel support. Headline unchanged at 67 fps and stage 5."
   }
 ]
