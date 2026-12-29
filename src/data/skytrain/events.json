@@ -6622,5 +6622,53 @@
       "sperling-lake-city-dec28-notice",
       "tl-millennium-alert-mirror"
     ]
+  },
+  {
+    "id": "surrey-guideway-landscape-design-rfp",
+    "published": "2026-09-25",
+    "effective": "2026-09-25",
+    "firstSeen": "2026-12-29T12:05:14.173Z",
+    "title": "Surrey seeks landscape designs for 14 km of the Expo Line extension",
+    "summary": "Surrey asked for plans for the boulevards and medians beneath and beside the guideway from King George Station to 196 Street. The city excluded the station sites from the contract.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [
+      "expo:king-george~green-timbers",
+      "expo:green-timbers~152-street",
+      "expo:152-street~fleetwood",
+      "expo:fleetwood~bakerview-166-street",
+      "expo:bakerview-166-street~hillcrest-184-street",
+      "expo:hillcrest-184-street~clayton",
+      "expo:clayton~willowbrook"
+    ],
+    "sources": [
+      "surrey-guideway-landscape-rfp"
+    ]
+  },
+  {
+    "id": "granville-dunsmuir-elevator-dec28",
+    "published": "2026-12-28",
+    "effective": "2026-12-28",
+    "firstSeen": "2026-12-29T12:05:08.938Z",
+    "title": "Elevator outage at Granville’s Dunsmuir Street entrance",
+    "summary": "TransLink reported that the elevator went out of service at 1:37 p.m. on December 28. It connects the entrance to the concourse and westbound Expo Line platform 1.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "granville"
+    ],
+    "segments": [],
+    "sources": [
+      "granville-dunsmuir-lift-dec28"
+    ]
   }
 ]

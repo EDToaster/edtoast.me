@@ -655,5 +655,17 @@
     ],
     "firstSeen": "2026-12-24T12:06:35.384Z",
     "reason": "TransLink’s December 24 Commercial–Broadway notice says 8 a.m. to 4 p.m. for the north ticket hall elevator to platform 5. The same alert’s effective window shows 9 a.m. to 5 p.m. Confirm the local hours before adding them to the timeline."
+  },
+  {
+    "id": "surrey-guideway-landscape-award-date",
+    "projects": [
+      "langley"
+    ],
+    "sources": [
+      "surrey-guideway-landscape-award",
+      "surrey-guideway-landscape-rfp"
+    ],
+    "firstSeen": "2026-12-29T12:05:14.173Z",
+    "reason": "Surrey lists PWL Partnership Landscape Architects Inc. as the winner of contract 1220-030-2026-057. The tender opened September 25 and the page was revised December 17. Check a dated award notice before placing the award on the timeline."
   }
 ]

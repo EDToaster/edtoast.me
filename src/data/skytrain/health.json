@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-28T12:11:57.477Z",
+  "lastAttempt": "2026-12-29T12:08:45.857Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": false,
-      "checked": "2026-12-28T12:11:57.477Z",
+      "checked": "2026-12-29T12:08:45.857Z",
       "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "The current download matches the December 24 archive. The importer still stops because feed_info.txt is missing. The file is unchanged since both service periods were checked against the map."
+      "note": "The current feed matches the December 24 archive byte for byte. Both lack feed_info.txt, so the importer stopped. The map keeps its last verified routes."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-28T12:11:57.477Z",
-      "lastOK": "2026-12-28T12:11:57.477Z",
-      "note": "Read the newsroom, The Buzzer, board and Mayors’ Council material, holiday schedules and alerts. TransLink confirms platform 1 for both directions at Sperling–Burnaby Lake and Lake City Way from 9:30 p.m. December 28."
+      "checked": "2026-12-29T12:08:45.857Z",
+      "lastOK": "2026-12-29T12:08:45.857Z",
+      "note": "Checked the newsroom, The Buzzer, board and Mayors’ Council material, schedules and alerts. The archived Granville elevator alert gives a start time but no return time."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-28T12:11:57.477Z",
-      "lastOK": "2026-12-28T12:11:57.477Z",
-      "note": "Read current work, the notice and traffic archives and the August to October reports published December 16. Checked station work against earlier notices and the July report."
+      "checked": "2026-12-29T12:08:45.857Z",
+      "lastOK": "2026-12-29T12:08:45.857Z",
+      "note": "Read current work, the construction archive and traffic notices. The December 22 updates at Great Northern Way–Emily Carr and Broadway–City Hall are already on the timeline."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-28T12:11:57.477Z",
-      "lastOK": "2026-12-28T12:11:57.477Z",
-      "note": "Checked notices, archives, maps and gantry counts. The August to October reports were published December 16. The September report dates the Green Timbers substation handover."
+      "checked": "2026-12-29T12:08:45.857Z",
+      "lastOK": "2026-12-29T12:08:45.857Z",
+      "note": "Checked the notice archive, weekly advisories, station locations and guideway progress. The December 28 Highway 10 report repeats the January 10 to 15 lane restrictions announced December 18."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-28T12:11:57.477Z",
-      "lastOK": "2026-12-28T12:11:57.477Z",
-      "note": "Reviewed ministry releases for Broadway, Surrey–Langley, the Dave Barrett Extension, UBC and Newton. No new funding decision or start of passenger service surfaced."
+      "checked": "2026-12-29T12:08:45.857Z",
+      "lastOK": "2026-12-29T12:08:45.857Z",
+      "note": "Reviewed provincial releases on Broadway, the Dave Barrett Extension, UBC and Newton. No new construction funding or passenger opening surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-28T12:11:57.477Z",
-      "lastOK": "2026-12-28T12:11:57.477Z",
-      "note": "Checked the November 9 vote, corporate reports and financial plan. Council’s direction to pursue a Newton extension still has no identified construction funding."
+      "checked": "2026-12-29T12:08:45.857Z",
+      "lastOK": "2026-12-29T12:08:45.857Z",
+      "note": "Read council minutes, corporate reports, the financial plan and the guideway landscaping tender. Surrey lists PWL as the winner but gives no award date. The Newton motion still lacks construction funding."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-28T12:11:57.477Z",
-      "lastOK": "2026-12-28T12:11:57.477Z",
-      "note": "Checked the annual report, city news and December 8 and 15 meeting agendas. The city reports work on a business plan. No passenger branch approval surfaced."
+      "checked": "2026-12-29T12:08:45.857Z",
+      "lastOK": "2026-12-29T12:08:45.857Z",
+      "note": "Checked the annual report, city news and December 8 and 15 agendas. The city reports work on a business plan for a SkyTrain extension. No approval for a passenger branch surfaced."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-28T12:11:57.477Z",
-      "lastOK": "2026-12-28T12:11:57.477Z",
-      "note": "Read UBC and TransLink project information, Vancouver council material and the Cambie Corridor Plan. No new construction funding or infill station decision surfaced."
+      "checked": "2026-12-29T12:08:45.857Z",
+      "lastOK": "2026-12-29T12:08:45.857Z",
+      "note": "Reviewed UBC and TransLink project pages, Vancouver council material and the Cambie Corridor Plan. No new decision on extension funding or an infill station surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-28T12:11:57.477Z",
-      "lastOK": "2026-12-28T12:11:57.477Z",
-      "note": "Reviewed the Burrard Inlet studies, North Shore Connects, North Vancouver city minutes and the district’s December 14 agenda. No decision selecting SkyTrain surfaced."
+      "checked": "2026-12-29T12:08:45.857Z",
+      "lastOK": "2026-12-29T12:08:45.857Z",
+      "note": "Checked Vancouver’s crossing study, North Shore Connects, city minutes and the district’s December 14 agenda. No decision choosing SkyTrain surfaced."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-28T12:11:57.477Z",
+      "checked": "2026-12-29T12:08:45.857Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index returned 404. Checked its transportation section and reporting from CBC, CityNews and Langley Advance Times. The December 27 bulletin repeats the King George escalator report already under review."
+      "note": "Daily Hive’s Mapped index returned 404. Read its transportation coverage and reports from CityNews, the Aldergrove Star and Langley Insiders. The Highway 10 report matches the project office advisory."
     }
   },
   "gaps": [

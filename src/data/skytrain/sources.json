@@ -1372,5 +1372,23 @@
     "publisher": "Buses.app",
     "label": "December 28 platform changes",
     "authority": false
+  },
+  "granville-dunsmuir-lift-dec28": {
+    "url": "https://buses.app/ca/vancouver/service-updates/elevator-at-expo-line-granville-station-from-the-dunsmuir-st-entrance-to-the-concourse-and-westbound-platform-1-is-temporarily-out-of-service-beginning-at-137-pm",
+    "publisher": "Buses.app",
+    "label": "TransLink’s Granville elevator alert",
+    "authority": false
+  },
+  "surrey-guideway-landscape-rfp": {
+    "url": "https://www.surrey.ca/sites/default/files/media/tender_docs/RFP-2026-057-Surrey-Langley-SkyTrain-Project-Landscape-Design.pdf",
+    "publisher": "City of Surrey",
+    "label": "Landscape design brief, pages 11 to 15",
+    "authority": true
+  },
+  "surrey-guideway-landscape-award": {
+    "url": "https://www.surrey.ca/business-economy/tenders-rfqs-rfps/surrey-langley-skytrain-project-landscape-design",
+    "publisher": "City of Surrey",
+    "label": "Landscape design contract listing",
+    "authority": true
   }
 }
