@@ -452,5 +452,17 @@
     "offline": 41,
     "sources": [],
     "note": "Added Vodka Continued, VODKA’s continuation outside GitHub, at 55 fps by its developer’s test. Tequila v0.8.0 adds early AMD and Intel support. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-29",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 55,
+    "tracked": 84,
+    "active": 43,
+    "offline": 41,
+    "sources": [],
+    "note": "Added DegurimeDEV’s C recompilation. Vodka Legacy moved onto Vodka Continued, PortWatch dropped Tequila, and a fake Vodka Continued site serves a password stealer. Headline unchanged at 67 fps and stage 5."
   }
 ]

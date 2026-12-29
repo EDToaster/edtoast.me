@@ -1,57 +1,57 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-28T13:20:21Z",
-  "lastSuccessful": "2026-12-28T13:20:21Z",
+  "lastAttempt": "2026-12-29T13:19:44Z",
+  "lastSuccessful": "2026-12-29T13:19:44Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-28T13:20:21Z",
-      "lastOK": "2026-12-28T13:20:21Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. Mod site coverage of unofficial builds is not an official statement."
+      "checked": "2026-12-29T13:19:44Z",
+      "lastOK": "2026-12-29T13:19:44Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 28 and 29 December repeats the early 2027 report, and a Nexus Mods hub for the game is not an official statement."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-28T13:20:21Z",
-      "lastOK": "2026-12-28T13:20:21Z",
-      "note": "The probe read every tracked repository, and no availability changed. Six projects pushed new commits. Tequila v0.8.0 adds early AMD Radeon and Intel Arc support, and ReVIve reports better 1% lows from a dedicated present queue; ReCity, AnyPS5, Vodka Legacy and Clancy made no status change."
+      "checked": "2026-12-29T13:19:44Z",
+      "lastOK": "2026-12-29T13:19:44Z",
+      "note": "The probe read every tracked repository, and no availability changed. Seven projects pushed new commits. Vodka Legacy v0.10.0 moves onto Vodka Continued and measures 21.6 fps on its Tesla V100, ReCity shipped a new release, Tequila released v0.8.2 without new figures, and SharpEmu’s maintainers said they are not working on GTA VI; AnyPS5, Project ReCity’s README and Clancy made no status change."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-28T13:20:21Z",
-      "lastOK": "2026-12-28T13:20:21Z",
-      "note": "Searched GitHub by stars and recent activity and checked trackers and press as pointers. Added Vodka Continued, VODKA’s continuation hosted outside GitHub, from VGTimes and Beebom coverage. Skipped GitHub repositories using its name, a one-click repository that looks fake, VODKA-AMD, which publishes no measurements, larp-more-better, which still publishes none of its own, small forks, mods, launchers and PS5 tools."
+      "checked": "2026-12-29T13:19:44Z",
+      "lastOK": "2026-12-29T13:19:44Z",
+      "note": "Searched GitHub by stars and recent activity and checked trackers and press as pointers. Added DegurimeDEV’s C recompilation from Notebookcheck and Tom’s Hardware France coverage. Skipped one-click and installer repositories that look fake, copies using Vodka Continued’s name, small forks, launchers, mods and PS5 tools."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-28T13:20:21Z",
-      "lastOK": "2026-12-28T13:20:21Z",
-      "note": "GitHub’s DMCA repository has no new Take-Two notice since 22 December."
+      "checked": "2026-12-29T13:19:44Z",
+      "lastOK": "2026-12-29T13:19:44Z",
+      "note": "GitHub’s DMCA repository has no new Take-Two notice since 22 December; the notices of 28 December concern other software."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-28T13:20:21Z",
-      "lastOK": "2026-12-28T13:20:21Z",
-      "note": "VGTimes covered Vodka Continued 1.1.3 and its benchmarks, Tequila v0.8.0 and Larp More Better’s path tracing, Beebom covered Vodka Continued’s return, and GameGPU covered VODKA-AMD v0.9.4 without new figures."
+      "checked": "2026-12-29T13:19:44Z",
+      "lastOK": "2026-12-29T13:19:44Z",
+      "note": "VGTimes covered H4NK’s 8 GB test and PortWatch dropping Tequila, Game-planets reported a 79 fps screenshot from CNF, and Notebookcheck and Tom’s Hardware France covered DegurimeDEV’s recompilation claim."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-28T13:20:21Z",
-      "lastOK": "2026-12-28T13:20:21Z",
-      "note": "No GTA VI result on sharpemu, AnyPS5, Kyty or shadPS4. AnyPS5’s open-world tracking issue names no title."
+      "checked": "2026-12-29T13:19:44Z",
+      "lastOK": "2026-12-29T13:19:44Z",
+      "note": "No GTA VI result on AnyPS5, Kyty or shadPS4. SharpEmu’s maintainers said on 28 December they are not working on the game."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-28T13:20:21Z",
-      "lastOK": "2026-12-28T13:20:21Z",
-      "note": "No new press or security vendor report today. The page keeps its warning about fake download pages."
+      "checked": "2026-12-29T13:19:44Z",
+      "lastOK": "2026-12-29T13:19:44Z",
+      "note": "MalwareTips and TalkEsport report Vodka Continued’s warning about a lookalike site with a password stealer. A SharpEmu contributor flagged a scam comment posing as a fix."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-28T13:20:21Z",
-      "lastOK": "2026-12-28T13:20:21Z",
-      "note": "No new confirmation or denial of the Xbox development kit leak claim."
+      "checked": "2026-12-29T13:19:44Z",
+      "lastOK": "2026-12-29T13:19:44Z",
+      "note": "No new confirmation or denial of the Xbox development kit leak claim. Coverage of a debunked GTA Online datamine mentions the public GDK only."
     }
   },
   "gaps": [

@@ -1210,5 +1210,54 @@
     "label": "Unofficial GTA 6 PC port returns as Vodka Continued",
     "kind": "press",
     "published": "2026-12-28"
+  },
+  "notebookcheck-degurime": {
+    "url": "https://www.notebookcheck.net/GTA-VI-has-reportedly-been-recompiled-into-C-for-a-native-PC-port-but-theres-a-graphics-centric-catch.1490360.0.html",
+    "publisher": "Notebookcheck",
+    "label": "GTA VI reportedly recompiled into C, with graphics still on a translation layer",
+    "kind": "press",
+    "published": "2026-12-28"
+  },
+  "tomshardware-fr-degurime": {
+    "url": "https://www.tomshardware.fr/gta-6-sur-pc-un-developpeur-dit-avoir-recompile-tout-le-code-du-jeu-en-c/",
+    "publisher": "Tom’s Hardware France",
+    "label": "A developer says he recompiled all of GTA 6’s game code into C",
+    "kind": "press",
+    "published": "2026-12-29"
+  },
+  "vgtimes-h4nk-8gb": {
+    "url": "https://vgtimes.com/gaming-news/178971-best-gta-6-unofficial-pc-ports-for-8gb-gpus-tequila-081-tops-h4nks-test-at-43-fps.html",
+    "publisher": "VGTimes",
+    "label": "H4NK’s test of eight unofficial ports on an 8 GB card",
+    "kind": "press",
+    "published": "2026-12-29"
+  },
+  "vgtimes-tequila-portwatch": {
+    "url": "https://vgtimes.com/gaming-news/178985-tequila-removed-from-portwatch-rankings-after-developer-admits-10000-in-fees.html",
+    "publisher": "VGTimes",
+    "label": "PortWatch retires Tequila after a crypto token controversy",
+    "kind": "press",
+    "published": "2026-12-29"
+  },
+  "gameplanets-cnf-79": {
+    "url": "https://www.game-planets.com/news/single/larp-cnf-unofficial-pc-port-of-gta-vi-reaches-79-fps-in-full-hd-with-video-memory-limited-to-6-gb",
+    "publisher": "Game-planets",
+    "label": "CNF’s new LARP build at 79 fps in Full HD with 6 GB of video memory",
+    "kind": "press",
+    "published": "2026-12-29"
+  },
+  "malwaretips-fake-vodka-continued": {
+    "url": "https://malwaretips.com/blogs/vodka-continued-gta-6-pc-password-stealer-site-steps/",
+    "publisher": "MalwareTips",
+    "label": "MalwareTips on a fake Vodka Continued site with a password stealer",
+    "kind": "press",
+    "published": "2026-12-28"
+  },
+  "talkesport-fake-vodka-continued": {
+    "url": "https://www.talkesport.com/gta-6/vodka-continued-gta-6-pc-port-fake-password-stealer/",
+    "publisher": "TalkEsport",
+    "label": "Vodka Continued’s makers warn a fake version steals passwords",
+    "kind": "press",
+    "published": "2026-12-29"
   }
 }

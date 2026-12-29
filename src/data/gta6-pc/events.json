@@ -1884,5 +1884,64 @@
     "sources": [
       "repo-tequila"
     ]
+  },
+  {
+    "id": "degurime-c-added",
+    "date": "2026-12-29",
+    "firstSeen": "2026-12-29T13:19:44Z",
+    "kind": "port",
+    "title": "DegurimeDEV’s C recompilation added",
+    "summary": "DegurimeDEV says he has recompiled all of GTA VI’s game code into C and that it runs as a Windows program, with every graphics function still on a translation layer. Notebookcheck and Tom’s Hardware France report the claim; nothing has been released.",
+    "projects": [
+      "degurime-c"
+    ],
+    "sources": [
+      "notebookcheck-degurime",
+      "tomshardware-fr-degurime"
+    ]
+  },
+  {
+    "id": "vodka-legacy-continued",
+    "date": "2026-12-29",
+    "firstSeen": "2026-12-29T13:19:44Z",
+    "kind": "port",
+    "title": "Vodka Legacy moves onto Vodka Continued",
+    "summary": "Vodka Legacy v0.10.0 builds its support for older graphics cards on Vodka Continued 1.1.3 instead of VODKA 0.9.2 and measures 21.6 fps at 1080p on its developer’s Tesla V100.",
+    "projects": [
+      "vodka-legacy",
+      "vodka-continued"
+    ],
+    "sources": [
+      "repo-vodka-legacy"
+    ]
+  },
+  {
+    "id": "tequila-portwatch-retired",
+    "date": "2026-12-28",
+    "firstSeen": "2026-12-29T13:19:44Z",
+    "kind": "port",
+    "title": "PortWatch drops Tequila",
+    "summary": "PortWatch marked Tequila permanently retired from its rankings after its developer said he took about $10,000 in fees from a crypto token launched in its name. He says development continues.",
+    "projects": [
+      "tequila"
+    ],
+    "sources": [
+      "vgtimes-tequila-portwatch"
+    ]
+  },
+  {
+    "id": "fake-vodka-continued-site",
+    "date": "2026-12-28",
+    "firstSeen": "2026-12-29T13:19:44Z",
+    "kind": "safety",
+    "title": "Fake Vodka Continued site serves a password stealer",
+    "summary": "Vodka Continued’s makers warn that a lookalike website registered in its name on 25 December hands out a password stealer. MalwareTips and TalkEsport report the warning; neither tested the file.",
+    "projects": [
+      "vodka-continued"
+    ],
+    "sources": [
+      "malwaretips-fake-vodka-continued",
+      "talkesport-fake-vodka-continued"
+    ]
   }
 ]
