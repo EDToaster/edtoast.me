@@ -1259,5 +1259,25 @@
     "label": "Vodka Continued’s makers warn a fake version steals passwords",
     "kind": "press",
     "published": "2026-12-29"
+  },
+  "repo-suspect": {
+    "url": "https://github.com/DKSus17/Suspect",
+    "publisher": "GitHub",
+    "label": "Suspect repository",
+    "kind": "repo"
+  },
+  "vgtimes-enginehook": {
+    "url": "https://vgtimes.com/gaming-news/179067-enginehook-runs-gta-vi-at-60-fps-on-pc-without-frame-generation.html",
+    "publisher": "VGTimes",
+    "label": "Players report EngineHook at 60 fps without frame generation",
+    "kind": "press",
+    "published": "2026-12-30"
+  },
+  "gta6pc-vodka-continued-114": {
+    "url": "https://gta6pc.buzz/blog/gta-6-pc-port-vodka-continued-1-1-4-stable-native-default-december-30/",
+    "publisher": "GTA6 PC",
+    "label": "Vodka Continued 1.1.4 makes its native renderer the default",
+    "kind": "press",
+    "published": "2026-12-30"
   }
 }

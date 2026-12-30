@@ -464,5 +464,17 @@
     "offline": 41,
     "sources": [],
     "note": "Added DegurimeDEV’s C recompilation. Vodka Legacy moved onto Vodka Continued, PortWatch dropped Tequila, and a fake Vodka Continued site serves a password stealer. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-30",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 55,
+    "tracked": 86,
+    "active": 45,
+    "offline": 41,
+    "sources": [],
+    "note": "Added Suspect and EngineHook. Clancy v3.0 measures about 45 fps on its new Native engine, ROCKSTCHE 1.37.0 runs on NVIDIA cards, and Vodka Continued 1.1.4 makes its native renderer the default. Headline unchanged at 67 fps and stage 5."
   }
 ]

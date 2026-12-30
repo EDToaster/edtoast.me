@@ -1943,5 +1943,75 @@
       "malwaretips-fake-vodka-continued",
       "talkesport-fake-vodka-continued"
     ]
+  },
+  {
+    "id": "suspect-added",
+    "date": "2026-12-30",
+    "firstSeen": "2026-12-30T13:19:14Z",
+    "kind": "port",
+    "title": "Suspect added",
+    "summary": "Suspect, formerly VIctory Suspect, pairs its own NVIDIA engine with a modified Darner Native for all three card makers and measures 20.5 fps at 4K with DLSS Quality on an RTX 3070.",
+    "projects": [
+      "suspect"
+    ],
+    "sources": [
+      "repo-suspect"
+    ]
+  },
+  {
+    "id": "enginehook-added",
+    "date": "2026-12-30",
+    "firstSeen": "2026-12-30T13:19:14Z",
+    "kind": "port",
+    "title": "EngineHook added",
+    "summary": "VGTimes reports players running EngineHook at 60 fps without frame generation on a Radeon RX 9070 XT, with missing HDR and less accurate shading than PengVIn. Its original developer has reportedly stopped work.",
+    "projects": [
+      "enginehook"
+    ],
+    "sources": [
+      "vgtimes-enginehook"
+    ]
+  },
+  {
+    "id": "clancy-native-engine",
+    "date": "2026-12-28",
+    "firstSeen": "2026-12-30T13:19:14Z",
+    "kind": "port",
+    "title": "Clancy switches to a Native engine",
+    "summary": "Clancy v3.0.0 makes a Native engine the default and measures about 45 fps at 1440p with FSR Quality on an RX 7800 XT, against about 40 before.",
+    "projects": [
+      "clancy"
+    ],
+    "sources": [
+      "repo-clancy"
+    ]
+  },
+  {
+    "id": "rockstche-nvidia",
+    "date": "2026-12-30",
+    "firstSeen": "2026-12-30T13:19:14Z",
+    "kind": "port",
+    "title": "ROCKSTCHE runs on NVIDIA cards",
+    "summary": "ROCKSTCHE 1.37.0 brings one engine for AMD and NVIDIA cards, confirmed on an RTX 3060, and measures about 34 fps at 4K on an RX 7800 XT, against 28 to 30 before.",
+    "projects": [
+      "rockstche"
+    ],
+    "sources": [
+      "repo-rockstche"
+    ]
+  },
+  {
+    "id": "vodka-continued-native-default",
+    "date": "2026-12-29",
+    "firstSeen": "2026-12-30T13:19:14Z",
+    "kind": "port",
+    "title": "Vodka Continued makes its native renderer the default",
+    "summary": "Vodka Continued 1.1.4 starts fresh installs on RTX and RX 9000 cards with its native renderer, measured at about 38 fps against 36 at 4K on an RTX 4070 SUPER. Some NVIDIA cards close after 20 to 50 minutes on it.",
+    "projects": [
+      "vodka-continued"
+    ],
+    "sources": [
+      "gta6pc-vodka-continued-114"
+    ]
   }
 ]
