@@ -667,5 +667,30 @@
     ],
     "firstSeen": "2026-12-29T12:05:14.173Z",
     "reason": "Surrey lists PWL Partnership Landscape Architects Inc. as the winner of contract 1220-030-2026-057. The tender opened September 25 and the page was revised December 17. Check a dated award notice before placing the award on the timeline."
+  },
+  {
+    "id": "langley-last-pile-month-oct-nov2026",
+    "projects": [
+      "langley"
+    ],
+    "sources": [
+      "sls-october-2026-report",
+      "sls-november-2026-report"
+    ],
+    "firstSeen": "2026-12-30T12:09:20.905Z",
+    "reason": "Both the October and November reports list the final guideway foundation pile among that month’s highlights on page 10. Confirm the installation month before changing the October entry. Both reports describe the same milestone."
+  },
+  {
+    "id": "broadway-hemlock-photo-station-nov2026",
+    "projects": [
+      "broadway"
+    ],
+    "sources": [
+      "bsp-november-2026-report",
+      "b7",
+      "bsp-south-granville-bypass-pipes-dec4"
+    ],
+    "firstSeen": "2026-12-30T12:09:21.237Z",
+    "reason": "The November report labels the Hemlock Street utility work in figure 5 as Oak–VGH. The October and December notices place the work at South Granville. Confirm the photo location before attaching it to a station."
   }
 ]

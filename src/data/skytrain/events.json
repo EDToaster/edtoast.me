@@ -6670,5 +6670,379 @@
     "sources": [
       "granville-dunsmuir-lift-dec28"
     ]
+  },
+  {
+    "id": "expo-new-westminster-late-trains-jan1",
+    "published": "2026-12-29",
+    "effective": "2027-01-01",
+    "firstSeen": "2026-12-30T12:05:39.676Z",
+    "title": "Two late Expo Line departures to New Westminster on New Year’s Day",
+    "summary": "On January 1, the last train from Production Way–University to New Westminster will leave at 2:31 a.m. instead of 2:28. An extra train will leave Braid at 2:40 a.m. and end at New Westminster.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "production-way-university",
+      "braid",
+      "new-westminster"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "expo-nye-new-westminster-notice",
+      "tl-expo-alert-mirror"
+    ]
+  },
+  {
+    "id": "vancouver-city-centre-up-escalator-dec29",
+    "published": "2026-12-29",
+    "effective": "2026-12-29",
+    "firstSeen": "2026-12-30T12:05:50.040Z",
+    "title": "Up escalator out at Vancouver City Centre",
+    "summary": "TransLink reported an outage on the evening of December 29. The escalator takes Canada Line riders from the platform to the concourse.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "vancouver-city-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "city-centre-escalator-dec29",
+      "tl-canada-alert-mirror"
+    ]
+  },
+  {
+    "id": "production-way-shared-platform-elevator-dec29",
+    "published": "2026-12-29",
+    "effective": "2026-12-29",
+    "firstSeen": "2026-12-30T12:05:39.676Z",
+    "title": "Elevator repairs at Production Way–University",
+    "summary": "TransLink reported the elevator out of service from 8:20 p.m. on December 29. It connects the concourse to the platform shared by Expo and Millennium Line trains.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium"
+    ],
+    "stations": [
+      "production-way-university"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "production-way-lift-dec29",
+      "tl-millennium-alert-mirror",
+      "tl-production-way-transfer"
+    ]
+  },
+  {
+    "id": "rupert-platform-one-lift-dec29",
+    "published": "2026-12-29",
+    "effective": "2026-12-29",
+    "firstSeen": "2026-12-30T12:05:28.858Z",
+    "title": "Rupert’s platform 1 elevator went out of service",
+    "summary": "The December 29 outage began at 2:08 p.m. It affected the elevator from the main entrance to the platform for trains to VCC–Clark.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "rupert"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "rupert-lift-dec29",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "sperling-lake-city-single-track-dec29",
+    "published": "2026-12-29",
+    "effective": "2026-12-29",
+    "firstSeen": "2026-12-30T12:05:28.816Z",
+    "title": "Second night of single tracking at Sperling–Burnaby Lake and Lake City Way",
+    "summary": "For December 29, TransLink directed riders in both directions to platform 1 from 9:30 p.m. until the last train. It warned of delays of up to 15 minutes through Holdom and Lougheed Town Centre.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "holdom",
+      "sperling-burnaby-lake",
+      "lake-city-way",
+      "lougheed-town-centre"
+    ],
+    "segments": [
+      "millennium:sperling-burnaby-lake~lake-city-way"
+    ],
+    "sources": [
+      "sperling-lake-city-dec29-notice",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "city-hall-millennium-elevators-nov2026",
+    "published": "2026-12-29",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-30T12:09:21.237Z",
+    "title": "Elevator installation begins at Broadway–City Hall",
+    "summary": "Crews began fitting elevators for the Millennium Line in November. Work continued on the escalators and the passage to the Canada Line platforms.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-november-2026-report"
+    ]
+  },
+  {
+    "id": "city-hall-masonry-nov2026",
+    "published": "2026-12-29",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-30T12:09:21.237Z",
+    "title": "Masonry walls complete at Broadway–City Hall",
+    "summary": "Workers finished the station’s masonry walls in November. They continued building the walls and roof of the street entrance.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-november-2026-report"
+    ]
+  },
+  {
+    "id": "city-hall-broadway-restoration-nov2026",
+    "published": "2026-12-29",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-30T12:09:21.237Z",
+    "title": "Crews start rebuilding Broadway at City Hall",
+    "summary": "Crews began rebuilding the road and sidewalks on Broadway in November while work continued on Cambie Street. The sidewalk plan called for starting on the north side between Alberta and Yukon.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "broadway-city-hall"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-november-2026-report",
+      "b3"
+    ]
+  },
+  {
+    "id": "mount-pleasant-utilities-nov2026",
+    "published": "2026-12-29",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-30T12:09:21.237Z",
+    "title": "Permanent utilities in place at Mount Pleasant",
+    "summary": "Work on the station’s permanent utilities wrapped up in November. Plumbing and electrical work continued on the roof of the station entrance.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "mount-pleasant"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-november-2026-report"
+    ]
+  },
+  {
+    "id": "oak-vgh-power-equipment-nov2026",
+    "published": "2026-12-29",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-30T12:09:21.237Z",
+    "title": "Oak–VGH’s train power equipment is in place",
+    "summary": "The substation had power by October. In November, workers finished installing the equipment that will supply electricity to trains.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "oak-vgh"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-november-2026-report",
+      "bsp-october-2026-report"
+    ]
+  },
+  {
+    "id": "arbutus-train-control-nov2026",
+    "published": "2026-12-29",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-30T12:09:21.237Z",
+    "title": "Automatic train control equipment installed at Arbutus",
+    "summary": "The train control equipment was in place by the end of November. Crews were still pulling cables and fitting out the station’s power substation.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "arbutus"
+    ],
+    "segments": [],
+    "sources": [
+      "bsp-november-2026-report"
+    ]
+  },
+  {
+    "id": "broadway-spending-nov2026",
+    "published": "2026-12-29",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-30T12:09:21.237Z",
+    "title": "Broadway Subway spending reaches $2.415 billion",
+    "summary": "The project spent $35.3 million in November, down from $72.3 million in October. The approved budget remains $2.954 billion.",
+    "projects": [
+      "broadway"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "bsp-november-2026-report",
+      "bsp-october-2026-report"
+    ]
+  },
+  {
+    "id": "fleetwood-substation-handover-nov2026",
+    "published": "2026-12-29",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-30T12:09:20.905Z",
+    "title": "Systems crew takes over Fleetwood’s power substation",
+    "summary": "The station contractor handed over the substation in November. By early December, crews were installing the equipment that distributes power to trains.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "fleetwood"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-november-2026-report",
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "langley-power-rail-layout-nov2026",
+    "published": "2026-12-29",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-30T12:09:20.905Z",
+    "title": "Crews mark out the power rail on the Expo Line extension",
+    "summary": "In November, crews began marking where the power rail will sit. More than 75% of the guideway was in place by the end of the month.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-november-2026-report"
+    ]
+  },
+  {
+    "id": "152-street-steel-outlook-nov2026",
+    "published": "2026-12-29",
+    "effective": null,
+    "firstSeen": "2026-12-30T12:09:20.905Z",
+    "title": "Steelwork planned at 152 Street Station",
+    "summary": "The November work plan lists the steel frame at 152 Street among the jobs due to start over the next three months. Crews began putting up the frame at Bakerview–166 Street in November.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [
+      "152-street",
+      "bakerview-166-street"
+    ],
+    "segments": [],
+    "sources": [
+      "sls-november-2026-report",
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "langley-precast-january-forecast",
+    "published": "2026-12-29",
+    "effective": "2027-01",
+    "firstSeen": "2026-12-30T12:09:20.905Z",
+    "title": "Surrey plant expects to cast its last guideway sections in January",
+    "summary": "The November report gives January 2027 as the target for finishing production. By early December the plant had cast more than 95% of the 4,400 concrete sections.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-november-2026-report",
+      "sls-winter-2027-advisory"
+    ]
+  },
+  {
+    "id": "langley-spending-nov2026",
+    "published": "2026-12-29",
+    "effective": "2026-11",
+    "firstSeen": "2026-12-30T12:09:20.905Z",
+    "title": "Surrey–Langley spending reaches $3.214 billion",
+    "summary": "The project spent $106 million in November, up from $98.2 million in October. The approved budget is $5.996 billion.",
+    "projects": [
+      "langley"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "sls-november-2026-report",
+      "sls-october-2026-report"
+    ]
   }
 ]

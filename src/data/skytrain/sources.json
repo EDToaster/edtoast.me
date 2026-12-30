@@ -1390,5 +1390,47 @@
     "publisher": "City of Surrey",
     "label": "Landscape design contract listing",
     "authority": true
+  },
+  "bsp-november-2026-report": {
+    "url": "https://www.broadwaysubway.ca/app/uploads/sites/626/2026/12/BSP_Monthly-Status-Report_November_2026.pdf",
+    "publisher": "Broadway Subway Project",
+    "label": "November construction and spending report",
+    "authority": true
+  },
+  "sls-november-2026-report": {
+    "url": "https://surreylangleyskytrain.gov.bc.ca/app/uploads/sites/938/2026/12/SLS_Monthly-Status-Report_November_2026.pdf",
+    "publisher": "Surrey Langley SkyTrain Project",
+    "label": "November construction and spending report",
+    "authority": true
+  },
+  "production-way-lift-dec29": {
+    "url": "https://buses.app/ca/vancouver/service-updates/elevator-at-millennium-line-production-way-university-station-from-concourse-level-to-platform-level-is-temporarily-out-of-service-beginning-at-820-pm-due-to-repairs",
+    "publisher": "Buses.app",
+    "label": "Production Way elevator alert",
+    "authority": false
+  },
+  "rupert-lift-dec29": {
+    "url": "https://buses.app/ca/vancouver/service-updates/elevator-at-millennium-line-rupert-station-from-the-main-entrance-to-the-vcc-clark-bound-platform-1-is-temporarily-out-of-service-beginning-at-208-pm",
+    "publisher": "Buses.app",
+    "label": "Rupert platform 1 elevator alert",
+    "authority": false
+  },
+  "expo-nye-new-westminster-notice": {
+    "url": "https://buses.app/ca/vancouver/service-updates/on-new-years-eve-last-train-from-production-way-university-to-new-westminster-station-at-228-am-will-depart-3-minutes-later-at-231-am-one-additional-train-will-depart-from-braid-station-to-new-westminster-station-only-at-240-am",
+    "publisher": "Buses.app",
+    "label": "New Year’s Eve trains to New Westminster",
+    "authority": false
+  },
+  "city-centre-escalator-dec29": {
+    "url": "https://buses.app/ca/vancouver/service-updates/the-up-escalator-at-canada-line-vancouver-city-centre-station-from-the-platform-to-the-concourse-is-temporarily-out-of-service",
+    "publisher": "Buses.app",
+    "label": "Vancouver City Centre escalator alert",
+    "authority": false
+  },
+  "sperling-lake-city-dec29-notice": {
+    "url": "https://buses.app/ca/vancouver/service-updates/millennium-line-track-maintenance-tue-dec-29-from-930-pm-until-end-of-service-trains-will-single-track-in-both-directions-between-sperling-and-lake-city-stations-platform-2-will-be-closed-please-board-trains-from-platform-1-at-both-stations",
+    "publisher": "Buses.app",
+    "label": "December 29 platform changes",
+    "authority": false
   }
 }
