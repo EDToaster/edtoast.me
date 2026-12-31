@@ -2013,5 +2013,35 @@
     "sources": [
       "gta6pc-vodka-continued-114"
     ]
+  },
+  {
+    "id": "gold-wolf-added",
+    "date": "2026-12-31",
+    "firstSeen": "2026-12-31T13:17:43Z",
+    "kind": "port",
+    "title": "Gold Wolf and Old Wolf added",
+    "summary": "Gold Wolf runs the game on a Radeon RX 580 through Vulkan, without Direct3D 12 or mesh shaders, at about 18 fps in a crowded city by its own test. Old Wolf, its Direct3D 12 predecessor, has been quiet since 9 December.",
+    "projects": [
+      "gold-wolf",
+      "old-wolf"
+    ],
+    "sources": [
+      "repo-gold-wolf",
+      "repo-old-wolf"
+    ]
+  },
+  {
+    "id": "enginehook-handover",
+    "date": "2026-12-30",
+    "firstSeen": "2026-12-31T13:17:43Z",
+    "kind": "port",
+    "title": "EngineHook changes hands",
+    "summary": "EngineHook’s creator opened its code and stepped away; SavageCore released 3.3, which H4NK measured at 37 fps at 1440p with ray tracing on an RTX 4070, VGTimes reports.",
+    "projects": [
+      "enginehook"
+    ],
+    "sources": [
+      "vgtimes-enginehook"
+    ]
   }
 ]

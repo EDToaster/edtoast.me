@@ -476,5 +476,17 @@
     "offline": 41,
     "sources": [],
     "note": "Added Suspect and EngineHook. Clancy v3.0 measures about 45 fps on its new Native engine, ROCKSTCHE 1.37.0 runs on NVIDIA cards, and Vodka Continued 1.1.4 makes its native renderer the default. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2026-12-31",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 55,
+    "tracked": 88,
+    "active": 47,
+    "offline": 41,
+    "sources": [],
+    "note": "Added Gold Wolf and Old Wolf for Radeon RX 580 cards. EngineHook changed hands and measured 37 fps in H4NK’s test, and Suspect added Intel Arc support. Headline unchanged at 67 fps and stage 5."
   }
 ]

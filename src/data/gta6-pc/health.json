@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-30T13:19:14Z",
-  "lastSuccessful": "2026-12-30T13:19:14Z",
+  "lastAttempt": "2026-12-31T13:17:43Z",
+  "lastSuccessful": "2026-12-31T13:17:43Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-30T13:19:14Z",
-      "lastOK": "2026-12-30T13:19:14Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. A Nexus Mods teaser of a modding event for a PC release is not an official statement."
+      "checked": "2026-12-31T13:17:43Z",
+      "lastOK": "2026-12-31T13:17:43Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 30 and 31 December repeats that no PC version, date or requirements exist."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-30T13:19:14Z",
-      "lastOK": "2026-12-30T13:19:14Z",
-      "note": "The probe read every tracked repository, and no availability changed. Nine projects pushed new commits. Clancy v3.0 measures about 45 fps on its new Native engine, ROCKSTCHE 1.37.0 about 34 at 4K with NVIDIA support, AURA 2.0 adds AMD cards, VIPT 0.4.0 became a mod, and Tequila and Vodka Legacy shipped releases without new figures; AnyPS5, VictoryX and SharpEmu made no status change."
+      "checked": "2026-12-31T13:17:43Z",
+      "lastOK": "2026-12-31T13:17:43Z",
+      "note": "The probe read every tracked repository, and no availability changed. Seven projects pushed new commits. Suspect 3.2.1 and 3.2.2 add Intel Arc support, VIPT 0.4.1 works with Vodka Continued’s Legacy renderer again, and Clancy shipped memory fixes; ReVIve, Vodka Legacy, AnyPS5 and SharpEmu made no status change."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-30T13:19:14Z",
-      "lastOK": "2026-12-30T13:19:14Z",
-      "note": "Searched GitHub by stars and recent activity and checked trackers and press as pointers. Added Suspect from its repository and EngineHook from VGTimes coverage. Skipped a wave of keyword-stuffed launcher repositories and guide pages created from 27 December that look fake, repackaged builds without their own measurements, and small forks."
+      "checked": "2026-12-31T13:17:43Z",
+      "lastOK": "2026-12-31T13:17:43Z",
+      "note": "Searched GitHub by stars and recent activity and checked trackers and press as pointers. Added Gold Wolf and its older sibling Old Wolf for Radeon RX 580 cards. Skipped keyword-stuffed launcher repositories and copies of VODKA’s description that look fake, mods, trainers and save tools."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-30T13:19:14Z",
-      "lastOK": "2026-12-30T13:19:14Z",
-      "note": "GitHub’s DMCA repository has no new Take-Two or Microsoft notice since 22 December; the notices of 28 and 29 December concern other software."
+      "checked": "2026-12-31T13:17:43Z",
+      "lastOK": "2026-12-31T13:17:43Z",
+      "note": "GitHub’s DMCA repository has no new Take-Two or Microsoft notice since 22 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-30T13:19:14Z",
-      "lastOK": "2026-12-30T13:19:14Z",
-      "note": "VGTimes reported player tests of EngineHook, and GTA6 PC covered Vodka Continued 1.1.4 making its native renderer the default."
+      "checked": "2026-12-31T13:17:43Z",
+      "lastOK": "2026-12-31T13:17:43Z",
+      "note": "VGTimes reported EngineHook 3.3 and a ten-port test on an RTX 5060 Ti, Notebookcheck tested Tequila 1.0.0 on an RTX 4090, and GameGPU covered Vodka Continued 1.1.5."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-30T13:19:14Z",
-      "lastOK": "2026-12-30T13:19:14Z",
-      "note": "No GTA VI result on AnyPS5, Kyty or shadPS4; SharpEmu’s new commits concern another game."
+      "checked": "2026-12-31T13:17:43Z",
+      "lastOK": "2026-12-31T13:17:43Z",
+      "note": "No GTA VI result on AnyPS5, Kyty or shadPS4; SharpEmu’s new commits concern other games."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-30T13:19:14Z",
-      "lastOK": "2026-12-30T13:19:14Z",
-      "note": "Coverage of the known fake launcher campaigns continues, with no new campaign reported. A new wave of keyword-stuffed launcher repositories using the Kyty and PC port names appeared on GitHub."
+      "checked": "2026-12-31T13:17:43Z",
+      "lastOK": "2026-12-31T13:17:43Z",
+      "note": "ZDNet, TechRadar and VGTimes repeat warnings about known fake download campaigns, with no new campaign reported. Keyword-stuffed launcher repositories keep appearing on GitHub."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-30T13:19:14Z",
-      "lastOK": "2026-12-30T13:19:14Z",
+      "checked": "2026-12-31T13:17:43Z",
+      "lastOK": "2026-12-31T13:17:43Z",
       "note": "No new confirmation or denial of the Xbox development kit leak claim."
     }
   },

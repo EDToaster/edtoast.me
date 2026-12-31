@@ -1279,5 +1279,38 @@
     "label": "Vodka Continued 1.1.4 makes its native renderer the default",
     "kind": "press",
     "published": "2026-12-30"
+  },
+  "repo-gold-wolf": {
+    "url": "https://github.com/bymsec/gold-wolf",
+    "publisher": "GitHub",
+    "label": "Gold Wolf repository",
+    "kind": "repo"
+  },
+  "repo-old-wolf": {
+    "url": "https://github.com/bymsec/victory-rx580",
+    "publisher": "GitHub",
+    "label": "Old Wolf repository",
+    "kind": "repo"
+  },
+  "notebookcheck-tequila-100": {
+    "url": "https://www.notebookcheck.net/GTA-VI-on-PC-Tequila-1-0-0-s-PS5-Pro-Ray-Tracing-costs-the-RTX-4090-just-2-FPS-on-Ocean-Drive.1492715.0.html",
+    "publisher": "Notebookcheck",
+    "label": "Tequila 1.0.0’s PS5 Pro RT preset on an RTX 4090",
+    "kind": "press",
+    "published": "2026-12-31"
+  },
+  "vgtimes-5060ti-ports": {
+    "url": "https://vgtimes.com/gaming-news/179133-unofficial-gta-6-pc-ports-hit-2.1-fps-on-rtx-5060-ti-in-test.html",
+    "publisher": "VGTimes",
+    "label": "Ten unofficial ports tested on an RTX 5060 Ti",
+    "kind": "press",
+    "published": "2026-12-31"
+  },
+  "gamegpu-vodka-continued-115": {
+    "url": "https://en.gamegpu.com/news/igry/port-gta-vi-na-pk-vodka-continued-poluchil-obnovleniya-v1-1-5-i-v1-1-6-beta-1",
+    "publisher": "GameGPU",
+    "label": "Vodka Continued 1.1.5 and 1.1.6 Beta 1",
+    "kind": "press",
+    "published": "2026-12-31"
   }
 }
