@@ -1432,5 +1432,23 @@
     "publisher": "Buses.app",
     "label": "December 29 platform changes",
     "authority": false
+  },
+  "buzzer-fleet-dec30": {
+    "url": "https://buzzer.translink.ca/2026/12/the-skytrain-fleet-explained/",
+    "publisher": "The Buzzer",
+    "label": "TransLink’s year-end fleet counts",
+    "authority": true
+  },
+  "city-centre-escalator-dec30": {
+    "url": "https://buses.app/ca/vancouver/service-updates/the-up-escalator-at-canada-line-vancouver-city-centre-station-from-the-platform-to-the-concourse-is-temporarily-out-of-service-2",
+    "publisher": "Buses.app",
+    "label": "December 30 escalator notice",
+    "authority": false
+  },
+  "nye-dec30-timetable-comparison": {
+    "url": "https://coolcode.ca/field-notes/translink-new-years-eve-tap-out/",
+    "publisher": "CoolCode",
+    "label": "December 30 comparison of last trains from Waterfront",
+    "authority": false
   }
 }

@@ -7044,5 +7044,101 @@
       "sls-november-2026-report",
       "sls-october-2026-report"
     ]
+  },
+  {
+    "id": "skytrain-new-years-eve-last-trains-revised",
+    "published": "2026-12-30",
+    "effective": "2027-01-01",
+    "firstSeen": "2026-12-31T12:05:38.280Z",
+    "title": "Revised last trains for New Year’s Eve",
+    "summary": "On January 1, the last trains from Waterfront leave at 1:52 a.m. for Production Way–University, 2:08 for YVR and 2:12 for Lougheed. The last full Millennium Line trips leave Lafarge Lake–Douglas at 1:59 a.m. and VCC–Clark at 2:24 a.m. The 2:30 train from VCC–Clark ends at Lougheed Town Centre.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium",
+      "canada"
+    ],
+    "stations": [
+      "waterfront",
+      "production-way-university",
+      "yvr-airport",
+      "lougheed-town-centre",
+      "vcc-clark",
+      "lafarge-lake-douglas"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-holiday-service-2026",
+      "buzzer-nye-2026",
+      "tl-nye-2026",
+      "nye-dec30-timetable-comparison"
+    ],
+    "corrects": "skytrain-new-years-eve-2026"
+  },
+  {
+    "id": "expo-mark-v-sixteen-in-service",
+    "published": "2026-12-30",
+    "effective": null,
+    "firstSeen": "2026-12-31T12:08:03.077Z",
+    "title": "Sixteen Mark V trains now carry Expo Line passengers",
+    "summary": "TransLink counted 16 Mark V trains in service, up from 15 on November 30. Each five-car train can carry 672 passengers.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "buzzer-fleet-dec30",
+      "tl-mark-v-fleet"
+    ]
+  },
+  {
+    "id": "mark-i-retirements-dec2026",
+    "published": "2026-12-30",
+    "effective": null,
+    "firstSeen": "2026-12-31T12:08:03.077Z",
+    "title": "TransLink has retired 48 Mark I cars",
+    "summary": "Of the original 150 Mark I cars, 102 remain in service. TransLink plans to retire the rest before 2028.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "expo",
+      "millennium"
+    ],
+    "stations": [],
+    "segments": [],
+    "sources": [
+      "buzzer-fleet-dec30",
+      "dh-mark-v-testing-nov28"
+    ]
+  },
+  {
+    "id": "vancouver-city-centre-up-escalator-dec30",
+    "published": "2026-12-30",
+    "effective": "2026-12-30",
+    "firstSeen": "2026-12-31T12:05:07.531Z",
+    "title": "Second escalator notice at Vancouver City Centre",
+    "summary": "At 6:31 p.m. on December 30, TransLink again reported the up escalator from the Canada Line platform to the concourse out of service. The notice gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "vancouver-city-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "city-centre-escalator-dec30",
+      "tl-canada-alert-mirror"
+    ]
   }
 ]

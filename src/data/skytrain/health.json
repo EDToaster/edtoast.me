@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-30T12:12:15.581Z",
+  "lastAttempt": "2026-12-31T12:10:32.819Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": false,
-      "checked": "2026-12-30T12:12:15.581Z",
+      "checked": "2026-12-31T12:10:32.819Z",
       "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "The latest download matches the December 24 archive. Both lack feed_info.txt, so the importer stopped and the map retains its last verified routes."
+      "note": "The current ZIP still matches the December 24 archive. Both lack feed_info.txt. The importer stopped, so the map keeps its last verified routes."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-30T12:12:15.581Z",
-      "lastOK": "2026-12-30T12:12:15.581Z",
-      "note": "Checked the newsroom, The Buzzer, board and Mayors’ Council material, holiday schedules and alerts. The new January 1 departures are westbound to New Westminster. The December 29 track notice covers a second night."
+      "checked": "2026-12-31T12:10:32.819Z",
+      "lastOK": "2026-12-31T12:10:32.819Z",
+      "note": "The release, The Buzzer and the holiday timetable now agree on the last trains. Checked the board reports, Mayors’ Council, fleet counts and station alerts. The size of the Mark V order needs confirmation."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-30T12:12:15.581Z",
-      "lastOK": "2026-12-30T12:12:15.581Z",
-      "note": "Read the work notices, traffic archive and November report published December 29. Checked construction milestones against October’s report. The Hemlock Street photo caption needs a location check."
+      "checked": "2026-12-31T12:10:32.819Z",
+      "lastOK": "2026-12-31T12:10:32.819Z",
+      "note": "Checked current work, the notice and traffic archives, and the November report. No later bulletin or clarification of the Hemlock Street caption surfaced."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-30T12:12:15.581Z",
-      "lastOK": "2026-12-30T12:12:15.581Z",
-      "note": "Reviewed current work, traffic notices, station locations and the November report published December 29. October and November both list the last guideway pile. Its installation month needs confirmation."
+      "checked": "2026-12-31T12:10:32.819Z",
+      "lastOK": "2026-12-31T12:10:32.819Z",
+      "note": "Read the work and traffic notices through January 10, station plans and November report. The October and November reports still list the same final pile."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-30T12:12:15.581Z",
-      "lastOK": "2026-12-30T12:12:15.581Z",
-      "note": "Checked ministry releases for the Broadway Subway, Dave Barrett Extension, UBC and Newton. No new construction funding or passenger opening surfaced."
+      "checked": "2026-12-31T12:10:32.819Z",
+      "lastOK": "2026-12-31T12:10:32.819Z",
+      "note": "Checked provincial releases for the Broadway Subway, Dave Barrett Extension, UBC and Newton. No new passenger opening or construction funding surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-30T12:12:15.581Z",
-      "lastOK": "2026-12-30T12:12:15.581Z",
-      "note": "Reviewed the Newton vote, corporate reports, financial plan and guideway landscaping tender. No construction funding for Newton or dated landscape award surfaced."
+      "checked": "2026-12-31T12:10:32.819Z",
+      "lastOK": "2026-12-31T12:10:32.819Z",
+      "note": "Read the Newton council vote, corporate reports, financial plan and landscape design tender. The city names PWL Partnership but gives no award date."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-30T12:12:15.581Z",
-      "lastOK": "2026-12-30T12:12:15.581Z",
-      "note": "Checked the annual report, media centre and December 8 and 15 meeting agendas. The city reports work on a business plan. No passenger branch approval surfaced."
+      "checked": "2026-12-31T12:10:32.819Z",
+      "lastOK": "2026-12-31T12:10:32.819Z",
+      "note": "Checked the annual report, media centre and December 8 and 15 agendas. No decision to fund or build a passenger branch surfaced."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-30T12:12:15.581Z",
-      "lastOK": "2026-12-30T12:12:15.581Z",
-      "note": "Reviewed UBC, TransLink and Vancouver project pages, council material and the Cambie Corridor Plan. No new construction funding or infill station decision surfaced."
+      "checked": "2026-12-31T12:10:32.819Z",
+      "lastOK": "2026-12-31T12:10:32.819Z",
+      "note": "Reviewed the UBC and TransLink project pages, Vancouver council agenda, extension page and Cambie Corridor Plan. No construction funding or infill approval surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-30T12:12:15.581Z",
-      "lastOK": "2026-12-30T12:12:15.581Z",
-      "note": "Read Vancouver’s crossing study page, North Shore Connects, North Vancouver city minutes and the December 14 district agenda. No decision selecting SkyTrain surfaced."
+      "checked": "2026-12-31T12:10:32.819Z",
+      "lastOK": "2026-12-31T12:10:32.819Z",
+      "note": "Checked Vancouver’s crossing study, North Shore Connects, city minutes and the December 14 district agenda. No decision selecting SkyTrain surfaced."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-30T12:12:15.581Z",
+      "checked": "2026-12-31T12:10:32.819Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index returned 404. Read its transportation section and reports from Daily Hive and CityNews. Checked the guideway progress figures against both project reports."
+      "note": "Daily Hive’s Mapped index returned 404. Checked its transportation section instead, read local fleet and construction coverage and compared the published holiday times with TransLink’s schedule."
     }
   },
   "gaps": [

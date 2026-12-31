@@ -692,5 +692,18 @@
     ],
     "firstSeen": "2026-12-30T12:09:21.237Z",
     "reason": "The November report labels the Hemlock Street utility work in figure 5 as Oak–VGH. The October and December notices place the work at South Granville. Confirm the photo location before attaching it to a station."
+  },
+  {
+    "id": "mark-v-order-scope-dec30",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "buzzer-fleet-dec30",
+      "tl-mark-v-fleet",
+      "alstom-mark-v-100"
+    ],
+    "firstSeen": "2026-12-31T12:08:03.077Z",
+    "reason": "The Buzzer counts 59 Mark V trains (295 cars). TransLink’s fleet page lists 47, and Alstom confirms 47 ordered through 2024. Check for a signed order for 12 more trains before adding them to the purchase total."
   }
 ]
