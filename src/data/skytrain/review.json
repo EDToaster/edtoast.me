@@ -705,5 +705,38 @@
     ],
     "firstSeen": "2026-12-31T12:08:03.077Z",
     "reason": "The Buzzer counts 59 Mark V trains (295 cars). TransLink’s fleet page lists 47, and Alstom confirms 47 ordered through 2024. Check for a signed order for 12 more trains before adding them to the purchase total."
+  },
+  {
+    "id": "royal-oak-edmonds-running-rail-completion-dec2026",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-running-rail-projects"
+    ],
+    "firstSeen": "2027-01-01T12:07:21.482Z",
+    "reason": "TransLink confirms crews finished replacing 8.7 km of running rail between Royal Oak and Edmonds in December 2026. The project page gives no publication date. Look for a dated completion notice before adding it to the timeline."
+  },
+  {
+    "id": "braid-lougheed-running-rail-jan2027",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-running-rail-projects"
+    ],
+    "firstSeen": "2027-01-01T12:07:21.482Z",
+    "reason": "TransLink lists up to 8 km of rail replacement between Braid and Lougheed Town Centre for January to spring 2027. Check the publication date and start of rail work separately from the existing single tracking for the maintenance yard."
+  },
+  {
+    "id": "joyce-patterson-running-rail-jan2027",
+    "projects": [
+      "network"
+    ],
+    "sources": [
+      "tl-running-rail-projects"
+    ],
+    "firstSeen": "2027-01-01T12:07:21.482Z",
+    "reason": "The undated project page lists 7.3 km of rail replacement between Joyce–Collingwood and Patterson for January to spring 2027. Check for a dated notice before assigning nights of single tracking. The spring 2026 work covered rail pads."
   }
 ]

@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2026-12-31T12:10:32.819Z",
+  "lastAttempt": "2027-01-01T12:09:17.857Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": false,
-      "checked": "2026-12-31T12:10:32.819Z",
+      "checked": "2027-01-01T12:09:17.857Z",
       "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "The current ZIP still matches the December 24 archive. Both lack feed_info.txt. The importer stopped, so the map keeps its last verified routes."
+      "note": "The current ZIP matches the new December 31 archive. Both lack feed_info.txt, so the importer stopped. All five routes still have the same station connections and adjacent stops. The map keeps its last verified geometry."
     },
     "translink": {
       "ok": true,
-      "checked": "2026-12-31T12:10:32.819Z",
-      "lastOK": "2026-12-31T12:10:32.819Z",
-      "note": "The release, The Buzzer and the holiday timetable now agree on the last trains. Checked the board reports, Mayors’ Council, fleet counts and station alerts. The size of the Mark V order needs confirmation."
+      "checked": "2027-01-01T12:09:17.857Z",
+      "lastOK": "2027-01-01T12:09:17.857Z",
+      "note": "Read the alerts, station notices, rail projects, newsroom, The Buzzer and council and board material. The two Burnaby nights have different train patterns. Three Expo Line rail updates lack publication dates."
     },
     "broadway": {
       "ok": true,
-      "checked": "2026-12-31T12:10:32.819Z",
-      "lastOK": "2026-12-31T12:10:32.819Z",
-      "note": "Checked current work, the notice and traffic archives, and the November report. No later bulletin or clarification of the Hemlock Street caption surfaced."
+      "checked": "2027-01-01T12:09:17.857Z",
+      "lastOK": "2027-01-01T12:09:17.857Z",
+      "note": "Checked current work, the notice and traffic archives, PDFs and November report. No new construction bulletin or clarification of the Hemlock Street photo surfaced."
     },
     "langley": {
       "ok": true,
-      "checked": "2026-12-31T12:10:32.819Z",
-      "lastOK": "2026-12-31T12:10:32.819Z",
-      "note": "Read the work and traffic notices through January 10, station plans and November report. The October and November reports still list the same final pile."
+      "checked": "2027-01-01T12:09:17.857Z",
+      "lastOK": "2027-01-01T12:09:17.857Z",
+      "note": "Checked the weekly and winter advisories, station pages, notice archive and November report. No newer guideway milestone or correction to the final pile date surfaced."
     },
     "province": {
       "ok": true,
-      "checked": "2026-12-31T12:10:32.819Z",
-      "lastOK": "2026-12-31T12:10:32.819Z",
-      "note": "Checked provincial releases for the Broadway Subway, Dave Barrett Extension, UBC and Newton. No new passenger opening or construction funding surfaced."
+      "checked": "2027-01-01T12:09:17.857Z",
+      "lastOK": "2027-01-01T12:09:17.857Z",
+      "note": "Reviewed provincial releases for Broadway, the Dave Barrett Extension, UBC and Newton. No new construction funding or opening decision surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2026-12-31T12:10:32.819Z",
-      "lastOK": "2026-12-31T12:10:32.819Z",
-      "note": "Read the Newton council vote, corporate reports, financial plan and landscape design tender. The city names PWL Partnership but gives no award date."
+      "checked": "2027-01-01T12:09:17.857Z",
+      "lastOK": "2027-01-01T12:09:17.857Z",
+      "note": "Checked the Newton vote, corporate reports, financial plan and guideway landscape contract. The city lists the winning firm but gives no award date."
     },
     "poco": {
       "ok": true,
-      "checked": "2026-12-31T12:10:32.819Z",
-      "lastOK": "2026-12-31T12:10:32.819Z",
-      "note": "Checked the annual report, media centre and December 8 and 15 agendas. No decision to fund or build a passenger branch surfaced."
+      "checked": "2027-01-01T12:09:17.857Z",
+      "lastOK": "2027-01-01T12:09:17.857Z",
+      "note": "Read the annual report, media centre and December 8 and 15 agendas. The city describes a business plan. No authorization for a passenger branch surfaced."
     },
     "ubc": {
       "ok": true,
-      "checked": "2026-12-31T12:10:32.819Z",
-      "lastOK": "2026-12-31T12:10:32.819Z",
-      "note": "Reviewed the UBC and TransLink project pages, Vancouver council agenda, extension page and Cambie Corridor Plan. No construction funding or infill approval surfaced."
+      "checked": "2027-01-01T12:09:17.857Z",
+      "lastOK": "2027-01-01T12:09:17.857Z",
+      "note": "Checked UBC, TransLink and Vancouver project pages, the December 1 council agenda and Cambie Corridor Plan. No extension funding or infill station decision surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2026-12-31T12:10:32.819Z",
-      "lastOK": "2026-12-31T12:10:32.819Z",
-      "note": "Checked Vancouver’s crossing study, North Shore Connects, city minutes and the December 14 district agenda. No decision selecting SkyTrain surfaced."
+      "checked": "2027-01-01T12:09:17.857Z",
+      "lastOK": "2027-01-01T12:09:17.857Z",
+      "note": "Reviewed Vancouver’s crossing study, North Shore Connects, city minutes and the December 14 district agenda. The long-term crossing study still leaves the technology open."
     },
     "local": {
       "ok": false,
-      "checked": "2026-12-31T12:10:32.819Z",
+      "checked": "2027-01-01T12:09:17.857Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index returned 404. Checked its transportation section instead, read local fleet and construction coverage and compared the published holiday times with TransLink’s schedule."
+      "note": "Daily Hive’s Mapped index returned 404. Checked its transportation section, CityNews and CBC’s December 31 report from Langley. The gantry at the bypass was already on the timeline."
     }
   },
   "gaps": [

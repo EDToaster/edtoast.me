@@ -7140,5 +7140,122 @@
       "city-centre-escalator-dec30",
       "tl-canada-alert-mirror"
     ]
+  },
+  {
+    "id": "brentwood-south-lougheed-elevator-dec31-2026",
+    "published": "2026-12-31",
+    "effective": "2026-12-31",
+    "firstSeen": "2027-01-01T12:05:04.045Z",
+    "title": "South entrance elevator out at Brentwood Town Centre",
+    "summary": "On December 31, TransLink reported the elevator from the south side of Lougheed Highway to the concourse out of service. It gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "brentwood-town-centre"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-elevator-program",
+      "brentwood-south-lift-dec31-2026",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "sperling-lake-city-single-track-jan1-2027",
+    "published": "2026-12-31",
+    "effective": "2027-01-01",
+    "firstSeen": "2027-01-01T12:05:04.045Z",
+    "title": "Use platform 2 at Sperling–Burnaby Lake and Lake City Way on January 1",
+    "summary": "From 9:30 p.m. until the last train, both directions will share one track. Allow up to 15 extra minutes through Holdom and Lougheed Town Centre.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "holdom",
+      "sperling-burnaby-lake",
+      "lake-city-way",
+      "lougheed-town-centre"
+    ],
+    "segments": [
+      "millennium:sperling-burnaby-lake~lake-city-way"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "sperling-lake-city-jan1-2027",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "sperling-lake-city-single-track-jan2-2027",
+    "published": "2026-12-31",
+    "effective": "2027-01-02",
+    "firstSeen": "2027-01-01T12:05:04.045Z",
+    "title": "Extra Millennium Line trains turn back at Holdom and Lougheed on January 2",
+    "summary": "From 9:30 p.m. until service ends, use platform 2 in both directions at Sperling–Burnaby Lake and Lake City Way. Extra trains will run between VCC–Clark and Holdom and between Lougheed Town Centre and Lafarge Lake–Douglas. Allow up to 15 extra minutes through Holdom and Sperling.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "vcc-clark",
+      "holdom",
+      "sperling-burnaby-lake",
+      "lake-city-way",
+      "lougheed-town-centre",
+      "lafarge-lake-douglas"
+    ],
+    "segments": [
+      "millennium:sperling-burnaby-lake~lake-city-way"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "sperling-lake-city-jan2-2027",
+      "tl-millennium-alert-mirror"
+    ]
+  },
+  {
+    "id": "richmond-branch-single-track-jan3-7-2027",
+    "published": "2026-12-31",
+    "effective": "2027-01-03",
+    "firstSeen": "2027-01-01T12:05:04.007Z",
+    "title": "Five nights of single tracking between Bridgeport and Richmond–Brighouse",
+    "summary": "From 11 p.m. until the last train each night, January 3 to 7, trains will run every 10 minutes between Waterfront and Bridgeport and every 20 minutes on each branch to Richmond and YVR. Last trains will leave about five minutes later than usual.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "canada"
+    ],
+    "stations": [
+      "waterfront",
+      "bridgeport",
+      "richmond-brighouse",
+      "yvr-airport"
+    ],
+    "segments": [
+      "canada:bridgeport~capstan",
+      "canada:capstan~aberdeen",
+      "canada:aberdeen~lansdowne",
+      "canada:lansdowne~richmond-brighouse"
+    ],
+    "sources": [
+      "tl-current-alerts",
+      "tl-canada-alert-mirror",
+      "richmond-branch-jan3-2027",
+      "richmond-branch-jan4-2027",
+      "richmond-branch-jan5-2027",
+      "richmond-branch-jan6-2027",
+      "richmond-branch-jan7-2027"
+    ]
   }
 ]

@@ -1450,5 +1450,59 @@
     "publisher": "CoolCode",
     "label": "December 30 comparison of last trains from Waterfront",
     "authority": false
+  },
+  "sperling-lake-city-jan1-2027": {
+    "url": "https://buses.app/ca/vancouver/service-updates/millennium-line-track-maintenance-fri-jan-1-from-930-pm-until-end-of-service-trains-will-single-track-in-both-directions-between-sperling-and-lake-city-stations-platform-1-will-be-closed-please-board-trains-from-platform-2-at-both-stations",
+    "publisher": "Buses.app",
+    "label": "January 1 platform notice",
+    "authority": false
+  },
+  "sperling-lake-city-jan2-2027": {
+    "url": "https://buses.app/ca/vancouver/service-updates/millennium-line-track-maintenance-on-sat-jan-2-from-930-pm-until-the-end-of-service-trains-will-single-track-in-both-directions-between-sperling-burnaby-lake-and-lake-city-way-stations-platform-1-will-be-closed-please-board-trains-from-platform",
+    "publisher": "Buses.app",
+    "label": "January 2 platforms and extra trains",
+    "authority": false
+  },
+  "brentwood-south-lift-dec31-2026": {
+    "url": "https://buses.app/ca/vancouver/service-updates/the-elevator-at-millennium-line-brentwood-town-centre-station-from-the-south-side-of-lougheed-hwy-to-the-concourse-is-temporarily-out-of-service",
+    "publisher": "Buses.app",
+    "label": "Brentwood Town Centre elevator notice",
+    "authority": false
+  },
+  "richmond-branch-jan3-2027": {
+    "url": "https://buses.app/ca/vancouver/service-updates/canada-line-track-maintenance-on-sun-jan-3-from-1100-pm-until-the-end-of-service-trains-will-single-track-between-bridgeport-station-and-richmond-brighouse-station-please-allow-extra-travel-time",
+    "publisher": "Buses.app",
+    "label": "January 3 track notice",
+    "authority": false
+  },
+  "richmond-branch-jan4-2027": {
+    "url": "https://buses.app/ca/vancouver/service-updates/canada-line-track-maintenance-on-mon-jan-4-from-1100-pm-until-the-end-of-service-trains-will-single-track-between-bridgeport-station-and-richmond-brighouse-station-please-allow-extra-travel-time",
+    "publisher": "Buses.app",
+    "label": "January 4 track notice",
+    "authority": false
+  },
+  "richmond-branch-jan5-2027": {
+    "url": "https://buses.app/ca/vancouver/service-updates/canada-line-track-maintenance-on-tue-jan-5-from-1100-pm-until-the-end-of-service-trains-will-single-track-between-bridgeport-station-and-richmond-brighouse-station-please-allow-extra-travel-time",
+    "publisher": "Buses.app",
+    "label": "January 5 track notice",
+    "authority": false
+  },
+  "richmond-branch-jan6-2027": {
+    "url": "https://buses.app/ca/vancouver/service-updates/canada-line-track-maintenance-on-wed-jan-6-from-1100-pm-until-the-end-of-service-trains-will-single-track-between-bridgeport-station-and-richmond-brighouse-station-please-allow-extra-travel-time",
+    "publisher": "Buses.app",
+    "label": "January 6 track notice",
+    "authority": false
+  },
+  "richmond-branch-jan7-2027": {
+    "url": "https://buses.app/ca/vancouver/service-updates/canada-line-track-maintenance-on-thu-jan-7-from-1100-pm-until-the-end-of-service-trains-will-single-track-between-bridgeport-station-and-richmond-brighouse-station-please-allow-extra-travel-time",
+    "publisher": "Buses.app",
+    "label": "January 7 track notice",
+    "authority": false
+  },
+  "tl-running-rail-projects": {
+    "url": "https://www.translink.ca/plans-and-projects/projects/maintenance-and-upgrade-program/rail-projects",
+    "publisher": "TransLink",
+    "label": "Running rail and rail pad replacements",
+    "authority": true
   }
 }
