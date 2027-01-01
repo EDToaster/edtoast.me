@@ -1312,5 +1312,39 @@
     "label": "Vodka Continued 1.1.5 and 1.1.6 Beta 1",
     "kind": "press",
     "published": "2026-12-31"
+  },
+  "repo-mandy": {
+    "url": "https://github.com/MandyFR/mandy",
+    "publisher": "GitHub",
+    "label": "Mandy repository",
+    "kind": "repo"
+  },
+  "vgtimes-wingvin": {
+    "url": "https://vgtimes.com/gaming-news/179003-gta-6-unofficial-pc-port-now-on-windows-wingvin-and-kittensx-builds-released-for-amd-gpus.html",
+    "publisher": "VGTimes",
+    "label": "WingVIn and KittenSX bring PengVIn to Windows",
+    "kind": "press",
+    "published": "2026-12-29"
+  },
+  "gamegpu-tequila-12rc1": {
+    "url": "https://en.gamegpu.com/news/igry/avtory-tequila-1-2-sokratili-kesh-tekstur-enginehook-dlya-gta-6-so-190-gb-do-32-gb-i-zamenili-path-tracing",
+    "publisher": "GameGPU",
+    "label": "Tequila 1.2-rc1 and EngineHook’s texture cache",
+    "kind": "press",
+    "published": "2027-01-01"
+  },
+  "gamegpu-victory-bogdy-35": {
+    "url": "https://en.gamegpu.com/news/igry/razrabotchik-porta-gta-vi-protestiroval-victory-bogdy-v3-5-na-videokarte-radeon-rx-9060-xt",
+    "publisher": "GameGPU",
+    "label": "Victory Bogdy V3.5 on a Radeon RX 9060 XT",
+    "kind": "press",
+    "published": "2026-12-31"
+  },
+  "vgtimes-larp-new-year": {
+    "url": "https://vgtimes.com/gaming-news/179114-unofficial-gta-vi-pc-port-may-miss-new-year-as-optimization-continues.html",
+    "publisher": "VGTimes",
+    "label": "CNF’s next LARP build may slip past New Year",
+    "kind": "press",
+    "published": "2026-12-30"
   }
 }

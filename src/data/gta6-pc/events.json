@@ -2043,5 +2043,34 @@
     "sources": [
       "vgtimes-enginehook"
     ]
+  },
+  {
+    "id": "mandy-added",
+    "date": "2027-01-01",
+    "firstSeen": "2027-01-01T13:20:05Z",
+    "kind": "port",
+    "title": "Mandy added",
+    "summary": "Mandy runs the Xbox Series build on Windows through a Direct3D 12 layer based on larp, and calls itself playable in the open world, below its goal of a steady 30 fps.",
+    "projects": [
+      "mandy"
+    ],
+    "sources": [
+      "repo-mandy"
+    ]
+  },
+  {
+    "id": "wingvin-added",
+    "date": "2026-12-29",
+    "firstSeen": "2027-01-01T13:20:05Z",
+    "kind": "port",
+    "title": "WingVIn brings PengVIn to Windows",
+    "summary": "WingVIn and its sibling KittenSX run PengVIn’s layer on Windows for Radeon cards; one user reported 50 to 56 fps at 1440p with FSR on an RX 6950 XT, VGTimes reports.",
+    "projects": [
+      "wingvin",
+      "pengvin"
+    ],
+    "sources": [
+      "vgtimes-wingvin"
+    ]
   }
 ]

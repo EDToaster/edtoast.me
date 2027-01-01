@@ -1,56 +1,56 @@
 {
   "coverageStart": "2026-10-07",
   "seededAt": "2026-11-26T22:08:00Z",
-  "lastAttempt": "2026-12-31T13:17:43Z",
-  "lastSuccessful": "2026-12-31T13:17:43Z",
+  "lastAttempt": "2027-01-01T13:20:05Z",
+  "lastSuccessful": "2027-01-01T13:20:05Z",
   "outcome": "Updated",
   "sources": {
     "official": {
       "ok": true,
-      "checked": "2026-12-31T13:17:43Z",
-      "lastOK": "2026-12-31T13:17:43Z",
-      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 30 and 31 December repeats that no PC version, date or requirements exist."
+      "checked": "2027-01-01T13:20:05Z",
+      "lastOK": "2027-01-01T13:20:05Z",
+      "note": "Rockstar and Take-Two have not announced a PC version. Coverage on 1 January notes that the reported first-quarter window opens with no word yet."
     },
     "repos": {
       "ok": true,
-      "checked": "2026-12-31T13:17:43Z",
-      "lastOK": "2026-12-31T13:17:43Z",
-      "note": "The probe read every tracked repository, and no availability changed. Seven projects pushed new commits. Suspect 3.2.1 and 3.2.2 add Intel Arc support, VIPT 0.4.1 works with Vodka Continued’s Legacy renderer again, and Clancy shipped memory fixes; ReVIve, Vodka Legacy, AnyPS5 and SharpEmu made no status change."
+      "checked": "2027-01-01T13:20:05Z",
+      "lastOK": "2027-01-01T13:20:05Z",
+      "note": "The probe read every tracked repository, and no availability changed. Eight projects pushed new commits. Suspect 3.3.0 adds a Linux launcher for its Native engine, Tequila reached 1.1.0, VIPT 0.4.2 supports it, and ReVIve added FSR Ray Regeneration; Clancy and Vodka Legacy shipped fixes, and AnyPS5 and Aura made no status change."
     },
     "discovery": {
       "ok": true,
-      "checked": "2026-12-31T13:17:43Z",
-      "lastOK": "2026-12-31T13:17:43Z",
-      "note": "Searched GitHub by stars and recent activity and checked trackers and press as pointers. Added Gold Wolf and its older sibling Old Wolf for Radeon RX 580 cards. Skipped keyword-stuffed launcher repositories and copies of VODKA’s description that look fake, mods, trainers and save tools."
+      "checked": "2027-01-01T13:20:05Z",
+      "lastOK": "2027-01-01T13:20:05Z",
+      "note": "Searched GitHub by stars and recent activity and checked trackers and press as pointers. Added Mandy, a Direct3D 12 layer based on larp, and WingVIn, a press-reported Windows build of PengVIn. Skipped forks and repackages without their own measurements, keyword-stuffed launcher repositories that look fake, mods and tools."
     },
     "dmca": {
       "ok": true,
-      "checked": "2026-12-31T13:17:43Z",
-      "lastOK": "2026-12-31T13:17:43Z",
+      "checked": "2027-01-01T13:20:05Z",
+      "lastOK": "2027-01-01T13:20:05Z",
       "note": "GitHub’s DMCA repository has no new Take-Two or Microsoft notice since 22 December."
     },
     "press": {
       "ok": true,
-      "checked": "2026-12-31T13:17:43Z",
-      "lastOK": "2026-12-31T13:17:43Z",
-      "note": "VGTimes reported EngineHook 3.3 and a ten-port test on an RTX 5060 Ti, Notebookcheck tested Tequila 1.0.0 on an RTX 4090, and GameGPU covered Vodka Continued 1.1.5."
+      "checked": "2027-01-01T13:20:05Z",
+      "lastOK": "2027-01-01T13:20:05Z",
+      "note": "GameGPU reported Tequila 1.2-rc1 and Victory Bogdy V3.5, and VGTimes reported WingVIn and a possible delay to CNF’s next build."
     },
     "ps5": {
       "ok": true,
-      "checked": "2026-12-31T13:17:43Z",
-      "lastOK": "2026-12-31T13:17:43Z",
-      "note": "No GTA VI result on AnyPS5, Kyty or shadPS4; SharpEmu’s new commits concern other games."
+      "checked": "2027-01-01T13:20:05Z",
+      "lastOK": "2027-01-01T13:20:05Z",
+      "note": "No GTA VI result on AnyPS5, Kyty or shadPS4."
     },
     "safety": {
       "ok": true,
-      "checked": "2026-12-31T13:17:43Z",
-      "lastOK": "2026-12-31T13:17:43Z",
-      "note": "ZDNet, TechRadar and VGTimes repeat warnings about known fake download campaigns, with no new campaign reported. Keyword-stuffed launcher repositories keep appearing on GitHub."
+      "checked": "2027-01-01T13:20:05Z",
+      "lastOK": "2027-01-01T13:20:05Z",
+      "note": "VGTimes repeated Vodka Continued’s warning about a lookalike website with a password stealer, and H4NK warned of fake PengVIn pages; no new campaign was reported."
     },
     "gdk": {
       "ok": true,
-      "checked": "2026-12-31T13:17:43Z",
-      "lastOK": "2026-12-31T13:17:43Z",
+      "checked": "2027-01-01T13:20:05Z",
+      "lastOK": "2027-01-01T13:20:05Z",
       "note": "No new confirmation or denial of the Xbox development kit leak claim."
     }
   },

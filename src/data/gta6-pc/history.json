@@ -488,5 +488,17 @@
     "offline": 41,
     "sources": [],
     "note": "Added Gold Wolf and Old Wolf for Radeon RX 580 cards. EngineHook changed hands and measured 37 fps in H4NK’s test, and Suspect added Intel Arc support. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2027-01-01",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 55,
+    "tracked": 90,
+    "active": 49,
+    "offline": 41,
+    "sources": [],
+    "note": "Added Mandy and WingVIn. Suspect 3.3.0 brought its Native engine to Linux, and GameGPU reported Tequila 1.2-rc1 for benchmarkers. Headline unchanged at 67 fps and stage 5."
   }
 ]
