@@ -500,5 +500,17 @@
     "offline": 41,
     "sources": [],
     "note": "Added Mandy and WingVIn. Suspect 3.3.0 brought its Native engine to Linux, and GameGPU reported Tequila 1.2-rc1 for benchmarkers. Headline unchanged at 67 fps and stage 5."
+  },
+  {
+    "date": "2027-01-02",
+    "stage": 5,
+    "fps": 67,
+    "fpsProject": "slaktarnvi",
+    "privateFps": 64,
+    "tracked": 91,
+    "active": 50,
+    "offline": 41,
+    "sources": [],
+    "note": "Added CNF v2. Tequila 2.0.0 went native only, and Vesper’s open 2.0 beta adds NVIDIA support and measures 51 fps. Headline unchanged at 67 fps and stage 5."
   }
 ]

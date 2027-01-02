@@ -2072,5 +2072,21 @@
     "sources": [
       "vgtimes-wingvin"
     ]
+  },
+  {
+    "id": "cnf-v2-added",
+    "date": "2027-01-02",
+    "firstSeen": "2027-01-02T13:18:29Z",
+    "kind": "port",
+    "title": "CNF v2 added",
+    "summary": "CNF, who made the original larp build, released a rewritten build for Windows and Linux, GameGPU reports. Before release it measured 64 fps at native 4K with DLAA on an RTX 5090.",
+    "projects": [
+      "cnf-v2",
+      "larp"
+    ],
+    "sources": [
+      "gamegpu-cnf-v2",
+      "gamegpu-cnf-64"
+    ]
   }
 ]

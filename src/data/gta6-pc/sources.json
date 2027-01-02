@@ -1346,5 +1346,26 @@
     "label": "CNF’s next LARP build may slip past New Year",
     "kind": "press",
     "published": "2026-12-30"
+  },
+  "gamegpu-cnf-v2": {
+    "url": "https://en.gamegpu.com/news/igry/razrabotchiki-cnf-v2-vypustili-versiyu-porta-gta-6-dlya-windows-i-linux-s-trassirovkoj-luchej-i-dualsense",
+    "publisher": "GameGPU",
+    "label": "CNF v2 released for Windows and Linux",
+    "kind": "press",
+    "published": "2027-01-02"
+  },
+  "gamegpu-cnf-64": {
+    "url": "https://en.gamegpu.com/news/igry/neofitsialnyj-port-gta-vi-ot-cnf-vydajot-64-fps-v-nativnom-4k-dlaa-na-geforce-rtx-5090",
+    "publisher": "GameGPU",
+    "label": "CNF’s build at 64 fps in native 4K with DLAA on an RTX 5090",
+    "kind": "press",
+    "published": "2026-12-27"
+  },
+  "gamegpu-enginehook-53": {
+    "url": "https://en.gamegpu.com/news/igry/igroki-nashli-alternativu-pengvin-dlya-zapuska-gta-6-na-windows-s-53-fps-v-1440p",
+    "publisher": "GameGPU",
+    "label": "EngineHook 3.3.0 at 53 fps at 1440p",
+    "kind": "press",
+    "published": "2027-01-01"
   }
 }
