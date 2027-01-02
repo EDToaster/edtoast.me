@@ -1,69 +1,69 @@
 {
   "coverageStart": "2026-08-20",
-  "lastAttempt": "2027-01-01T12:09:17.857Z",
+  "lastAttempt": "2027-01-02T12:08:25.499Z",
   "lastSuccessful": "2026-11-25T12:12:42Z",
   "seededAt": "2026-11-21T19:47:29Z",
   "outcome": "Partial collection",
   "sources": {
     "gtfs": {
       "ok": false,
-      "checked": "2027-01-01T12:09:17.857Z",
+      "checked": "2027-01-02T12:08:25.499Z",
       "lastOK": "2026-12-18T12:12:09.643Z",
-      "note": "The current ZIP matches the new December 31 archive. Both lack feed_info.txt, so the importer stopped. All five routes still have the same station connections and adjacent stops. The map keeps its last verified geometry."
+      "note": "The current feed still matches the December 31 archive. Both ZIPs lack feed_info.txt, so the importer stopped. The map keeps its last verified geometry."
     },
     "translink": {
       "ok": true,
-      "checked": "2027-01-01T12:09:17.857Z",
-      "lastOK": "2027-01-01T12:09:17.857Z",
-      "note": "Read the alerts, station notices, rail projects, newsroom, The Buzzer and council and board material. The two Burnaby nights have different train patterns. Three Expo Line rail updates lack publication dates."
+      "checked": "2027-01-02T12:08:25.499Z",
+      "lastOK": "2027-01-02T12:08:25.499Z",
+      "note": "Checked alerts, elevator and rail notices, the newsroom, The Buzzer and council and board records. TransLink reported a VCC–Clark elevator outage. The Columbia detour matches the December 21 notice."
     },
     "broadway": {
       "ok": true,
-      "checked": "2027-01-01T12:09:17.857Z",
-      "lastOK": "2027-01-01T12:09:17.857Z",
-      "note": "Checked current work, the notice and traffic archives, PDFs and November report. No new construction bulletin or clarification of the Hemlock Street photo surfaced."
+      "checked": "2027-01-02T12:08:25.499Z",
+      "lastOK": "2027-01-02T12:08:25.499Z",
+      "note": "Checked the current work page, notice and traffic archives, construction PDFs and November report. The January 4 sidewalk work at Broadway–City Hall is already on the timeline."
     },
     "langley": {
       "ok": true,
-      "checked": "2027-01-01T12:09:17.857Z",
-      "lastOK": "2027-01-01T12:09:17.857Z",
-      "note": "Checked the weekly and winter advisories, station pages, notice archive and November report. No newer guideway milestone or correction to the final pile date surfaced."
+      "checked": "2027-01-02T12:08:25.499Z",
+      "lastOK": "2027-01-02T12:08:25.499Z",
+      "note": "Reviewed current work, the notice archive, station and alignment pages, the winter advisory and the November report. No new guideway milestone or clarification of the final pile date surfaced."
     },
     "province": {
       "ok": true,
-      "checked": "2027-01-01T12:09:17.857Z",
-      "lastOK": "2027-01-01T12:09:17.857Z",
-      "note": "Reviewed provincial releases for Broadway, the Dave Barrett Extension, UBC and Newton. No new construction funding or opening decision surfaced."
+      "checked": "2027-01-02T12:08:25.499Z",
+      "lastOK": "2027-01-02T12:08:25.499Z",
+      "note": "Checked provincial releases for Broadway, Surrey–Langley, the Dave Barrett Extension, Newton and UBC. No new funding decision or passenger opening surfaced."
     },
     "surrey": {
       "ok": true,
-      "checked": "2027-01-01T12:09:17.857Z",
-      "lastOK": "2027-01-01T12:09:17.857Z",
-      "note": "Checked the Newton vote, corporate reports, financial plan and guideway landscape contract. The city lists the winning firm but gives no award date."
+      "checked": "2027-01-02T12:08:25.499Z",
+      "lastOK": "2027-01-02T12:08:25.499Z",
+      "note": "Checked council priorities, corporate reports, the financial plan and the guideway landscaping contract. Newton remains a council priority. The contract listing still lacks an award date."
     },
     "poco": {
       "ok": true,
-      "checked": "2027-01-01T12:09:17.857Z",
-      "lastOK": "2027-01-01T12:09:17.857Z",
-      "note": "Read the annual report, media centre and December 8 and 15 agendas. The city describes a business plan. No authorization for a passenger branch surfaced."
+      "checked": "2027-01-02T12:08:25.499Z",
+      "lastOK": "2027-01-02T12:08:25.499Z",
+      "note": "Reviewed the annual report, city news and December council and committee agendas. No decision to fund or build a passenger branch surfaced."
     },
     "ubc": {
       "ok": true,
-      "checked": "2027-01-01T12:09:17.857Z",
-      "lastOK": "2027-01-01T12:09:17.857Z",
-      "note": "Checked UBC, TransLink and Vancouver project pages, the December 1 council agenda and Cambie Corridor Plan. No extension funding or infill station decision surfaced."
+      "checked": "2027-01-02T12:08:25.499Z",
+      "lastOK": "2027-01-02T12:08:25.499Z",
+      "note": "Checked UBC, TransLink and Vancouver project pages, the December 1 council agenda and the Cambie Corridor Plan. No new decision on the extension or infill stations surfaced."
     },
     "north": {
       "ok": true,
-      "checked": "2027-01-01T12:09:17.857Z",
-      "lastOK": "2027-01-01T12:09:17.857Z",
-      "note": "Reviewed Vancouver’s crossing study, North Shore Connects, city minutes and the December 14 district agenda. The long-term crossing study still leaves the technology open."
+      "checked": "2027-01-02T12:08:25.499Z",
+      "lastOK": "2027-01-02T12:08:25.499Z",
+      "note": "Reviewed the Burrard Inlet study, North Shore Connects, city minutes and the December 14 district agenda. The municipalities have yet to choose a technology for the crossing."
     },
     "local": {
       "ok": false,
-      "checked": "2027-01-01T12:09:17.857Z",
+      "checked": "2027-01-02T12:08:25.499Z",
       "lastOK": "2026-11-25T12:12:42Z",
-      "note": "Daily Hive’s Mapped index returned 404. Checked its transportation section, CityNews and CBC’s December 31 report from Langley. The gantry at the bypass was already on the timeline."
+      "note": "Daily Hive’s Mapped index returned 404. Checked its transportation section, CityNews and CBC’s Langley coverage. The reports describe construction already on the timeline."
     }
   },
   "gaps": [

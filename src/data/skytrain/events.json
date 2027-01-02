@@ -7257,5 +7257,29 @@
       "richmond-branch-jan6-2027",
       "richmond-branch-jan7-2027"
     ]
+  },
+  {
+    "id": "vcc-clark-platform-two-elevator-jan1-2027",
+    "published": "2027-01-01",
+    "effective": "2027-01-01",
+    "firstSeen": "2027-01-02T12:05:06.495Z",
+    "title": "Platform 2 elevator out for repairs at VCC–Clark",
+    "summary": "The elevator connects street level to trains bound for Lafarge Lake–Douglas. TransLink reported the outage at 1:49 p.m. on January 1 and gave no reopening time.",
+    "projects": [
+      "network"
+    ],
+    "lines": [
+      "millennium"
+    ],
+    "stations": [
+      "vcc-clark"
+    ],
+    "segments": [],
+    "sources": [
+      "tl-current-alerts",
+      "tl-elevator-program",
+      "vcc-clark-platform-two-lift-jan1-2027",
+      "tl-millennium-alert-mirror"
+    ]
   }
 ]

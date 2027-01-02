@@ -1504,5 +1504,11 @@
     "publisher": "TransLink",
     "label": "Running rail and rail pad replacements",
     "authority": true
+  },
+  "vcc-clark-platform-two-lift-jan1-2027": {
+    "url": "https://buses.app/ca/vancouver/service-updates/elevator-at-millennium-line-vcc-clark-station-from-street-level-to-the-lafarge-lake-douglas-bound-platform-2-is-temporarily-out-of-service-due-to-repairs",
+    "publisher": "Buses.app",
+    "label": "January 1 elevator notice at VCC–Clark",
+    "authority": false
   }
 }
